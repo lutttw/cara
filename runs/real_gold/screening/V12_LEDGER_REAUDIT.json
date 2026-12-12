@@ -1,0 +1,947 @@
+{
+ "generated": "2026-12-03T19:32:12.473050",
+ "purpose": "E1 review-7 R2-W1: post-verdict re-audit of run-6 error ledger against official text; strict verdict NOT recomputed",
+ "strict_check_replication": {
+  "expected": {
+   "k": 20,
+   "mean": 0.8668,
+   "sd": 0.1994,
+   "lb95": 0.7897,
+   "pass": false,
+   "p_boot": 0.14
+  },
+  "replicated": {
+   "k": 20,
+   "mean": 0.8667,
+   "sd": 0.1994,
+   "lb95": 0.7896,
+   "pass": false,
+   "p_boot": 0.14
+  },
+  "match": true
+ },
+ "filtered_original_replication": {
+  "expected": {
+   "k": 20,
+   "mean": 0.8917,
+   "sd": 0.2043,
+   "lb95": 0.8127,
+   "pass": false,
+   "p_boot": 0.279,
+   "excluded_units": 5
+  },
+  "replicated": {
+   "k": 20,
+   "mean": 0.8917,
+   "sd": 0.2043,
+   "lb95": 0.8127,
+   "pass": false,
+   "p_boot": 0.279
+  }
+ },
+ "units_audited": 67,
+ "jurisdiction_rows": {
+  "n": 20,
+  "in_governing_clause": 18,
+  "elsewhere": 2,
+  "not_found": 0,
+  "rows_not_found": []
+ },
+ "disputed_ledger_entries": {
+  "row237_jurisdiction_CALIFORNIA": {
+   "row": 237,
+   "key": "jurisdiction",
+   "gold": "California",
+   "verdict_correct": false,
+   "pred": [],
+   "class": "gold_printed_elsewhere_not_as_governing_law",
+   "occurrences": 1,
+   "evidence": "e defined under\\nthe version of the Uniform Trade Secrets Act adopted and in effect in the State of California, as amended from time to\\ntime during the term of this Agreement, the provisions of which defining"
+  },
+  "row240_jurisdiction_FLORIDA": {
+   "row": 240,
+   "key": "jurisdiction",
+   "gold": "Florida",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 6,
+   "evidence": "Law. This Agreement shall be governed by and construed in accordance with the laws of the State of\\nFlorida, other than such laws, rules, regulations and case law that would result in the application of the"
+  },
+  "row249_jurisdiction_FLORIDA": {
+   "row": 249,
+   "key": "jurisdiction",
+   "gold": "Florida",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 4,
+   "evidence": "greement shall be governed in all respects and be interpreted by and under the laws of the State of Florida, and venue for any action\\nhereunder shall lie in Pinellas County, Florida.\\nSECTION 14\\nASSIGNMENT"
+  },
+  "row243_term_2_years": {
+   "row": 243,
+   "key": "term",
+   "gold": "2_years",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "no_duration_printed",
+   "occurrences": 0,
+   "evidence": null
+  }
+ },
+ "reclassified_ledger": {
+  "owner_side_error_units": [
+   {
+    "unit": "row237 jurisdiction",
+    "old_label": "gold nowhere in text; model empty (evidence-correct)",
+    "new_label": "gold value printed ONLY inside a Uniform Trade Secrets Act reference, not as a governing-law clause; governing-law value not derivable from the printed agreement; model empty = evidence-correct"
+   },
+   {
+    "unit": "row236 party",
+    "new_label": "canonicalisation lottery (gold YAHOO! bare vs printed Yahoo! Inc.) — unchanged"
+   },
+   {
+    "unit": "row241 party",
+    "new_label": "gold morphology not derivable (gold Arc_Communication singular vs printed ARC COMMUNICATIONS, INC.) — unchanged"
+   },
+   {
+    "unit": "row248 party",
+    "new_label": "canonicalisation lottery (gold MYOGEN bare) — unchanged"
+   },
+   {
+    "unit": "row249 party",
+    "new_label": "canonicalisation lottery (gold drops leading First) — unchanged"
+   }
+  ],
+  "model_side_error_units": [
+   {
+    "unit": "row235 term",
+    "new_label": "rule conflict (gold uses post-termination exercisability period) — unchanged"
+   },
+   {
+    "unit": "row246 jurisdiction",
+    "new_label": "convention gap NEW_YORK_USA vs NEW_YORK — unchanged"
+   },
+   {
+    "unit": "row248 term",
+    "new_label": "vote loss — unchanged"
+   }
+  ],
+  "retracted_lucky_match_attribution": [
+   {
+    "unit": "row240 jurisdiction",
+    "old": "gold Florida nowhere in text; model matched by world-knowledge inference",
+    "new": "RETRACTED — \"laws of the State of Florida\" printed verbatim in the applicable-law clause; model read the clause correctly. Not an error unit; owner-suspicion flag withdrawn."
+   },
+   {
+    "unit": "row249 jurisdiction",
+    "old": "same claim",
+    "new": "RETRACTED — same evidence; model read the clause correctly. Not an error unit; owner-suspicion flag withdrawn."
+   },
+   {
+    "unit": "row243 term",
+    "old": "zero durations printed; model matched by world-knowledge inference",
+    "new": "CONFIRMED (owner-side) — no duration phrase printed anywhere in the document; gold 2_years is not derivable; model prediction is a prior guess that happened to match."
+   }
+  ]
+ },
+ "counterfactuals_exact": {
+  "fix_owner_5": {
+   "k": 20,
+   "mean": 0.95,
+   "sd": 0.1221,
+   "lb95": 0.9028,
+   "pass": true,
+   "p_boot": 0.93
+  },
+  "fix_model_3_given_owner": {
+   "k": 20,
+   "mean": 1,
+   "sd": 0.0,
+   "lb95": 1.0,
+   "pass": true,
+   "p_boot": 1.0
+  },
+  "fix_model_3_only": {
+   "k": 20,
+   "mean": 0.9167,
+   "sd": 0.1481,
+   "lb95": 0.8594,
+   "pass": true,
+   "p_boot": 0.618
+  },
+  "note": "fix = set prediction equal to gold on those units, all else unchanged. Post-hoc, NOT a certificate."
+ },
+ "filtered_variants": {
+  "F0_original_excl_audit_ambiguous": {
+   "excluded": [
+    [
+     237,
+     "jurisdiction"
+    ],
+    [
+     240,
+     "jurisdiction"
+    ],
+    [
+     241,
+     "party"
+    ],
+    [
+     243,
+     "term"
+    ],
+    [
+     249,
+     "jurisdiction"
+    ]
+   ],
+   "stats": {
+    "k": 20,
+    "mean": 0.8917,
+    "sd": 0.2043,
+    "lb95": 0.8127,
+    "pass": false,
+    "p_boot": 0.279
+   }
+  },
+  "F1_reaudit_excl_confirmed_owner_units": {
+   "excluded": [
+    [
+     236,
+     "party"
+    ],
+    [
+     237,
+     "jurisdiction"
+    ],
+    [
+     241,
+     "party"
+    ],
+    [
+     248,
+     "party"
+    ],
+    [
+     249,
+     "party"
+    ],
+    [
+     243,
+     "term"
+    ]
+   ],
+   "n_excluded": 6,
+   "stats": {
+    "k": 20,
+    "mean": 0.9417,
+    "sd": 0.1458,
+    "lb95": 0.8853,
+    "pass": true,
+    "p_boot": 0.762
+   }
+  },
+  "note": "F1 withdraws the retracted owner-suspicion flags (240-jur, 249-jur) from the exclusion set. Strict verdict unchanged; filtered is a transparency reading."
+ },
+ "units": [
+  {
+   "row": 234,
+   "key": "jurisdiction",
+   "gold": "New_York",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 2,
+   "evidence": "any dispute under this Agreement will be governed by and construed under the laws of the\\nState of New York without regard to any of its conflict of laws principles.\\n11.9 Survival. Subject to section 10.5,"
+  },
+  {
+   "row": 234,
+   "key": "party",
+   "gold": "Momentive_Specialty_Chemicals_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "EEMENT\\nThis Master Confidentiality and Joint Development Agreement (“Agreement”) is by and between Momentive Specialty Chemicals Inc., with a\\nprincipal place of business at 180 East Broad Street, Columbus, Ohio 43215 (“MSC”), and Mo"
+  },
+  {
+   "row": 234,
+   "key": "party",
+   "gold": "Momentive_Performance_Materials_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "c., with a\\nprincipal place of business at 180 East Broad Street, Columbus, Ohio 43215 (“MSC”), and Momentive Performance Materials Inc., with a principal\\nplace of business at 22 Corporate Woods Boulevard, Albany, NY 12211 (“MPM”). The"
+  },
+  {
+   "row": 234,
+   "key": "term",
+   "gold": "20_years",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "no_duration_printed",
+   "occurrences": 0,
+   "evidence": null
+  },
+  {
+   "row": 235,
+   "key": "jurisdiction",
+   "gold": "Missouri",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 5,
+   "evidence": "validity of this Agreement shall be governed by and construed according to the law of the State of Missouri. This\\nAgreement and the exhibits thereto constitute the entire and exclusive agreement between Bob"
+  },
+  {
+   "row": 235,
+   "key": "party",
+   "gold": "Anheuser-Busch_Companies_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "ipate in the Group\\nInsurance Plan for Certain Employees of Anheuser-Busch Companies, Inc. and its Subsidiaries (“Group Insurance Plan”), except"
+  },
+  {
+   "row": 235,
+   "key": "party",
+   "gold": "Mark_T._Bobak",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "oughout this Consulting and Non-Disclosure\\nAgreement and General Release as “Anheuser-Busch”), and MARK T. BOBAK (“Bobak”), residing in St. Louis, Missouri, mutually\\ndesire to enter into this Consulting and Non-"
+  },
+  {
+   "row": 235,
+   "key": "term",
+   "gold": "5_years",
+   "verdict_correct": false,
+   "pred": [],
+   "class": "duration_printed",
+   "occurrences": 1,
+   "evidence": "rants\\nmade to Bobak prior to 2005 shall not terminate and shall remain exercisable for a period of five years following termination of\\nemployment (or, if shorter, for their stated terms); vested stock option"
+  },
+  {
+   "row": 236,
+   "key": "jurisdiction",
+   "gold": "California",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 1,
+   "evidence": "Law. This Agreement shall be governed by and\\nconstrued in accordance with the laws of the State of California\\napplicable to agreements made and to be performed within such State\\nwithout regard to choice of l"
+  },
+  {
+   "row": 236,
+   "key": "party",
+   "gold": "Yahoo!",
+   "verdict_correct": false,
+   "pred": [
+    "INTERCLICK_INC.",
+    "YAHOO!_INC."
+   ],
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "ndisclosure Agreement (this “Agreement”) is entered into this 2nd day of July, 2011, by and between Yahoo! Inc., a Delaware\\ncorporation (“Yahoo”) and the undersigned entity (“Counterparty”). Yahoo and Coun"
+  },
+  {
+   "row": 236,
+   "key": "party",
+   "gold": "Interclick_Inc.",
+   "verdict_correct": false,
+   "pred": [
+    "INTERCLICK_INC.",
+    "YAHOO!_INC."
+   ],
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 236,
+   "key": "term",
+   "gold": "1_year",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "duration_printed",
+   "occurrences": 2,
+   "evidence": "to be\\nbound by its obligations of confidentiality and other obligations\\nhereunder for a period of one (1) year from the date hereof, provided\\nthat with respect to trade secrets, the obligation of confidentiali"
+  },
+  {
+   "row": 237,
+   "key": "jurisdiction",
+   "gold": "California",
+   "verdict_correct": false,
+   "pred": [],
+   "class": "gold_printed_elsewhere_not_as_governing_law",
+   "occurrences": 1,
+   "evidence": "e defined under\\nthe version of the Uniform Trade Secrets Act adopted and in effect in the State of California, as amended from time to\\ntime during the term of this Agreement, the provisions of which defining"
+  },
+  {
+   "row": 237,
+   "key": "party",
+   "gold": "Social_Reality_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "of the latter of the two signatures appearing below between Social Reality, Inc. (“Employer”) and Dustin Suchter\\n(“Executive”).\\nPurp"
+  },
+  {
+   "row": 237,
+   "key": "party",
+   "gold": "Dustin_Suchter",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "e of the latter of the two signatures appearing below between Social Reality, Inc. (“Employer”) and Dustin Suchter\\n(“Executive”).\\nPurpose. Employer wishes to employ the Executive pursuant, during which employment"
+  },
+  {
+   "row": 238,
+   "key": "jurisdiction",
+   "gold": "California",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 6,
+   "evidence": "igns. This Agreement will be governed by and construed in accordance\\nwith the laws of the State of California (without giving effect to principles of conflicts of laws). Each Party: (a) irrevocably and uncondi"
+  },
+  {
+   "row": 238,
+   "key": "party",
+   "gold": "Biosite_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "variant",
+   "evidence": ")(6) 5 dex99e6.htm CONFIDENTIALITY AGREEMENT BY AND BETWEEN BIOSITE INC AND\\nBECKMAN COULTER, INC.\\nEXHIBIT (e)(6)\\nCONFIDENTIALITY"
+  },
+  {
+   "row": 238,
+   "key": "party",
+   "gold": "Beckman_Coulter_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "een BIOSITE INCORPORATED\\n(“Biosite”), on the one hand, and BECKMAN COULTER, INC. (together with its subsidiaries and affiliates, “Beck"
+  },
+  {
+   "row": 239,
+   "key": "jurisdiction",
+   "gold": "Texas",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 1,
+   "evidence": "ties. THIS AGREEMENT WILL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF\\nTHE STATE OF TEXAS APPLICABLE TO AGREEMENTS MADE AND TO BE PERFORMED WITHIN SUCH STATE WITHOUT\\nREGARD TO THE CONFLICT"
+  },
+  {
+   "row": 239,
+   "key": "party",
+   "gold": "Avista_Capital_Holdings_LP",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "e and entered into this 13 day of July, 2012 by and between Avista Capital\\nHoldings, LP (“Avista”) and Union Drilling, Inc., a Delawa"
+  },
+  {
+   "row": 239,
+   "key": "party",
+   "gold": "Union_Drilling_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "by and between Avista Capital\\nHoldings, LP (“Avista”) and Union Drilling, Inc., a Delaware corporation (“Union”).\\nWHEREAS, Avista a"
+  },
+  {
+   "row": 239,
+   "key": "term",
+   "gold": "1_year",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "duration_printed",
+   "occurrences": 2,
+   "evidence": ". This Agreement shall terminate, and all provisions hereof shall be of no further force or effect, one year from the date of this\\nAgreement, unless either party terminates it earlier by providing a written"
+  },
+  {
+   "row": 240,
+   "key": "jurisdiction",
+   "gold": "Florida",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 6,
+   "evidence": "Law. This Agreement shall be governed by and construed in accordance with the laws of the State of\\nFlorida, other than such laws, rules, regulations and case law that would result in the application of the"
+  },
+  {
+   "row": 240,
+   "key": "party",
+   "gold": "Sun_Energy_Solar_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "-10.6 11 ex106.htm EXHIBIT 10.6 EMPLOYMENT CONTRACT BETWEEN SUN ENERGY SOLAR, INC.\\n(NOW KNOWN AS SUNOVIA SOLAR, INC.) AND BOB FUG"
+  },
+  {
+   "row": 240,
+   "key": "party",
+   "gold": "Robert_Fugerer",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "6408 Parkland Drive, Suite 104, Sarasota, Florida 34243, United States of America\\n(\"Company\"), and Robert Fugerer, an individual residing in the state of Florida, and having an address at 4819 Sky Blue Drive, Lutz"
+  },
+  {
+   "row": 241,
+   "key": "jurisdiction",
+   "gold": "Ohio",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 2,
+   "evidence": "-------------------------------------\\nThis Agreement shall be governed by the laws of the State of Ohio. -3- The remainder of this page intentionally left\\nblank. -4- IN WITNESS WHEREOF, the parties have"
+  },
+  {
+   "row": 241,
+   "key": "party",
+   "gold": "Belcan_Corporation",
+   "verdict_correct": false,
+   "pred": [
+    "ARC_COMMUNICATIONS_INC.",
+    "BELCAN_CORPORATION"
+   ],
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "EEMENT (the \"Agreement\") is made and entered\\ninto as of the 1st day of April, 2003, by and between BELCAN CORPORATION, an Ohio corporation (\"Belcan\"), and\\nARC COMMUNICATIONS, INC., a New Jersey corporation (\"ARC\"). A"
+  },
+  {
+   "row": 241,
+   "key": "party",
+   "gold": "Arc_Communication_Inc.",
+   "verdict_correct": false,
+   "pred": [
+    "ARC_COMMUNICATIONS_INC.",
+    "BELCAN_CORPORATION"
+   ],
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "-- -- - -- - -- - -- Richard J.\\nLajoie, Jr. Vice President ARC COMMUNICATIONS, INC. BY: /s/ Michael Rubel -----------------------------"
+  },
+  {
+   "row": 242,
+   "key": "jurisdiction",
+   "gold": "Delaware",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 1,
+   "evidence": "ter agreement), and shall be\\ngoverned by and construed in accordance with the laws of the State of Delaware, without giving effect to the principles of conflicts of law thereof.\\nThe rights of the Company un"
+  },
+  {
+   "row": 242,
+   "key": "party",
+   "gold": "Leonard_Green_and_Partners_LP",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 242,
+   "key": "party",
+   "gold": "Bj’S_Wholesale_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "our consideration of a possible negotiated transaction with BJ’s Wholesale, Inc. (collectively with its subsidiaries,\\naffiliates and"
+  },
+  {
+   "row": 242,
+   "key": "term",
+   "gold": "18_months",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "duration_printed",
+   "occurrences": 1,
+   "evidence": "pany.\\nLeonard Green & Partners, L.P.\\nMarch 21, 2011\\nPage 9\\nThis letter agreement will terminate 18 months from the date hereof (except to the extent an earlier date is provided herein as to any specified\\n"
+  },
+  {
+   "row": 243,
+   "key": "jurisdiction",
+   "gold": "New_York",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 4,
+   "evidence": "Agreement shall be governed by and construed\\nin accordance with the internal laws of the State of New York, without reference to its conflicts of law principles.\\n14. Each party hereby irrevocably and uncon"
+  },
+  {
+   "row": 243,
+   "key": "party",
+   "gold": "Intel_Corporation",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "hashua, Chairman and Chief Technology Officer\\nDear Amnon:\\nIn connection with the consideration by Intel Corporation (“Intel”) of a possible transaction involving Intel and Mobileye N.V. (the\\n“Company”) or one or mo"
+  },
+  {
+   "row": 243,
+   "key": "party",
+   "gold": "Mobileye_N.V.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "with the consideration by Intel Corporation (“Intel”) of a possible transaction involving Intel and Mobileye N.V. (the\\n“Company”) or one or more shareholders of the Company (the “Transaction”), each of us may rec"
+  },
+  {
+   "row": 243,
+   "key": "term",
+   "gold": "2_years",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "no_duration_printed",
+   "occurrences": 0,
+   "evidence": null
+  },
+  {
+   "row": 244,
+   "key": "jurisdiction",
+   "gold": "New_York",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 2,
+   "evidence": "\\n16. This Agreement shall be governed by and construed in accordance with the laws of the State of New York, United States of America,\\nwithout giving effect to its principles or rules regarding conflicts of"
+  },
+  {
+   "row": 244,
+   "key": "party",
+   "gold": "Sybase_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 244,
+   "key": "party",
+   "gold": "Sap_Ag",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "ion, having a place of business at One Sybase Drive, Dublin, California 94568, USA (“Company”), and SAP AG, a German\\ncompany with its place of business at Dietmar Hopp Allee 16, 69190 Walldorf, Germany on"
+  },
+  {
+   "row": 244,
+   "key": "term",
+   "gold": "1_year",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "duration_printed",
+   "occurrences": 2,
+   "evidence": "the exercise of any right, power or privilege\\nhereunder.\\n18. The term of this Agreement shall be one (1) year beginning with the Effective Date, unless terminated earlier by either party at such party’s\\nsole"
+  },
+  {
+   "row": 245,
+   "key": "jurisdiction",
+   "gold": "Pennsylvania",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_elsewhere_not_as_governing_law",
+   "occurrences": 4,
+   "evidence": "e Retirement Income Security Act, 29 U.S .C. §1101 et seq.; 42 U.S .C. §1981 (“Section\\n1981”); the Pennsylvania Human Relations Act (“PHRA”), 43 P.S. §951 et seq.; the Pennsylvania Wage Payment and Collection La"
+  },
+  {
+   "row": 245,
+   "key": "party",
+   "gold": "Orthovita_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "ial Separation Agreement and General Release (hereafter “Agreement”) is entered into by and between Orthovita Inc.\\n(hereafter “Orthovita” or “Company”), and Donald L. Scanlan (hereafter “Employee”). As used in thi"
+  },
+  {
+   "row": 245,
+   "key": "party",
+   "gold": "Donald_L._Scanlan",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "greement”) is entered into by and between Orthovita Inc.\\n(hereafter “Orthovita” or “Company”), and Donald L. Scanlan (hereafter “Employee”). As used in this Agreement, “Company” shall include and\\nencompass all of th"
+  },
+  {
+   "row": 246,
+   "key": "jurisdiction",
+   "gold": "New_York",
+   "verdict_correct": false,
+   "pred": [
+    "NEW_YORK_USA"
+   ],
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 1,
+   "evidence": ".2 Governing Law. This Agreement shall be governed\\nby and construed in accordance with the laws of New York, USA, without conflicts of laws principles thereof. 4.3\\nSeverability. In the case that any one or"
+  },
+  {
+   "row": 246,
+   "key": "party",
+   "gold": "Ctrip.Com_International_Ltd.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 246,
+   "key": "party",
+   "gold": "Qi_Ji",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "September 2003 (\"Effective Date\") by and between\\nCtrip.com International, Ltd. (the \"Company\") and Qi Ji (the \"Director\"). The Company and the Director are hereinafter\\nreferred to individually as a \"Part"
+  },
+  {
+   "row": 247,
+   "key": "jurisdiction",
+   "gold": "Rhode_Island",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 1,
+   "evidence": "ngs. This Agreement shall be governed by and construed in accordance with the laws of the\\nstate of Rhode Island. The headings of the sections contained in this Agreement are for convenience only and shall not be"
+  },
+  {
+   "row": 247,
+   "key": "party",
+   "gold": "Cvs_Pharmacy_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 248,
+   "key": "jurisdiction",
+   "gold": "California",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 2,
+   "evidence": ".\\n10. This Agreement shall be interpreted and enforced in accordance with the laws of the State of California, regardless of any choice of law\\nprinciples.\\nThis Agreement is executed as of the Effective Date"
+  },
+  {
+   "row": 248,
+   "key": "party",
+   "gold": "Myogen",
+   "verdict_correct": false,
+   "pred": [
+    "GILEAD_SCIENCES_INC.",
+    "MYOGEN_INC."
+   ],
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "sure Agreement (“Agreement”) is made effective as of May 19, 2006 (“Effective Date”) by and between Myogen,\\na Delaware corporation with offices at 7575 West 103rd Ave, #102, Westminster, CO 80021 (“Company"
+  },
+  {
+   "row": 248,
+   "key": "party",
+   "gold": "Gilead_Sciences_Inc.",
+   "verdict_correct": false,
+   "pred": [
+    "GILEAD_SCIENCES_INC.",
+    "MYOGEN_INC."
+   ],
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "est 103rd Ave, #102, Westminster, CO 80021 (“Company”), and Gilead Sciences, Inc., a Delaware\\ncorporation with offices at 333 Lakeside"
+  },
+  {
+   "row": 248,
+   "key": "term",
+   "gold": "5_years",
+   "verdict_correct": false,
+   "pred": [],
+   "class": "duration_printed",
+   "occurrences": 1,
+   "evidence": "tiations at any time.\\n7. Each party’s obligations under this Agreement as a Recipient shall expire five (5) years from the Effective Date.\\n8. Recipient acknowledges that any actual or threatened breach of this Ag"
+  },
+  {
+   "row": 249,
+   "key": "jurisdiction",
+   "gold": "Florida",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 4,
+   "evidence": "greement shall be governed in all respects and be interpreted by and under the laws of the State of Florida, and venue for any action\\nhereunder shall lie in Pinellas County, Florida.\\nSECTION 14\\nASSIGNMENT"
+  },
+  {
+   "row": 249,
+   "key": "party",
+   "gold": "Community_Bank_Corporation_Of_America",
+   "verdict_correct": false,
+   "pred": [
+    "CLIFTON_E._TUFTS",
+    "FIRST_COMMUNITY_BANK_CORPORATION_OF_AMERICA",
+    "FIRST_COMMUNITY_BANK_OF_AMERICA"
+   ],
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "N, NON-SOLICITATION, AND NON-DISCLOSURE AGREEMENT (“Agreement”) is entered into by and\\namong First Community Bank Corporation of America, First Community Bank of America (collectively, “Employer”) and Clifton E. Tufts\\n(“Employee”).\\nWH"
+  },
+  {
+   "row": 249,
+   "key": "party",
+   "gold": "Clifton_E._Tufts",
+   "verdict_correct": false,
+   "pred": [
+    "CLIFTON_E._TUFTS",
+    "FIRST_COMMUNITY_BANK_CORPORATION_OF_AMERICA",
+    "FIRST_COMMUNITY_BANK_OF_AMERICA"
+   ],
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "mmunity Bank Corporation of America, First Community Bank of America (collectively, “Employer”) and Clifton E. Tufts\\n(“Employee”).\\nWHEREAS, Employee serves as Employer’s Executive Vice President and in such capacit"
+  },
+  {
+   "row": 250,
+   "key": "jurisdiction",
+   "gold": "New_York",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 7,
+   "evidence": ", and construed in accordance with, the internal law, and not the law of conflicts, of the State of New York, without giving effect to any\\nchoice of law or conflict of law rules or provisions (whether of the"
+  },
+  {
+   "row": 250,
+   "key": "party",
+   "gold": "Burlington_Coat_Factory_Holdings_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "EEMENT\\nTHIS AGREEMENT is made as of April 13, 2006 between Burlington Coat Factory Holdings, Inc., a Delaware corporation (the\\n“Compa"
+  },
+  {
+   "row": 250,
+   "key": "party",
+   "gold": "Stephen_Milstein",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "EX-2.4 5 dex24.htm NON-COMPETITION AND CONFIDENTIALITY AGREEMENT - STEPHEN MILSTEIN\\nExhibit 2.4\\nBURLINGTON COAT FACTORY HOLDINGS, INC.\\nNON-COMPETITION AND CONFIDENTIALITY AGREEMENT"
+  },
+  {
+   "row": 251,
+   "key": "jurisdiction",
+   "gold": "Delaware",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 1,
+   "evidence": "Law. This agreement shall be governed by and construed in accordance with the laws of the State of Delaware without\\nregard to its principles of conflicts of law.\\n(g) Successors; Binding Agreement. This Agr"
+  },
+  {
+   "row": 251,
+   "key": "party",
+   "gold": "Rib-X_Pharmaceuticals_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "EVELOPMENTS AGREEMENT\\nAs a condition of my employment with Rib-X Pharmaceuticals, Inc. its subsidiaries, affiliates, successors or assigns ("
+  },
+  {
+   "row": 251,
+   "key": "party",
+   "gold": "Mark_Leuchtenberger",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 252,
+   "key": "jurisdiction",
+   "gold": "California",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 3,
+   "evidence": "ill be governed by and construed and enforced in accordance with the internal laws of\\nthe State of California, without giving effect to the conflict of laws principles thereof. Each Party hereby submits to per"
+  },
+  {
+   "row": 252,
+   "key": "party",
+   "gold": "99¢_Only_Stores",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "s Confidentiality Agreement dated as of January 27, 2011 (the “Agreement”), is entered into between 99¢ Only Stores, a California\\ncorporation (the Company”), and Leonard Green & Partners, L.P., a Limited Partnershi"
+  },
+  {
+   "row": 252,
+   "key": "party",
+   "gold": "Leonard_Green_and_Partners_LP",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "printed_variant_of_gold_found",
+   "occurrences": "partial",
+   "evidence": "Only Stores, a California\\ncorporation (the Company”), and Leonard Green & Partners, L.P., a Limited Partnership (“Counterparty”). E"
+  },
+  {
+   "row": 253,
+   "key": "jurisdiction",
+   "gold": "Delaware",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_in_governing_law_clause",
+   "occurrences": 5,
+   "evidence": "ged to be liable to the Company unless and to the extent that the Court of Chancery of the State of Delaware, or the court in which such\\nProceeding shall have been brought or is pending, shall determine that"
+  },
+  {
+   "row": 253,
+   "key": "party",
+   "gold": "Lydall_Inc.",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_not_found",
+   "occurrences": "none",
+   "evidence": null
+  },
+  {
+   "row": 253,
+   "key": "party",
+   "gold": "David_Freeman",
+   "verdict_correct": true,
+   "pred": null,
+   "class": "gold_printed_verbatim",
+   "occurrences": "full",
+   "evidence": "\\nATTEST:\\nLYDALL, INC.,\\nBy /s/ Mary A. Tremblay\\nBy /s/ W. Leslie Duffy, Esq.\\n9\\nINDEMNITEE\\n/s/ David Freeman\\nDavid Freeman\\nxxxxxxxxx\\nxxxxxxxxx\\n10\\nConfidentiality and Non-Compete Agreement\\nIn considerati"
+  }
+ ]
+}

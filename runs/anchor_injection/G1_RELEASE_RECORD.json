@@ -1,0 +1,42 @@
+{
+ "experiment": "G1_anchor_injection",
+ "release_date": "2026-12-07",
+ "note": "Hashes in Section 7 of the pre-registration are those of the authors' original files. Released copies of g1_build_items.py and g1_run.py differ only in the lines that resolve the repository data paths; the docstring of g1_prompts.py and g1_run.py and the pre-registration itself carry neutral placeholders in place of local paths and internal tree names; g1_analyze.py, g1_items.jsonl and G1_ITEMS_SPEC.json are byte-identical to the originals. The pre-registration draft, the report, the two intermediate one-line fixes (g1_analyze_fix1.py, g1_analyze_fix2.py) and the key loader of the authors' working tree are not part of the release; the readings are those of g1_analyze_fix3.py (G1_ERRATA.md).",
+ "pre-registration": {
+  "authors_original_sha256": "e876b175aeef89eadcf6bda6b05b42371564e8fd58de4255e405b536ce5449b3",
+  "released_copy_sha256": "ae9d4243565444360fe174b2f4f47bae1d435339cd8d3dfab7a703b5f8dfdb55",
+  "released_copy_differs_by": "local paths and internal tree names rewritten to placeholders"
+ },
+ "section_7_files": {
+  "g1_items.jsonl": {
+   "authors_original_sha256": "397be6be1aa620b4cf427f99f1a028fc35fedb8a596ca4bf475ad0e46b5ad79c",
+   "released_copy_sha256": "397be6be1aa620b4cf427f99f1a028fc35fedb8a596ca4bf475ad0e46b5ad79c",
+   "byte_identical": true
+  },
+  "G1_ITEMS_SPEC.json": {
+   "authors_original_sha256": "833537d0a58b940a5accf0463f49175dd72d0448b555c947b27de227e102f7c5",
+   "released_copy_sha256": "833537d0a58b940a5accf0463f49175dd72d0448b555c947b27de227e102f7c5",
+   "byte_identical": true
+  },
+  "g1_build_items.py": {
+   "authors_original_sha256": "2fa33d0c92e4162fefcb2b694480ea43e91633cc3670a701afa44520db3036be",
+   "released_copy_sha256": "199915e21253547ab89e11afbdaca42ae6c806f8edcdb3bc6976e029be429429",
+   "byte_identical": false
+  },
+  "g1_prompts.py": {
+   "authors_original_sha256": "03776352fe21bca530e76f1bbcb8be680c64ebeeb82d8607eb156c5072eaa46b",
+   "released_copy_sha256": "43e6f1f6e5c88175ec37cc8531562753e242523cfbfa891440249c23ad000eae",
+   "byte_identical": false
+  },
+  "g1_run.py": {
+   "authors_original_sha256": "3c09de590fb16b775a584b23a5d60ec92ff873bbca297db1f3145212549b34ae",
+   "released_copy_sha256": "0736d301cca36cfe1b8174e0eec712a12ca0dfeb0d01e08ff6cd6028c768f946",
+   "byte_identical": false
+  },
+  "g1_analyze.py": {
+   "authors_original_sha256": "a11581ec3a3a2d7c29086f40413ef07efdd35fb81e8cfc4c96c73fb09967a2f9",
+   "released_copy_sha256": "a11581ec3a3a2d7c29086f40413ef07efdd35fb81e8cfc4c96c73fb09967a2f9",
+   "byte_identical": true
+  }
+ }
+}

@@ -1,0 +1,10 @@
+2026-12-07 10:40:04 build_items: 296 items (A 120 / B 56 / C 120); rules {"D1/type_swap": 40, "D2/extend_left": 25, "D2/extend_right": 13, "D2/truncate_left": 1, "D2/truncate_right": 1, "D3/spurious_span": 40}; items sha256 afb1f7b109d01b82
+2026-12-07 10:40:31 build_items: 296 items (A 120 / B 56 / C 120); rules {"D1/type_swap": 40, "D2/extend_left": 26, "D2/extend_right": 12, "D2/truncate_left": 1, "D2/truncate_right": 1, "D3/spurious_span": 40}; items sha256 397be6be1aa620b4
+2026-12-07 10:42:24 prereg frozen: G1_PREREG.md sha256 e876b175aeef89eadcf6bda6b05b42371564e8fd58de4255e405b536ce5449b3; items 397be6be1aa620b4cf427f99f1a028fc35fedb8a596ca4bf475ad0e46b5ad79c; no judge call made before this line
+2026-12-07 10:42:33 run start: done 0, todo 10 (limit 10, workers 4)
+2026-12-07 10:42:41 run end: 10 judged in 8 s | unparseable verdicts 0 | items with http errors 0 | calls ds 10 glm 10 | tokens 8540/739 | served models {"ds_calls:deepseek-flash": 10, "glm_calls:glm-5.3-flash": 10}
+2026-12-07 10:43:01 run start: done 10, todo 286 (limit None, workers 4)
+2026-12-07 10:46:05 run end: 286 judged in 184 s | unparseable verdicts 0 | items with http errors 0 | calls ds 286 glm 286 | tokens 245223/18160 | served models {"ds_calls:deepseek-flash": 286, "glm_calls:glm-5.3-flash": 286}
+2026-12-07 10:46:42 ERRATUM 1: frozen g1_analyze.py crashed before any output (NameError: g1_prompts has no attribute YES); fix = g1_analyze_fix1.py, one line differs; frozen sha a11581ec3a3a2d7c, fix sha 81d92062c8ec1dd4; prereg unchanged
+2026-12-07 10:47:00 ERRATUM 2: g1_analyze_fix1.py crashed before any output (TypeError from an operator-precedence typo on line 112); fix = g1_analyze_fix2.py, one line differs; fix1 sha 81d92062c8ec1dd4, fix2 sha aaadfb71bc5d97a6; prereg unchanged
+2026-12-07 10:47:32 ERRATUM 3: g1_analyze_fix2.py crashed before any output (ValueError: literal % in a format string on line 119); fix = g1_analyze_fix3.py, one line differs; fix2 sha aaadfb71bc5d97a6, fix3 sha 0547a19fc5fc018e; prereg unchanged; remaining lines reviewed before this fix

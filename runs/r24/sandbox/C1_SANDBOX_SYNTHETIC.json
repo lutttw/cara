@@ -1,0 +1,70 @@
+{
+ "design": {
+  "n": 49,
+  "G": 14,
+  "sizes": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "m0": 3.4945,
+  "R": 1000,
+  "B_cluster_boot": 400
+ },
+ "levels": {
+  "icc_0.0": {
+   "true_se": 0.1438,
+   "mean_se_classical": 0.14229,
+   "ratio_classical": 0.989,
+   "mean_se_cr1": 0.14072,
+   "ratio_cr1": 0.979,
+   "mean_se_cluster_boot": 0.13588,
+   "ratio_cluster_boot": 0.945,
+   "mean_deff_cr1": 1.006,
+   "design_effect_true": 1.0,
+   "mean_icc_anova": 0.003,
+   "mean_loo_max_abs_change": 0.08002,
+   "loo_over_se_cr1": 0.569
+  },
+  "icc_0.3": {
+   "true_se": 0.22821,
+   "mean_se_classical": 0.16791,
+   "ratio_classical": 0.736,
+   "mean_se_cr1": 0.22047,
+   "ratio_cr1": 0.966,
+   "mean_se_cluster_boot": 0.21207,
+   "ratio_cluster_boot": 0.929,
+   "mean_deff_cr1": 1.732,
+   "design_effect_true": 1.748,
+   "mean_icc_anova": 0.275,
+   "mean_loo_max_abs_change": 0.1271,
+   "loo_over_se_cr1": 0.576
+  },
+  "icc_0.6": {
+   "true_se": 0.367,
+   "mean_se_classical": 0.21904,
+   "ratio_classical": 0.597,
+   "mean_se_cr1": 0.34956,
+   "ratio_cr1": 0.952,
+   "mean_se_cluster_boot": 0.33625,
+   "ratio_cluster_boot": 0.916,
+   "mean_deff_cr1": 2.527,
+   "design_effect_true": 2.497,
+   "mean_icc_anova": 0.568,
+   "mean_loo_max_abs_change": 0.20386,
+   "loo_over_se_cr1": 0.583
+  }
+ },
+ "verdict": "CR1 and cluster bootstrap track the true standard error (ratio within 0.85-1.15 at every level); the classical standard error understates it by about the design effect whenever ICC > 0"
+}

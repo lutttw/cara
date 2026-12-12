@@ -1,0 +1,106 @@
+{
+ "rule": "test split sorted by sha256 of doc_text ('\\n'.join of single-space-joined sentence tokens); first 20 = gate; gold ner NOT read at this step",
+ "test_docs": 100,
+ "gate": [
+  {
+   "i": 19,
+   "doc_key": "ICASSP_2016_11_abs",
+   "sha256_text": "031d2a2170c5b41133b4dbf21a2e4fba321e81b836d83324a6a9b05857ca67bd"
+  },
+  {
+   "i": 82,
+   "doc_key": "I05-4010",
+   "sha256_text": "04574844a279e7972028a2541cba650ecb0c31cb2c20bde6c3003763eafb30a1"
+  },
+  {
+   "i": 52,
+   "doc_key": "ICML_1995_38_abs",
+   "sha256_text": "06730e7dffc5d2fd5027dc55c4b7182720ff7bc0c3427552f3bb7ccf0409d375"
+  },
+  {
+   "i": 83,
+   "doc_key": "ICCV_2013_47_abs",
+   "sha256_text": "07ef4572b444a4bb02c79807b396f24e9c1f35f12ac64aa40c6d4f310a9cf9df"
+  },
+  {
+   "i": 49,
+   "doc_key": "NIPS_2016_560_abs",
+   "sha256_text": "09e509e48137dc142ca46de745da2e57b2d7352c7d4e82d3bdb7ef07798b4d1b"
+  },
+  {
+   "i": 12,
+   "doc_key": "C94-1091",
+   "sha256_text": "0a2ad18ae9f77e846608e7fec5a9b3100b4675c3ab4e4081a19fcbf4a3bad5b5"
+  },
+  {
+   "i": 37,
+   "doc_key": "N04-1022",
+   "sha256_text": "0b3a27eaeb73fcf340228c3607c1e1b9274bfe760fb058a2b28ee6afb0286bd2"
+  },
+  {
+   "i": 96,
+   "doc_key": "CVPR_2004_30_abs",
+   "sha256_text": "10aeeef318b615df578da878b3dcbe526185582cde5a91bcad19d36449405dbd"
+  },
+  {
+   "i": 39,
+   "doc_key": "E06-1022",
+   "sha256_text": "10b8620be4ed496884d1b02b9677629be4f2ff62c163a723a32ef4699c054238"
+  },
+  {
+   "i": 35,
+   "doc_key": "C04-1011",
+   "sha256_text": "14a8df928bfb32bf9580bd3740c5dd297305246774cd775440dd13cba6858372"
+  },
+  {
+   "i": 75,
+   "doc_key": "INTERSPEECH_2006_21_abs",
+   "sha256_text": "15bc8cd5489ad2eff12dc5084cb9bf9030eae527f9ea39291748b2c91beccae4"
+  },
+  {
+   "i": 59,
+   "doc_key": "J82-3002",
+   "sha256_text": "1f1fe8a2e4c9fccac90835a3ba327a243a0f3d2911227ab684282f7e604e7729"
+  },
+  {
+   "i": 63,
+   "doc_key": "P01-1056",
+   "sha256_text": "21cd50c11942eb3852d728e2bf47f331c5d7d15bc0adac7d2d7d0c33519a74f8"
+  },
+  {
+   "i": 0,
+   "doc_key": "X96-1059",
+   "sha256_text": "22a3e54d2b38f84284b879eb9be196ccb255269535607900a4664dfc44f4ed8f"
+  },
+  {
+   "i": 20,
+   "doc_key": "N06-1037",
+   "sha256_text": "2905072e5701c2a4102e5e2d2b1d8a8cd70b7086fab8414f17d553f27a22491a"
+  },
+  {
+   "i": 80,
+   "doc_key": "CVPR_1993_10_abs",
+   "sha256_text": "2a284846c448c01a6d57798035a5e72affde56a4b5b9e3f19052e7b980c11c58"
+  },
+  {
+   "i": 56,
+   "doc_key": "J86-4002",
+   "sha256_text": "2cb5fd4b4978d5e071217f9fec0ef5ba08950ca2ad22490613e137001e6ffa41"
+  },
+  {
+   "i": 85,
+   "doc_key": "A97-1020",
+   "sha256_text": "336cb764996e11e382a26317bb81afbcf461852a59c892ba55d1f979f90a56ff"
+  },
+  {
+   "i": 64,
+   "doc_key": "ICCV_2003_151_abs",
+   "sha256_text": "34e0147c1a7bc8b97bc57422c4d0d6bd47fc90fb882ac8dd9db78f4c3b568c92"
+  },
+  {
+   "i": 58,
+   "doc_key": "P05-1046",
+   "sha256_text": "35b59cab8cabd43b5cb8d9f3108699c23f575d4722dcb2fad742fa28fbc933cc"
+  }
+ ]
+}

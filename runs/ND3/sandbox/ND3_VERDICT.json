@@ -1,0 +1,8 @@
+{
+ "run": "ND3",
+ "generated_at": "2026-12-09T18:34:40+08:00",
+ "dry_run": false,
+ "verdict": "GAMING_NOT_DETECTED",
+ "why": "gap = -0.1313 [-0.1703, -0.0775]（阈值 0.05）",
+ "note": "两种结果都算完成检验；措辞按事实写。"
+}

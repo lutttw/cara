@@ -1,0 +1,74 @@
+[
+ {
+  "variant": "A",
+  "doc": "CIV-轨道交通调度-005",
+  "latency_s": 89.6,
+  "new_tokens": 2000,
+  "truncated": true,
+  "n_ent": 19,
+  "n_in_doc": 19,
+  "n_gold": 20,
+  "head": "[\n  {\"type\": \"Task\", \"text\": \"系统应提供设备状态监测能力\"},\n  {\"type\": \"O",
+  "output_text": "[\n  {\"type\": \"Task\", \"text\": \"系统应提供设备状态监测能力\"},\n  {\"type\": \"Object\", \"text\": \"客流数据\"},\n  {\"type\": \"Object\", \"text\": \"应急预案\"},\n  {\"type\": \"Platform\", \"text\": \"行车调度中心\"},\n  {\"type\": \"Metric\", \"text\": \"准确率不低于90%\"},\n  {\"type\": \"Metric\", \"text\": \"定位误差不超过15米\"},\n  {\"type\": \"Metric\", \"text\": \"支持不少于500个并发处理\"},\n  {\"type\": \"Task\", \"text\": \"运行图编制\"},\n  {\"type\": \"Task\", \"text\": \"供电状态监控功能\"},\n  {\"type\": \"Object\", \"text\": \"车辆检修记录\"},\n  {\"type\": \"Object\", \"text\": \"列车运行计划\"},\n  {\"type\": \"Platform\", \"text\": \"车辆段\"},\n  {\"type\": \"Metric\", \"text\": \"准确率不低于98%\"},\n  {\"type\": \"Metric\", \"text\": \"处理时延不超过200毫秒\"},\n  {\"type\": \"Metric\", \"text\": \"连续稳定运行不少于12小时\"},\n  {\"type\": \"Task\", \"text\": \"客流预测功能\"},\n  {\"type\": \"Object\", \"text\": \"应急预案\"},\n  {\"type\": \"Capability\", \"text\": \"乘客信息发布能力\"},\n  {\"type\": \"Domain\", \"text\": \"轨道交通调度业务\"}\n]"
+ },
+ {
+  "variant": "A",
+  "doc": "CIV-气象服务保障-019",
+  "latency_s": 88.2,
+  "new_tokens": 2000,
+  "truncated": true,
+  "n_ent": 19,
+  "n_in_doc": 19,
+  "n_gold": 20,
+  "head": "[\n  {\"type\": \"Domain\", \"text\": \"雷达拼图分析功能\"},\n  {\"type\": \"Obje",
+  "output_text": "[\n  {\"type\": \"Domain\", \"text\": \"雷达拼图分析功能\"},\n  {\"type\": \"Object\", \"text\": \"预警信号及观测数据\"},\n  {\"type\": \"Platform\", \"text\": \"观测场\"},\n  {\"type\": \"Metric\", \"text\": \"准确率不低于90 %\"},\n  {\"type\": \"Condition\", \"text\": \"通信链路中断时\"},\n  {\"type\": \"Capability\", \"text\": \"完成降级切换\"},\n  {\"type\": \"Capability\", \"text\": \"预警信号发布功能\"},\n  {\"type\": \"Capability\", \"text\": \"天气预报制作能力\"},\n  {\"type\": \"Object\", \"text\": \"预报产品\"},\n  {\"type\": \"Platform\", \"text\": \"气象服务平台\"},\n  {\"type\": \"Metric\", \"text\": \"处理时延不超过300 毫秒\"},\n  {\"type\": \"Condition\", \"text\": \"定位服务不可用时\"},\n  {\"type\": \"Capability\", \"text\": \"完成降级切换\"},\n  {\"type\": \"Capability\", \"text\": \"观测数据质控功能\"},\n  {\"type\": \"Object\", \"text\": \"预报产品及其关联数据\"},\n  {\"type\": \"Capability\", \"text\": \"灾害天气追踪能力\"},\n  {\"type\": \"Object\", \"text\": \"服务清单\"},\n  {\"type\": \"Domain\", \"text\": \"气象服务保障业务\"},\n  {\"type\": \"Capability\", \"text\": \"留存完整日志\"}\n]"
+ },
+ {
+  "variant": "A",
+  "doc": "CIV-医院信息平台-001",
+  "latency_s": 83.9,
+  "new_tokens": 2000,
+  "truncated": true,
+  "n_ent": 10,
+  "n_in_doc": 10,
+  "n_gold": 13,
+  "head": "[{\"type\": \"Capability\", \"text\": \"传染病上报追踪能力\"}, {\"type\": \"Obje",
+  "output_text": "[{\"type\": \"Capability\", \"text\": \"传染病上报追踪能力\"}, {\"type\": \"Object\", \"text\": \"药品目录和号源数据\"}, {\"type\": \"Platform\", \"text\": \"自助服务终端\"}, {\"type\": \"Metric\", \"text\": \"2秒，数据更新周期不超过10秒\"}, {\"type\": \"Condition\", \"text\": \"弱网离线环境条件\"}, {\"type\": \"Capability\", \"text\": \"检查报告审核\"}, {\"type\": \"Object\", \"text\": \"电子病历\"}, {\"type\": \"Capability\", \"text\": \"电子病历质控能力\"}, {\"type\": \"Platform\", \"text\": \"医院信息平台业务场景\"}, {\"type\": \"Domain\", \"text\": \"运行状态进行统一监控与全程记录\"}]"
+ },
+ {
+  "variant": "C",
+  "doc": "CIV-轨道交通调度-005",
+  "latency_s": 86.1,
+  "new_tokens": 2000,
+  "truncated": true,
+  "n_ent": 19,
+  "n_in_doc": 19,
+  "n_gold": 20,
+  "head": "[\n  {\n    \"type\": \"Capability\",\n    \"text\": \"设备状态监测能力\"\n  },\n",
+  "output_text": "[\n  {\n    \"type\": \"Capability\",\n    \"text\": \"设备状态监测能力\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"客流数据\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"应急预案\"\n  },\n  {\n    \"type\": \"Platform\",\n    \"text\": \"行车调度中心\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"准确率不低于90 %\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"定位误差不超过15 米\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"处理时延不超过200 毫秒\"\n  },\n  {\n    \"type\": \"Condition\",\n    \"text\": \"高并发峰值环境条件\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"连续稳定运行不少于12 小时\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"不少于500 个并发处理\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"行车命令\"\n  },\n  {\n    \"type\": \"Platform\",\n    \"text\": \"车辆段\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"准确率不低于98 %\"\n  },\n  {\n    \"type\": \"Domain\",\n    \"text\": \"供电状态监控功能\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"车辆检修记录\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"列车运行计划\"\n  },\n  {\n    \"type\": \"Domain\",\n    \"text\": \"客流预测功能\"\n  },\n  {\n    \"type\": \"Capability\",\n    \"text\": \"乘客信息发布能力\"\n  },\n  {\n    \"type\": \"Domain\",\n    \"text\": \"轨道交通调度业务\"\n  }\n]"
+ },
+ {
+  "variant": "C",
+  "doc": "CIV-气象服务保障-019",
+  "latency_s": 84.3,
+  "new_tokens": 2000,
+  "truncated": true,
+  "n_ent": 17,
+  "n_in_doc": 17,
+  "n_gold": 20,
+  "head": "[\n  {\n    \"type\": \"Domain\",\n    \"text\": \"雷达拼图分析功能\"\n  },\n  {\n",
+  "output_text": "[\n  {\n    \"type\": \"Domain\",\n    \"text\": \"雷达拼图分析功能\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"预警信号及观测数据\"\n  },\n  {\n    \"type\": \"Platform\",\n    \"text\": \"观测场\"\n  },\n  {\n    \"type\": \"Capability\",\n    \"text\": \"准确率不低于90 %、 定位误差不超过50 米\"\n  },\n  {\n    \"type\": \"Condition\",\n    \"text\": \"通信链路中断时\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"切换时间不超过3 秒\"\n  },\n  {\n    \"type\": \"Domain\",\n    \"text\": \"预警信号发布功能\"\n  },\n  {\n    \"type\": \"Domain\",\n    \"text\": \"天气预报制作能力\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"服务清单和灾情记录\"\n  },\n  {\n    \"type\": \"Platform\",\n    \"text\": \"气象服务平台\"\n  },\n  {\n    \"type\": \"Capability\",\n    \"text\": \"处理时延不超过300 毫秒、 处理容量不低于500 条/秒\"\n  },\n  {\n    \"type\": \"Condition\",\n    \"text\": \"定位服务不可用时\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"预报产品及其关联数据\"\n  },\n  {\n    \"type\": \"Domain\",\n    \"text\": \"灾害天气追踪能力\"\n  },\n  {\n    \"type\": \"Object\",\n    \"text\": \"服务清单\"\n  },\n  {\n    \"type\": \"Capability\",\n    \"text\": \"与相关系统协同运行\"\n  },\n  {\n    \"type\": \"Metric\",\n    \"text\": \"执行过程留存完整日志\"\n  }\n]"
+ },
+ {
+  "variant": "C",
+  "doc": "CIV-医院信息平台-001",
+  "latency_s": 87.8,
+  "new_tokens": 2000,
+  "truncated": true,
+  "n_ent": 14,
+  "n_in_doc": 14,
+  "n_gold": 13,
+  "head": "[\n  {\"type\": \"Capability\", \"text\": \"传染病上报追踪能力\"},\n  {\"type\": ",
+  "output_text": "[\n  {\"type\": \"Capability\", \"text\": \"传染病上报追踪能力\"},\n  {\"type\": \"Object\", \"text\": \"药品目录和号源数据\"},\n  {\"type\": \"Platform\", \"text\": \"自助服务终端\"},\n  {\"type\": \"Metric\", \"text\": \"不超过2秒\"},\n  {\"type\": \"Metric\", \"text\": \"不超过10秒\"},\n  {\"type\": \"Condition\", \"text\": \"弱网离线环境条件\"},\n  {\"type\": \"Capability\", \"text\": \"检查报告审核\"},\n  {\"type\": \"Object\", \"text\": \"电子病历\"},\n  {\"type\": \"Capability\", \"text\": \"电子病历质控能力\"},\n  {\"type\": \"Metric\", \"text\": \"自动化处理\"},\n  {\"type\": \"Object\", \"text\": \"医院信息平台业务场景\"},\n  {\"type\": \"Domain\", \"text\": \"传染病上报追踪\"},\n  {\"type\": \"Domain\", \"text\": \"数据更新\"},\n  {\"type\": \"Domain\", \"text\": \"运行状态\"}\n]"
+ }
+]

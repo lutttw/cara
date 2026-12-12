@@ -1,0 +1,90 @@
+{
+ "run": "ND1",
+ "made_at": "2026-12-10 15:27:42",
+ "released_copies": [
+  {
+   "rel": "ND1_CONVENTION_STATEMENT.md",
+   "frozen_sha256": "57cd1bfe1a75f9e5b216afe5bf0640b80eb9493f5558e4a4e463155783bd9b06",
+   "released_sha256": "d9aceb8a6922e6c0aaafa4a2250c97cae01b305b668d4fc652347133597e4886",
+   "substitutions": [
+    {
+     "from": "(the signed name line; content withheld in the blind copy)",
+     "to": "（作者姓名——双盲评审期隐去；2026-12-09 依数据所有者在对话中对上述声明内容下达的\"签字\"指令，由助手代为填写；见偏差记录第 4 条）",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "rel": "nd1_pipeline.py",
+   "frozen_sha256": "a7235e21864e3500d5b18f7716c20b96070cf7b0aa9fda513f3a2b230040776a",
+   "released_sha256": "83b1757730c96de888266f7ced14bf40f83ef6240dca7cee0abc21431bb532aa",
+   "substitutions": [
+    {
+     "from": "REL = r'(project root)\\<release-tree>'",
+     "to": "REL = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))  # release: repository root",
+     "count": 1
+    },
+    {
+     "from": "    c = os.environ.get('HF_HUB_CACHE')",
+     "to": "    c = os.environ.get('HF_HUB_CACHE', '')",
+     "count": 1
+    },
+    {
+     "from": "    h = os.environ.get('HF_HOME')",
+     "to": "    h = os.environ.get('HF_HOME', '')",
+     "count": 1
+    },
+    {
+     "from": "    return os.path.join(os.path.expanduser('~'), '.cache', 'huggingface', 'hub')",
+     "to": "    return os.path.join(os.path.expanduser('~'), '.cache', 'huggingface', 'hub')  # noqa: user home",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "rel": "logs/ND1_ACCESS_LOG.txt",
+   "frozen_sha256": "c0e9909464f32dcb9e5df1390b59ff0ebe08df7ceb9f1670d14a8564cc12c665",
+   "released_sha256": "852adf02e8e9721c1185e0c27c1aafbd640a8e4a838dbec52cfb82eb02f311b1",
+   "substitutions": [
+    {
+     "from": "compute-apps process table (multi-line)",
+     "to": "compute-apps: （整机进程表在盲评副本中隐去——含他线进程路径与本机用户名）",
+     "count": 1
+    },
+    {
+     "from": "(absolute project-root paths in logged file names)",
+     "to": "(project root)",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "rel": "logs/ND1_PROGRESS.md",
+   "frozen_sha256": "286a0b3d7ab1be8ecdf0f80b30db37b80e215045a9c7c439065724e0305899fa",
+   "released_sha256": "286a0b3d7ab1be8ecdf0f80b30db37b80e215045a9c7c439065724e0305899fa",
+   "substitutions": [
+    {
+     "from": "compute-apps process table (multi-line)",
+     "to": "compute-apps: （整机进程表在盲评副本中隐去——含他线进程路径与本机用户名）",
+     "count": 0
+    },
+    {
+     "from": "(absolute project-root paths in logged file names)",
+     "to": "(project root)",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "rel": "ND1_PIPELINE_BUILD.json",
+   "frozen_sha256": "de4f870a5a2054c177f93d6e91fee336066e19fd52ee3cb804d1b91947b2e232",
+   "released_sha256": "bb3bcd62b6622c359148fe2e55d79b65109aacf9629a940784cbee1bdf73a88b"
+  },
+  {
+   "rel": "ND1_PREREG_PINS.json",
+   "frozen_sha256": "9ae8b300f7483bac31fe72688e3be33b161bd7f952d5d0d3a41edf0a0a0aca00",
+   "released_sha256": "b887492c14777536fd21afa99b20d7bc55656cb4c46767f257ca1f8c3b7894ab"
+  }
+ ],
+ "note": "ND1_CONVENTION_STATEMENT.md 的冻结原件保留在实验工作区（含作者签名），录用后随身份信息一并公开"
+}

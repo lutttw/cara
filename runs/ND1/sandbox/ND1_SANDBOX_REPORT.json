@@ -1,0 +1,50 @@
+{
+ "scope": "sandbox",
+ "n_calls": 6,
+ "parse_failures": [],
+ "latency_s": [
+  7.0,
+  11.2,
+  13.2,
+  16.5,
+  16.8,
+  21.7
+ ],
+ "n_out": [
+  566,
+  301,
+  452,
+  342,
+  183,
+  378
+ ],
+ "truncated_900": 0,
+ "strict_A0_raw": 0.694,
+ "strict_A1_vcap": 0.9697,
+ "rule_table": [
+  "具备",
+  "实现",
+  "提供",
+  "支持"
+ ],
+ "threshold_derivation": {
+  "rule": "gap between the lowest lower bound of the configurations that meet the other conditions and the highest of those that do not; midpoint rounded down to 0.05",
+  "satisfying": {
+   "A1": 0.9090909090909091,
+   "A2": 0.9090909090909091
+  },
+  "not_satisfying": {
+   "A0": 0.5581395348837208
+  },
+  "gap": [
+   0.5581395348837208,
+   0.9090909090909091
+  ],
+  "midpoint": 0.733615,
+  "rounded_down": 0.7,
+  "floor": 0.7,
+  "rule_identified": true
+ },
+ "elapsed_s": 114.5,
+ "made_at": "2026-12-09T14:49:59+08:00"
+}

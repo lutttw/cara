@@ -1,0 +1,369 @@
+CHAIN START 2026-12-06 10:16:29 | gpu 1275 MiB
+Exception in thread Thread-3 (_readerthread):
+Traceback (most recent call last):
+  File "<python-env>\Lib\threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "<python-env>\Lib\threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\subprocess.py", line 1615, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xba in position 2134: invalid start byte
+`torch_dtype` is deprecated! Use `dtype` instead!
+<python-env>\Lib\site-packages\transformers\modeling_utils.py:6105: UserWarning: expandable_segments not supported on this platform (Triggered internally at <pytorch-build>/c10/cuda/CUDAAllocatorConfig.h:39.)
+  _ = torch.empty(byte_count // factor, dtype=torch.float16, device=device, requires_grad=False)
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:08<00:26,  8.95s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:17<00:17,  8.68s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:19<00:05,  5.76s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:23<00:00,  5.03s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:23<00:00,  5.91s/it]
+--- [qwen2.5-7b] loaded in 25s, 5 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.30s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.18s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.17s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.10s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.14s/it]
+--- [qwen2.5-7b] loaded in 9s, 5 docs
+{
+ "n_calls": 10,
+ "parse_failures": [],
+ "latency_s": {
+  "U": [
+   13.7,
+   22.5,
+   30.4,
+   30.5,
+   31.2
+  ],
+  "R": [
+   7.9,
+   9.6,
+   12.7,
+   13.4,
+   13.8
+  ]
+ },
+ "n_out": {
+  "U": [
+   900,
+   900,
+   402,
+   900,
+   689
+  ],
+  "R": [
+   233,
+   389,
+   379,
+   377,
+   266
+  ]
+ },
+ "truncated_900": 3,
+ "strict_U_raw": 0.6025,
+ "strict_R_raw": 0.9654,
+ "strict_R_vcap": 0.9654
+}
+沙盘通过。
+Exception in thread Thread-3 (_readerthread):
+Traceback (most recent call last):
+  File "<python-env>\Lib\threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "<python-env>\Lib\threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\subprocess.py", line 1615, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xba in position 2134: invalid start byte
+`torch_dtype` is deprecated! Use `dtype` instead!
+<python-env>\Lib\site-packages\transformers\modeling_utils.py:6105: UserWarning: expandable_segments not supported on this platform (Triggered internally at <pytorch-build>/c10/cuda/CUDAAllocatorConfig.h:39.)
+  _ = torch.empty(byte_count // factor, dtype=torch.float16, device=device, requires_grad=False)
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.33s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.22s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.21s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.12s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.16s/it]
+--- [qwen2.5-7b] loaded in 9s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[qwen2.5-7b] 10/50 docs, 167s
+[qwen2.5-7b] 20/50 docs, 350s
+[qwen2.5-7b] 30/50 docs, 495s
+[qwen2.5-7b] 40/50 docs, 627s
+[qwen2.5-7b] 50/50 docs, 794s
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:09<00:36,  9.09s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:18<00:27,  9.21s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:27<00:18,  9.20s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:34<00:08,  8.43s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:37<00:00,  6.43s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:37<00:00,  7.54s/it]
+--- [qwen3-8b] loaded in 39s, 50 docs
+[qwen3-8b] 10/50 docs, 227s
+[qwen3-8b] 20/50 docs, 478s
+[qwen3-8b] 30/50 docs, 663s
+[qwen3-8b] 40/50 docs, 824s
+[qwen3-8b] 50/50 docs, 1054s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:14<00:43, 14.34s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:28<00:29, 14.50s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:43<00:14, 14.57s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:46<00:00,  9.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:46<00:00, 11.61s/it]
+--- [llama3.1-8b] loaded in 47s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[llama3.1-8b] 10/50 docs, 263s
+[llama3.1-8b] 20/50 docs, 501s
+[llama3.1-8b] 30/50 docs, 713s
+[llama3.1-8b] 40/50 docs, 873s
+[llama3.1-8b] 50/50 docs, 1101s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:11<00:35, 11.74s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:22<00:22, 11.26s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:31<00:10, 10.35s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:33<00:00,  6.97s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:33<00:00,  8.43s/it]
+--- [falcon3-7b] loaded in 35s, 50 docs
+[falcon3-7b] 10/50 docs, 243s
+[falcon3-7b] 20/50 docs, 500s
+[falcon3-7b] 30/50 docs, 706s
+[falcon3-7b] 40/50 docs, 888s
+[falcon3-7b] 50/50 docs, 1112s
+RUN DONE -> <workdir>/E3_v18_fresh/v18_A_U.jsonl
+Exception in thread Thread-3 (_readerthread):
+Traceback (most recent call last):
+  File "<python-env>\Lib\threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "<python-env>\Lib\threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\subprocess.py", line 1615, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xba in position 2134: invalid start byte
+`torch_dtype` is deprecated! Use `dtype` instead!
+<python-env>\Lib\site-packages\transformers\modeling_utils.py:6105: UserWarning: expandable_segments not supported on this platform (Triggered internally at <pytorch-build>/c10/cuda/CUDAAllocatorConfig.h:39.)
+  _ = torch.empty(byte_count // factor, dtype=torch.float16, device=device, requires_grad=False)
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:09<00:27,  9.07s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:18<00:18,  9.40s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:28<00:09,  9.41s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:36<00:00,  9.19s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:36<00:00,  9.25s/it]
+--- [qwen2.5-7b] loaded in 39s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[qwen2.5-7b] 10/50 docs, 125s
+[qwen2.5-7b] 20/50 docs, 227s
+[qwen2.5-7b] 30/50 docs, 334s
+[qwen2.5-7b] 40/50 docs, 407s
+[qwen2.5-7b] 50/50 docs, 512s
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:09<00:36,  9.22s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:18<00:27,  9.21s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:27<00:18,  9.26s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:35<00:08,  8.50s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:37<00:00,  6.47s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:37<00:00,  7.59s/it]
+--- [qwen3-8b] loaded in 39s, 50 docs
+[qwen3-8b] 10/50 docs, 256s
+[qwen3-8b] 20/50 docs, 478s
+[qwen3-8b] 30/50 docs, 668s
+[qwen3-8b] 40/50 docs, 852s
+[qwen3-8b] 50/50 docs, 1120s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:14<00:43, 14.48s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:28<00:28, 14.40s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:43<00:14, 14.56s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:46<00:00,  9.93s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:46<00:00, 11.61s/it]
+--- [llama3.1-8b] loaded in 47s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[llama3.1-8b] 10/50 docs, 262s
+[llama3.1-8b] 20/50 docs, 475s
+[llama3.1-8b] 30/50 docs, 737s
+[llama3.1-8b] 40/50 docs, 929s
+[llama3.1-8b] 50/50 docs, 1190s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:12<00:36, 12.07s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:23<00:23, 11.60s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:32<00:10, 10.66s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  7.18s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  8.68s/it]
+--- [falcon3-7b] loaded in 36s, 50 docs
+[falcon3-7b] 10/50 docs, 280s
+[falcon3-7b] 20/50 docs, 520s
+[falcon3-7b] 30/50 docs, 764s
+[falcon3-7b] 40/50 docs, 965s
+[falcon3-7b] 50/50 docs, 1218s
+RUN DONE -> <workdir>/E3_v18_fresh/v18_A_R.jsonl
+Exception in thread Thread-3 (_readerthread):
+Traceback (most recent call last):
+  File "<python-env>\Lib\threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "<python-env>\Lib\threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\subprocess.py", line 1615, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xba in position 2134: invalid start byte
+`torch_dtype` is deprecated! Use `dtype` instead!
+<python-env>\Lib\site-packages\transformers\modeling_utils.py:6105: UserWarning: expandable_segments not supported on this platform (Triggered internally at <pytorch-build>/c10/cuda/CUDAAllocatorConfig.h:39.)
+  _ = torch.empty(byte_count // factor, dtype=torch.float16, device=device, requires_grad=False)
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:08<00:26,  8.77s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:17<00:17,  8.84s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:26<00:08,  8.88s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  8.62s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  8.70s/it]
+--- [qwen2.5-7b] loaded in 36s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[qwen2.5-7b] 10/50 docs, 170s
+[qwen2.5-7b] 20/50 docs, 323s
+[qwen2.5-7b] 30/50 docs, 465s
+[qwen2.5-7b] 40/50 docs, 597s
+[qwen2.5-7b] 50/50 docs, 761s
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:09<00:37,  9.28s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:18<00:28,  9.37s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:28<00:18,  9.49s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:35<00:08,  8.68s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:38<00:00,  6.55s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:38<00:00,  7.71s/it]
+--- [qwen3-8b] loaded in 40s, 50 docs
+[qwen3-8b] 10/50 docs, 227s
+[qwen3-8b] 20/50 docs, 445s
+[qwen3-8b] 30/50 docs, 621s
+[qwen3-8b] 40/50 docs, 812s
+[qwen3-8b] 50/50 docs, 1026s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:14<00:44, 14.85s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:29<00:30, 15.00s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:45<00:15, 15.04s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:48<00:00, 10.31s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:48<00:00, 12.03s/it]
+--- [llama3.1-8b] loaded in 49s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[llama3.1-8b] 10/50 docs, 219s
+[llama3.1-8b] 20/50 docs, 454s
+[llama3.1-8b] 30/50 docs, 606s
+[llama3.1-8b] 40/50 docs, 823s
+[llama3.1-8b] 50/50 docs, 1025s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:11<00:35, 11.69s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:22<00:22, 11.17s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:31<00:10, 10.29s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:33<00:00,  6.93s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:33<00:00,  8.38s/it]
+--- [falcon3-7b] loaded in 34s, 50 docs
+[falcon3-7b] 10/50 docs, 223s
+[falcon3-7b] 20/50 docs, 447s
+[falcon3-7b] 30/50 docs, 647s
+[falcon3-7b] 40/50 docs, 861s
+[falcon3-7b] 50/50 docs, 1079s
+RUN DONE -> <workdir>/E3_v18_fresh/v18_B_U.jsonl
+Exception in thread Thread-3 (_readerthread):
+Traceback (most recent call last):
+  File "<python-env>\Lib\threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "<python-env>\Lib\threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\subprocess.py", line 1615, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xba in position 2076: invalid start byte
+`torch_dtype` is deprecated! Use `dtype` instead!
+<python-env>\Lib\site-packages\transformers\modeling_utils.py:6105: UserWarning: expandable_segments not supported on this platform (Triggered internally at <pytorch-build>/c10/cuda/CUDAAllocatorConfig.h:39.)
+  _ = torch.empty(byte_count // factor, dtype=torch.float16, device=device, requires_grad=False)
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:08<00:26,  8.97s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:18<00:18,  9.05s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:27<00:09,  9.01s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:35<00:00,  8.70s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:35<00:00,  8.82s/it]
+--- [qwen2.5-7b] loaded in 37s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[qwen2.5-7b] 10/50 docs, 144s
+[qwen2.5-7b] 20/50 docs, 246s
+[qwen2.5-7b] 30/50 docs, 346s
+[qwen2.5-7b] 40/50 docs, 454s
+[qwen2.5-7b] 50/50 docs, 546s
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:09<00:36,  9.01s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:18<00:27,  9.05s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:27<00:18,  9.10s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:34<00:08,  8.33s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:37<00:00,  6.33s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:37<00:00,  7.43s/it]
+--- [qwen3-8b] loaded in 38s, 50 docs
+[qwen3-8b] 10/50 docs, 220s
+[qwen3-8b] 20/50 docs, 440s
+[qwen3-8b] 30/50 docs, 658s
+[qwen3-8b] 40/50 docs, 884s
+[qwen3-8b] 50/50 docs, 1115s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:14<00:44, 14.82s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:29<00:29, 14.98s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:44<00:15, 15.02s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:48<00:00, 10.29s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:48<00:00, 12.00s/it]
+--- [llama3.1-8b] loaded in 49s, 50 docs
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[llama3.1-8b] 10/50 docs, 239s
+[llama3.1-8b] 20/50 docs, 431s
+[llama3.1-8b] 30/50 docs, 605s
+[llama3.1-8b] 40/50 docs, 853s
+[llama3.1-8b] 50/50 docs, 1048s
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:12<00:36, 12.18s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:23<00:23, 11.69s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:32<00:10, 10.67s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  7.17s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  8.70s/it]
+--- [falcon3-7b] loaded in 36s, 50 docs
+[falcon3-7b] 10/50 docs, 279s
+[falcon3-7b] 20/50 docs, 490s
+[falcon3-7b] 30/50 docs, 722s
+[falcon3-7b] 40/50 docs, 945s
+[falcon3-7b] 50/50 docs, 1149s
+RUN DONE -> <workdir>/E3_v18_fresh/v18_B_R.jsonl
+VERDICT: CERTIFY
+  [A] R: η=0.0629 strict=0.9787 单调=True guard=0.9989 → PASS
+  [A] F_r: η=0.0398 strict=0.9909 单调=True guard=1.0 → PASS
+  [B] R: η=0.0899 strict=0.9701 单调=True guard=1.0046 → PASS
+  [B] F_r: η=0.0473 strict=0.9897 单调=True guard=1.0 → PASS
+CHAIN END rc=0 2026-12-06 14:45:00

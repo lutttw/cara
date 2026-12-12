@@ -1,0 +1,239 @@
+{
+  "survey": "E7 - acceptance/quality statistics reported by LLM-annotation papers cited in CARA Sections 1-2 and Table 1",
+  "survey_date": "2026-12-06",
+  "manuscript": "CARA: constructive-reference audit, repair and re-audit for accepting LLM annotation configurations (ESWA submission)",
+  "verification_status_definitions": {
+    "VERIFIED-FULLTEXT": "paper text beyond the abstract retrieved on 2026-12-06",
+    "VERIFIED-ABSTRACT": "abstract or publisher-deposited landing-page record retrieved; full text not retrieved",
+    "UNREACHABLE": "page or PDF could not be retrieved; only metadata (if any) verified"
+  },
+  "works": [
+    {
+      "bib_key": "ding2023",
+      "reference": "Ding, Qin, Liu, Chia, Li, Joty, Bing. Is GPT-3 a good data annotator? ACL 2023, pp. 11173-11195",
+      "identifier": "DOI 10.18653/v1/2023.acl-long.626",
+      "statistic_type": ["comparison_against_human_or_benchmark_gold"],
+      "what_it_reports": "GPT-3 annotations evaluated against traditional (human) annotation methods across tasks; metric detail not in retrieved abstract",
+      "quote": "evaluate the performance of GPT-3 as a data annotator by comparing it with traditional data annotation methods",
+      "quote_location": "Abstract, ACL Anthology landing page",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://aclanthology.org/2023.acl-long.626/"
+    },
+    {
+      "bib_key": "ziems2024",
+      "reference": "Ziems, Held, Shaikh, Chen, Zhang, Yang. Can large language models transform computational social science? Computational Linguistics 50(1):237-291, 2024",
+      "identifier": "DOI 10.1162/coli_a_00502; ACL Anthology 2024.cl-1.8",
+      "statistic_type": ["comparison_against_human_or_benchmark_gold", "agreement_with_humans_unspecified_coefficient"],
+      "what_it_reports": "13 LLMs on 25 CSS benchmarks; classification agreement with humans described as 'fair' without a coefficient in the abstract",
+      "quote": "LLMs fail to outperform the best fine-tuned models but still achieve fair levels of agreement with humans",
+      "quote_location": "Abstract, ACL Anthology 2024.cl-1.8",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://aclanthology.org/2024.cl-1.8/"
+    },
+    {
+      "bib_key": "gilardi2023",
+      "reference": "Gilardi, Alizadeh, Kubli. ChatGPT outperforms crowd workers for text-annotation tasks. PNAS 120(30):e2305016120, 2023",
+      "identifier": "DOI 10.1073/pnas.2305016120; arXiv:2303.15056",
+      "statistic_type": ["uncorrected_agreement_or_consistency", "comparison_against_human_or_benchmark_gold"],
+      "what_it_reports": "ChatGPT zero-shot accuracy versus crowd workers (4/5 tasks) and raw intercoder agreement exceeding crowd workers and trained annotators",
+      "quote": "ChatGPT's intercoder agreement exceeds that of both crowd-workers and trained annotators for all tasks",
+      "quote_location": "Abstract, arXiv:2303.15056 (PNAS page returned HTTP 403)",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2303.15056"
+    },
+    {
+      "bib_key": "li2023coannot",
+      "reference": "Li, Shi, Ziems, Kan, Chen, Liu, Yang. CoAnnotating. EMNLP 2023, pp. 1487-1505",
+      "identifier": "DOI 10.18653/v1/2023.emnlp-main.92",
+      "statistic_type": ["comparison_against_human_or_benchmark_gold", "uncertainty_guided_allocation_mechanism"],
+      "what_it_reports": "Uncertainty-guided human-LLM work allocation; quality read as task performance versus random-allocation baseline (detail in unretrieved PDF)",
+      "quote": "with up to 21% performance improvement over random baseline",
+      "quote_location": "Abstract, ACL Anthology landing page",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://aclanthology.org/2023.emnlp-main.92/"
+    },
+    {
+      "bib_key": "xiao2023freeal",
+      "reference": "Xiao, Dong, Zhao, Wu, Lin, Chen, Wang. FreeAL. EMNLP 2023, pp. 14520-14535",
+      "identifier": "DOI 10.18653/v1/2023.emnlp-main.896",
+      "statistic_type": ["comparison_against_human_or_benchmark_gold", "slm_filtered_llm_labels_mechanism"],
+      "what_it_reports": "Human-free active learning: LLM annotations filtered by a small model; quality read as zero-shot accuracy on eight benchmark datasets",
+      "quote": "Extensive experiments on eight benchmark datasets demonstrate that FreeAL largely enhances the zero-shot performances for both SLM and LLM without any human supervision",
+      "quote_location": "Abstract, ACL Anthology landing page",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://aclanthology.org/2023.emnlp-main.896/"
+    },
+    {
+      "bib_key": "wang2023sc",
+      "reference": "Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. Self-consistency improves chain of thought reasoning in language models. ICLR 2023",
+      "identifier": "arXiv:2203.11171",
+      "statistic_type": ["majority_vote_or_self_consistency_mechanism", "accuracy_on_benchmark_gold"],
+      "what_it_reports": "Self-consistency (most consistent answer over sampled reasoning paths) as quality mechanism; accuracy gains on benchmark gold, e.g. GSM8K +17.9%",
+      "quote": "selects the most consistent answer by marginalizing out the sampled reasoning paths",
+      "quote_location": "Abstract, arXiv:2203.11171",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+      "bib_key": "tornberg2024coders",
+      "reference": "Törnberg. Large language models outperform expert coders and supervised classifiers at annotating political social media messages. Social Science Computer Review 43(6):1181-1195",
+      "identifier": "DOI 10.1177/08944393241286471",
+      "statistic_type": ["comparison_against_human_or_benchmark_gold", "agreement_statistic_unnamed"],
+      "what_it_reports": "GPT-4 accuracy above supervised models and human coders across 11 countries; raw inter-coder reliability figure with the statistic unnamed in the abstract",
+      "quote": "In the US context, it achieves an accuracy of 0.934 and an inter-coder reliability of 0.982",
+      "quote_location": "Abstract, publisher-deposited Crossref record for the DOI (Sage page timed out)",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "Crossref metadata API, DOI 10.1177/08944393241286471"
+    },
+    {
+      "bib_key": "reiss2023reliability",
+      "reference": "Reiss. Testing the reliability of ChatGPT for text annotation and classification: a cautionary remark, 2023",
+      "identifier": "arXiv:2304.11085",
+      "statistic_type": ["uncorrected_agreement_or_consistency", "human_annotated_validation_advised"],
+      "what_it_reports": "Consistency of ChatGPT zero-shot annotation across repetitions and prompt variants against reliability thresholds; validation against human-annotated data advised",
+      "quote": "consistency in ChatGPT's classification output can fall short of scientific thresholds for reliability",
+      "quote_location": "Abstract, arXiv:2304.11085",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2304.11085"
+    },
+    {
+      "bib_key": "khan2025emotions",
+      "reference": "Khan, Khan, Li, Ullah, Zhao. Leveraging large language model ChatGPT for enhanced understanding of end-user emotions in social media feedbacks. Expert Systems with Applications 261:125524, 2025",
+      "identifier": "DOI 10.1016/j.eswa.2024.125524",
+      "statistic_type": ["negotiated_consensus_as_truth_set"],
+      "what_it_reports": "Human-ChatGPT annotation disagreements resolved by a second ChatGPT negotiation round; reconciled conflict-free labels used as the truth set for classifiers (no independent gold). The Cohen's kappa = 0.40 figure attributed to this paper by the manuscript sits in paywalled sections and was NOT verifiable here",
+      "quote": "ChatGPT is utilized as a negotiator to develop a single truth set by removing conflict between the human annotators and ChatGPT",
+      "quote_location": "Introduction, contribution list (publisher full-text page, ScienceDirect)",
+      "verification_status": "VERIFIED-FULLTEXT",
+      "retrieval_channel": "https://www.sciencedirect.com/science/article/abs/pii/S0957417424023911"
+    },
+    {
+      "bib_key": "wang2027cxr",
+      "reference": "Wang, Figueredo, Li, Chen. Standardizing longitudinal chest X-ray report evaluation via large language model annotation. Expert Systems with Applications 333:134237, 2027",
+      "identifier": "DOI 10.1016/j.eswa.2026.134237; preprint arXiv:2601.16753",
+      "statistic_type": ["comparison_against_human_or_benchmark_gold"],
+      "what_it_reports": "Five LLMs evaluated on 500 manually annotated reports; F1 gains over existing annotation solutions (11.3% detection, 5.3% tracking). Note: arXiv title says 'Radiology Report Evaluation' while journal/bib title says 'chest X-ray report evaluation'; same authors/DOI/venue",
+      "quote": "We evaluate and compare five mainstream LLMs on these two tasks using 500 manually annotated reports",
+      "quote_location": "Abstract, arXiv:2601.16753",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2601.16753 and Crossref DOI record"
+    },
+    {
+      "bib_key": "scarinci2026",
+      "reference": "Scarinci, Negri, Impata, Khan, Martinez, Federico. SynthAVE: scalable synthetic labeling for e-commerce with LLM-arena validation. EMNLP 2026 Industry Track, pp. 497-518",
+      "identifier": "DOI 10.18653/2026.emnlp-industry.30",
+      "statistic_type": ["chance_corrected_coefficient", "comparison_against_human_or_benchmark_gold", "majority_vote_or_self_consistency_mechanism"],
+      "what_it_reports": "Majority-vote LLM-arena labels validated against expert labels with Cohen's kappa = 0.92 (95.0% agreement); disagreements adjudicated by experts; label quality estimated at 97.9%",
+      "quote": "The majority vote ensemble agrees with expert labels at Cohen's \u03ba = 0.92 (95.0% agreement)",
+      "quote_location": "Abstract, ACL Anthology landing page",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://aclanthology.org/2026.emnlp-industry.30/"
+    },
+    {
+      "bib_key": "zhu2025medagent",
+      "reference": "Zhu, Gu, Wang, Sang, Sui, Tang, Mi, Wang, Gao, Yao, Fu, Harrison, Yu, Ma. Auditing medical multi-agent AI reveals risks of false consensus, 2025",
+      "identifier": "arXiv:2510.10185",
+      "statistic_type": ["expert_validated_audit", "consensus_failure_statistics"],
+      "what_it_reports": "Expert-validated audit taxonomy of multi-agent consensus failures from execution logs; consensus processes scored against expert confirmation, not against agreement alone",
+      "quote": "final answers often substitute authority or majority count for evidence checking",
+      "quote_location": "Abstract, arXiv:2510.10185",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2510.10185"
+    },
+    {
+      "bib_key": "lian2026admitor",
+      "reference": "Lian, Chen, Qin, Teo. Label-free certification of LLM-generated optimization models: agreement across model families and data verification, 2026",
+      "identifier": "arXiv:2608.15565 (v7, 26 Nov 2026)",
+      "statistic_type": ["uncorrected_agreement_or_consistency", "comparison_against_human_or_benchmark_gold"],
+      "what_it_reports": "Certification by cross-family agreement (three model families must return the same value); certificate error rate audited against benchmark labels (587 certificates, 63 misses)",
+      "quote": "the error rate of such a certificate equals the share of data errors up to the odds of a shared modeling error",
+      "quote_location": "Abstract, arXiv:2608.15565",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2608.15565"
+    },
+    {
+      "bib_key": "ban2026spurious",
+      "reference": "Ban, Choi, Min, Kim, Kim, Lee, Song. Completing missing annotation: multi-agent debate for accurate and scalable relevant assessment for IR benchmarks, 2026",
+      "identifier": "arXiv:2602.06526 (accepted ICLR 2026)",
+      "statistic_type": ["accuracy_on_gold_implied", "ai_to_human_escalation", "agreement_based_debate_mechanism"],
+      "what_it_reports": "Agreement-based multi-round debate with AI-to-human escalation; quality read as labeling accuracy (95.2%) and human involvement (3.5%); expert-disconfirmation detail not in abstract",
+      "quote": "achieving 95.2% labeling accuracy with only 3.5% human involvement",
+      "quote_location": "Abstract, arXiv:2602.06526",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2602.06526"
+    },
+    {
+      "bib_key": "wang2026memory",
+      "reference": "Wang, Song. When the text is silent: memory shortcuts and the validity of LLM annotation under evidence insufficiency, 2026",
+      "identifier": "arXiv:2611.02273",
+      "statistic_type": ["constructed_controls_as_audit_reference"],
+      "what_it_reports": "Constructed counterfactual/control names (995 public figures, four matched controls each; >121,000 prompts per model) auditing whether LLM labels are supported by text; up to 17-point memory-shortcut effect",
+      "quote": "Trustworthy LLM annotation requires audits that test evidence absence, account for incentives in annotation instructions, and evaluate the attribute-specific trade-offs of mitigation",
+      "quote_location": "Conclusion (arXiv landing page)",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2611.02273"
+    },
+    {
+      "bib_key": "cheng2024annotation",
+      "reference": "Cheng, Mayya, Sedoc. To err is human; to annotate, SILICON? Toward robust reproducibility in LLM annotation, 2024",
+      "identifier": "arXiv:2412.14461 (v4, May 2026)",
+      "statistic_type": ["measurement_error_decomposition", "statistical_tests_against_gold"],
+      "what_it_reports": "Decomposition of LLM annotation error into guideline-, baseline-, prompt- and model-induced sources; validation across nine management research tasks by statistical tests",
+      "quote": "Empirical validation across nine management research tasks confirms that these interventions reduce measurement error",
+      "quote_location": "Abstract, arXiv:2412.14461",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://arxiv.org/abs/2412.14461"
+    },
+    {
+      "bib_key": "hossain",
+      "reference": "Hossain, Karip, Kabir, Shatabda, Islam. Systematic failure analysis of open-weight LLM annotators for classification tasks. EMNLP 2026, pp. 46409-46466",
+      "identifier": "DOI 10.18653/2026.emnlp-main.2037",
+      "statistic_type": ["uncorrected_agreement_or_consistency", "accuracy_on_reference_implied"],
+      "what_it_reports": "14 open-weight models on 51,189 instances; inter-prompt unanimity accuracy/coverage as quality signal; correctness implied by reference labels",
+      "quote": "Inter-prompt unanimity achieves 72\u201394% accuracy at 71\u201390% coverage on clean tasks",
+      "quote_location": "Abstract, ACL Anthology landing page",
+      "verification_status": "VERIFIED-ABSTRACT",
+      "retrieval_channel": "https://aclanthology.org/2026.emnlp-main.2037/"
+    },
+    {
+      "bib_key": "zhang2026noisellm",
+      "reference": "Zhang, Xu, Ji. NoiseLLM: JoT-guided LLM reasoning for label noise-robust cybersecurity event detection. Expert Systems with Applications 324:132572, 2026",
+      "identifier": "DOI 10.1016/j.eswa.2026.132572",
+      "statistic_type": [],
+      "what_it_reports": "Not retrievable: ScienceDirect page returned a captcha; Crossref and Semantic Scholar confirm metadata (title, authors Han Zhang, Bingzhi Xu, Li-Xia Ji; ESWA 2026; DOI) but carry no abstract, so no acceptance/quality statistic could be quoted",
+      "quote": null,
+      "quote_location": null,
+      "verification_status": "UNREACHABLE",
+      "retrieval_channel": "Crossref and Semantic Scholar metadata only"
+    }
+  ],
+  "landis_koch_1977": {
+    "bibliographic_verification": "VERIFIED via PubMed record PMID 843571: Landis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977 Mar;33(1):159-74.",
+    "original_fulltext_retrieved": false,
+    "original_fulltext_note": "JSTOR paywall; ScienceOpen HTTP 403; no open .edu/.ac.uk copy found on 2026-12-06",
+    "bands_source_retrieved": "Viera AJ, Garrett JM. Understanding Interobserver Agreement: The Kappa Statistic. Family Medicine 2005;37(5):360-3. Full text retrieved; its Table 2 reproduces 'a commonly cited scale' citing Landis & Koch as reference 3",
+    "bands": {
+      "< 0": "less than chance agreement",
+      "0.01-0.20": "slight agreement",
+      "0.21-0.40": "fair agreement",
+      "0.41-0.60": "moderate agreement",
+      "0.61-0.80": "substantial agreement",
+      "0.81-0.99": "almost perfect agreement"
+    },
+    "comparison_sentence": "On the Landis & Koch scale, a configuration with kappa 0.24-0.27 lies in the 'fair agreement' band (0.21-0.40), two bands below 'substantial agreement' (0.61-0.80), so a Landis-and-Koch-'substantial' requirement would reject configurations whose kappa is 0.24-0.27.",
+    "caveats": [
+      "Landis & Koch present the bands as descriptive interpretation categories, not as an acceptance rule.",
+      "The reviewer's second convention (kappa >= 0.67 'sometimes required in annotation guidelines') was not retrieved from any source in this survey and is therefore not asserted."
+    ]
+  },
+  "summary": "Across the 18 checked works (17 with retrieved evidence, 1 unreachable), the dominant quality evidence is comparison against a human or benchmark gold reference (10 works with a retrievable statistic: ding2023, ziems2024, gilardi2023, li2023coannot, xiao2023freeal, wang2023sc, tornberg2024coders, wang2027cxr, zhu2025medagent, scarinci2026), while uncorrected agreement or consistency among model outputs is the headline quality signal in at least six (gilardi2023, wang2023sc, reiss2023reliability, khan2025emotions, ban2026spurious, lian2026admitor; hossain's unanimity accuracy is a further instance). Only one work reports a chance-corrected coefficient as quality evidence against a gold reference (scarinci2026, Cohen's kappa 0.92 with expert labels), two report an unnamed 'intercoder agreement'/'inter-coder reliability' number (gilardi2023, tornberg2024coders), and none of the retrieved texts uses a chance-corrected coefficient as an acceptance threshold. The sample is exactly the set of works the manuscript cites, so it supports only a softened premise about cited practice, not a systematic estimate of field-wide practice. The manuscript's specific numeric claim about khan2025emotions (Cohen's kappa 0.40) could not be verified in the retrievable text, which does confirm the ChatGPT-as-negotiator truth-set practice.",
+  "blockages": [
+    "PNAS page for gilardi2023: HTTP 403 (verified via arXiv version instead)",
+    "Sage page for tornberg2024coders: timeout (verified via Crossref-deposited abstract instead)",
+    "ScienceDirect page for zhang2026noisellm: captcha (statistic unreachable)",
+    "ScienceDirect page for zhang2026noisellm via reader proxy: captcha again (statistic unreachable)",
+    "PubMed via WebFetch: cookie wall (retrieved via reader proxy)",
+    "ACM DL page for Raji et al.: HTTP 403 (verified via arXiv + Crossref instead)",
+    "JSTOR/ScienceOpen copies of Landis & Koch 1977: paywall/403 (bands verified via retrieved Viera & Garrett 2005 full text)"
+  ]
+}

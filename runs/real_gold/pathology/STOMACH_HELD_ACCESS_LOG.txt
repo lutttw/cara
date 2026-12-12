@@ -1,0 +1,3 @@
+2026-12-02T21:12:43.636100 ACCESS split=all42 purpose=blind-gold-self-consistency-audit (no predictions read)
+2026-12-02T21:14:55.377240 ACCESS split=gate toggles=['PROC_MATERIAL'] purpose=final-scoring
+2026-12-02T21:15:20+08:00 ACCESS split=gate purpose=post-verdict-error-analysis (operator)

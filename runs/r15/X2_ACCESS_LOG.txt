@@ -1,0 +1,26 @@
+2026-12-07 23:23:52 | START model=01-ai/Yi-1.5-9B-Chat rev=1a0fc698cf883c4f5c325f026ca79f0ebd9955a5 task=judge pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=56 prereg_sha=-
+2026-12-07 23:23:58 | END model=01-ai/Yi-1.5-9B-Chat task=judge pilot=True calls=12 out=_pilot\x2_judge_yi.jsonl
+2026-12-07 23:24:22 | START model=01-ai/Yi-1.5-9B-Chat rev=1a0fc698cf883c4f5c325f026ca79f0ebd9955a5 task=probe pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=11 prereg_sha=-
+2026-12-07 23:26:47 | END model=01-ai/Yi-1.5-9B-Chat task=probe pilot=True calls=3 out=_pilot\x2_probe_yi.jsonl
+2026-12-07 23:28:02 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=judge pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=53 prereg_sha=-
+2026-12-07 23:28:04 | END model=OpenBMB/MiniCPM4-8B task=judge pilot=True calls=12 out=_pilot\x2_judge_minicpm.jsonl
+2026-12-07 23:28:29 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=probe pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=10 prereg_sha=-
+2026-12-07 23:28:30 | END model=OpenBMB/MiniCPM4-8B task=probe pilot=True calls=3 out=_pilot\x2_probe_minicpm.jsonl
+2026-12-07 23:30:35 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=probe pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=10 prereg_sha=-
+2026-12-07 23:30:35 | END model=OpenBMB/MiniCPM4-8B task=probe pilot=True calls=0 out=_pilot\x2_probe_minicpm.jsonl
+2026-12-07 23:30:59 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=probe pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=10 prereg_sha=-
+2026-12-07 23:31:17 | END model=OpenBMB/MiniCPM4-8B task=probe pilot=True calls=3 out=_pilot\x2_probe_minicpm.jsonl
+2026-12-07 23:53:11 | START model=01-ai/Yi-1.5-9B-Chat rev=1a0fc698cf883c4f5c325f026ca79f0ebd9955a5 task=probe pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=11 prereg_sha=-
+2026-12-07 23:54:18 | END model=01-ai/Yi-1.5-9B-Chat task=probe pilot=True calls=3 out=_pilot\x2_probe_yi.jsonl
+2026-12-07 23:55:29 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=probe pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=50 prereg_sha=-
+2026-12-07 23:56:05 | END model=OpenBMB/MiniCPM4-8B task=probe pilot=True calls=3 out=_pilot\x2_probe_minicpm.jsonl
+2026-12-07 23:57:00 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=judge pilot=True transformers=4.57.6 torch=2.11.0+cu128 load_s=33 prereg_sha=-
+2026-12-07 23:57:03 | END model=OpenBMB/MiniCPM4-8B task=judge pilot=True calls=12 out=_pilot\x2_judge_minicpm.jsonl
+2026-12-07 23:59:14 | START model=01-ai/Yi-1.5-9B-Chat rev=1a0fc698cf883c4f5c325f026ca79f0ebd9955a5 task=judge pilot=False transformers=4.57.6 torch=2.11.0+cu128 load_s=54 prereg_sha=b8ec5d66770e358529424b84072f534e1374ee482ecc6859032616fa899efc11
+2026-12-07 23:59:34 | END model=01-ai/Yi-1.5-9B-Chat task=judge pilot=False calls=112 out=outputs\x2_judge_yi.jsonl
+2026-12-07 23:59:49 | START model=01-ai/Yi-1.5-9B-Chat rev=1a0fc698cf883c4f5c325f026ca79f0ebd9955a5 task=probe pilot=False transformers=4.57.6 torch=2.11.0+cu128 load_s=10 prereg_sha=b8ec5d66770e358529424b84072f534e1374ee482ecc6859032616fa899efc11
+2026-12-08 00:10:21 | END model=01-ai/Yi-1.5-9B-Chat task=probe pilot=False calls=38 out=outputs\x2_probe_yi.jsonl
+2026-12-08 00:11:13 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=judge pilot=False transformers=4.57.6 torch=2.11.0+cu128 load_s=47 prereg_sha=b8ec5d66770e358529424b84072f534e1374ee482ecc6859032616fa899efc11
+2026-12-08 00:11:31 | END model=OpenBMB/MiniCPM4-8B task=judge pilot=False calls=112 out=outputs\x2_judge_minicpm.jsonl
+2026-12-08 00:11:44 | START model=OpenBMB/MiniCPM4-8B rev=bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7 task=probe pilot=False transformers=4.57.6 torch=2.11.0+cu128 load_s=8 prereg_sha=b8ec5d66770e358529424b84072f534e1374ee482ecc6859032616fa899efc11
+2026-12-08 00:20:03 | END model=OpenBMB/MiniCPM4-8B task=probe pilot=False calls=38 out=outputs\x2_probe_minicpm.jsonl

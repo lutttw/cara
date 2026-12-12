@@ -1,0 +1,55 @@
+{
+ "record": "ND1_DEDUPE_BY_SCOPE",
+ "released_documents": 644,
+ "released_sources": [
+  "data/CONCORD/civ_induction.jsonl",
+  "data/CONCORD/civ_heldout.jsonl",
+  "data/CONCORD/civ_pool.jsonl",
+  "data/CONCORD/civ_en_induction.jsonl",
+  "data/CONCORD/civ_en_heldout.jsonl",
+  "data/V18/documents.jsonl"
+ ],
+ "definition": "sentence-set Jaccard, exactly as runs/ND1/nd1_pipeline.py dedupe_report; per-scope maxima over all three pools (the batch manifest compared each pool against the pools that existed at its generation time, so its overall maximum can be lower than this record's vs-other-pools value)",
+ "pools": {
+  "demo": {
+   "n": 10,
+   "exact_duplicates_vs_released": 0,
+   "exact_duplicates_vs_other_pools": 0,
+   "max_sentence_jaccard_vs_released": 0.1429,
+   "max_sentence_jaccard_vs_other_pools": 0.3077,
+   "manifest_compared_against": [
+    "ND1/dev",
+    "released"
+   ],
+   "manifest_overall_max": 0.3077,
+   "manifest_overall_against": "ND1/dev"
+  },
+  "dev": {
+   "n": 50,
+   "exact_duplicates_vs_released": 0,
+   "exact_duplicates_vs_other_pools": 0,
+   "max_sentence_jaccard_vs_released": 0.1538,
+   "max_sentence_jaccard_vs_other_pools": 0.3333,
+   "manifest_compared_against": [
+    "ND1/demo",
+    "released"
+   ],
+   "manifest_overall_max": 0.3077,
+   "manifest_overall_against": "ND1/demo"
+  },
+  "cert": {
+   "n": 50,
+   "exact_duplicates_vs_released": 0,
+   "exact_duplicates_vs_other_pools": 0,
+   "max_sentence_jaccard_vs_released": 0.1667,
+   "max_sentence_jaccard_vs_other_pools": 0.3333,
+   "manifest_compared_against": [
+    "ND1/demo",
+    "ND1/dev",
+    "released"
+   ],
+   "manifest_overall_max": 0.3333,
+   "manifest_overall_against": "ND1/dev"
+  }
+ }
+}

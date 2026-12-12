@@ -1,0 +1,1123 @@
+{
+ "inputs": {
+  "data/CONCORD/civ_heldout.jsonl": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2",
+  "outputs/CONCORD/civ_validity_anchor.jsonl": "5eb9a53137730e5a5697b8a1cb9db0dfab2dd89cf126ec2bdaaf698a58e4fe8c"
+ },
+ "rule": "same-type gold entity g with g != item, containment in either direction after whitespace removal, len(g) >= 2 (as R10_E6_CONVENTION_OPERANDS.json alternative_convention.rule)",
+ "items": [
+  {
+   "id": "X2-01",
+   "doc": "CIV-银行支付清算-019",
+   "domain": "银行支付清算",
+   "type": "Metric",
+   "alt_text": "准确率",
+   "decl_text": "准确率不低于95%",
+   "decl_all": [
+    "准确率不低于95%",
+    "准确率不低于85%"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    2,
+    12
+   ],
+   "sentence": "在性能方面，该能力的准确率不低于95%，处理容量不低于5000条/秒。",
+   "n_sent": 18,
+   "len_item": 3,
+   "len_decl": 9
+  },
+  {
+   "id": "X2-02",
+   "doc": "CIV-银行支付清算-012",
+   "domain": "银行支付清算",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "同时系统应实现流动性头寸管理功能，覆盖风控规则及其关联数据。",
+   "n_sent": 11,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-03",
+   "doc": "CIV-环境监测预警-008",
+   "domain": "环境监测预警",
+   "type": "Condition",
+   "alt_text": "偏远地区环境条件",
+   "decl_text": "偏远地区环境",
+   "decl_all": [
+    "偏远地区环境"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    3
+   ],
+   "sentence": "在偏远地区环境条件下，该能力应连续稳定运行不少于72小时。",
+   "n_sent": 6,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-04",
+   "doc": "CIV-医院信息平台-009",
+   "domain": "医院信息平台",
+   "type": "Domain",
+   "alt_text": "医院信息平台业务",
+   "decl_text": "医院信息平台",
+   "decl_all": [
+    "医院信息平台"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    6
+   ],
+   "sentence": "该组能力主要面向医院信息平台业务，须与相关系统协同运行。",
+   "n_sent": 8,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-05",
+   "doc": "CIV-政务服务审批-006",
+   "domain": "政务服务审批",
+   "type": "Domain",
+   "alt_text": "政务服务审批业务场景",
+   "decl_text": "政务服务审批",
+   "decl_all": [
+    "政务服务审批"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "上述各项能力应用于政务服务审批业务场景，并支撑相关业务协同实施。",
+   "n_sent": 7,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-06",
+   "doc": "CIV-高速公路运营-010",
+   "domain": "高速公路运营",
+   "type": "Domain",
+   "alt_text": "高速公路运营业务场景",
+   "decl_text": "高速公路运营",
+   "decl_all": [
+    "高速公路运营"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    11
+   ],
+   "sentence": "上述各项能力应用于高速公路运营业务场景，并支撑相关业务协同实施。",
+   "n_sent": 13,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-07",
+   "doc": "CIV-银行支付清算-019",
+   "domain": "银行支付清算",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    8
+   ],
+   "sentence": "同时系统应实现流动性头寸管理功能，覆盖账户数据及其关联数据。",
+   "n_sent": 18,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-08",
+   "doc": "CIV-政务服务审批-018",
+   "domain": "政务服务审批",
+   "type": "Metric",
+   "alt_text": "准确率",
+   "decl_text": "准确率不低于85%",
+   "decl_all": [
+    "准确率不低于85%"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    2
+   ],
+   "sentence": "在性能方面，该能力的响应时间不超过2秒，准确率不低于85%。",
+   "n_sent": 8,
+   "len_item": 3,
+   "len_decl": 9
+  },
+  {
+   "id": "X2-09",
+   "doc": "CIV-银行支付清算-019",
+   "domain": "银行支付清算",
+   "type": "Metric",
+   "alt_text": "响应时间",
+   "decl_text": "响应时间不超过1秒",
+   "decl_all": [
+    "响应时间不超过1秒"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    6,
+    12
+   ],
+   "sentence": "在性能方面，该能力的定位误差不超过50米，响应时间不超过1秒。",
+   "n_sent": 18,
+   "len_item": 4,
+   "len_decl": 9
+  },
+  {
+   "id": "X2-10",
+   "doc": "CIV-气象服务保障-003",
+   "domain": "气象服务保障",
+   "type": "Domain",
+   "alt_text": "气象服务保障业务",
+   "decl_text": "气象服务保障",
+   "decl_all": [
+    "气象服务保障"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "该组能力主要面向气象服务保障业务，须与相关系统协同运行。",
+   "n_sent": 6,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-11",
+   "doc": "CIV-应急救援指挥-011",
+   "domain": "应急救援指挥",
+   "type": "Object",
+   "alt_text": "灾情通报及预案文档",
+   "decl_text": "灾情通报",
+   "decl_all": [
+    "灾情通报",
+    "预案文档"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "本系统需实现预警信息发布功能，对灾情通报及预案文档进行全流程管理。",
+   "n_sent": 10,
+   "len_item": 9,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-12",
+   "doc": "CIV-医院信息平台-008",
+   "domain": "医院信息平台",
+   "type": "Domain",
+   "alt_text": "医院信息平台业务",
+   "decl_text": "医院信息平台",
+   "decl_all": [
+    "医院信息平台"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    8
+   ],
+   "sentence": "该组能力主要面向医院信息平台业务，须与相关系统协同运行。",
+   "n_sent": 10,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-13",
+   "doc": "CIV-政务服务审批-018",
+   "domain": "政务服务审批",
+   "type": "Domain",
+   "alt_text": "政务服务审批业务",
+   "decl_text": "政务服务审批",
+   "decl_all": [
+    "政务服务审批"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    6
+   ],
+   "sentence": "该组能力主要面向政务服务审批业务，须与相关系统协同运行。",
+   "n_sent": 8,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-14",
+   "doc": "CIV-智慧农业-013",
+   "domain": "智慧农业",
+   "type": "Domain",
+   "alt_text": "智慧农业业务场景",
+   "decl_text": "智慧农业",
+   "decl_all": [
+    "智慧农业"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    14
+   ],
+   "sentence": "上述各项能力应用于智慧农业业务场景，并支撑相关业务协同实施。",
+   "n_sent": 16,
+   "len_item": 8,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-15",
+   "doc": "CIV-气象服务保障-018",
+   "domain": "气象服务保障",
+   "type": "Domain",
+   "alt_text": "气象服务保障业务",
+   "decl_text": "气象服务保障",
+   "decl_all": [
+    "气象服务保障"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "该组能力主要面向气象服务保障业务，须与相关系统协同运行。",
+   "n_sent": 7,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-16",
+   "doc": "CIV-银行支付清算-019",
+   "domain": "银行支付清算",
+   "type": "Metric",
+   "alt_text": "定位误差",
+   "decl_text": "定位误差不超过50米",
+   "decl_all": [
+    "定位误差不超过50米"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    6
+   ],
+   "sentence": "在性能方面，该能力的定位误差不超过50米，响应时间不超过1秒。",
+   "n_sent": 18,
+   "len_item": 4,
+   "len_decl": 10
+  },
+  {
+   "id": "X2-17",
+   "doc": "CIV-高速公路运营-010",
+   "domain": "高速公路运营",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "同时系统应实现收费稽核分析功能，覆盖路况信息及其关联数据。",
+   "n_sent": 13,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-18",
+   "doc": "CIV-应急救援指挥-008",
+   "domain": "应急救援指挥",
+   "type": "Domain",
+   "alt_text": "应急救援指挥业务",
+   "decl_text": "应急救援指挥",
+   "decl_all": [
+    "应急救援指挥"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "该组能力主要面向应急救援指挥业务，须与相关系统协同运行。",
+   "n_sent": 7,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-19",
+   "doc": "CIV-工业生产监控-015",
+   "domain": "工业生产监控",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    4,
+    8
+   ],
+   "sentence": "同时系统应实现能耗分析功能，覆盖物料清单及其关联数据。",
+   "n_sent": 10,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-20",
+   "doc": "CIV-应急救援指挥-007",
+   "domain": "应急救援指挥",
+   "type": "Object",
+   "alt_text": "灾情通报与预警信息",
+   "decl_text": "灾情通报",
+   "decl_all": [
+    "灾情通报",
+    "预警信息"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    0
+   ],
+   "sentence": "系统应提供物资储备监测能力，实现对灾情通报与预警信息的统一处理与管理。",
+   "n_sent": 17,
+   "len_item": 9,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-21",
+   "doc": "CIV-轨道交通调度-011",
+   "domain": "轨道交通调度",
+   "type": "Domain",
+   "alt_text": "轨道交通调度业务",
+   "decl_text": "轨道交通调度",
+   "decl_all": [
+    "轨道交通调度"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    8
+   ],
+   "sentence": "该组能力主要面向轨道交通调度业务，须与相关系统协同运行。",
+   "n_sent": 9,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-22",
+   "doc": "CIV-环境监测预警-008",
+   "domain": "环境监测预警",
+   "type": "Domain",
+   "alt_text": "环境监测预警业务",
+   "decl_text": "环境监测预警",
+   "decl_all": [
+    "环境监测预警"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "该组能力主要面向环境监测预警业务，须与相关系统协同运行。",
+   "n_sent": 6,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-23",
+   "doc": "CIV-民航航班保障-004",
+   "domain": "民航航班保障",
+   "type": "Domain",
+   "alt_text": "民航航班保障业务",
+   "decl_text": "民航航班保障",
+   "decl_all": [
+    "民航航班保障"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    12
+   ],
+   "sentence": "该组能力主要面向民航航班保障业务，须与相关系统协同运行。",
+   "n_sent": 14,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-24",
+   "doc": "CIV-环境监测预警-008",
+   "domain": "环境监测预警",
+   "type": "Object",
+   "alt_text": "日志",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "该系统需对前述能力的执行过程留存完整日志，以支撑事后分析。",
+   "n_sent": 6,
+   "len_item": 2,
+   "len_decl": null
+  },
+  {
+   "id": "X2-25",
+   "doc": "CIV-电信网络运维-019",
+   "domain": "电信网络运维",
+   "type": "Domain",
+   "alt_text": "电信网络运维业务场景",
+   "decl_text": "电信网络运维",
+   "decl_all": [
+    "电信网络运维"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "上述各项能力应用于电信网络运维业务场景，并支撑相关业务协同实施。",
+   "n_sent": 7,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-26",
+   "doc": "CIV-银行支付清算-020",
+   "domain": "银行支付清算",
+   "type": "Domain",
+   "alt_text": "银行支付清算业务场景",
+   "decl_text": "银行支付清算",
+   "decl_all": [
+    "银行支付清算"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "上述各项能力应用于银行支付清算业务场景，并支撑相关业务协同实施。",
+   "n_sent": 7,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-27",
+   "doc": "CIV-电网调度-006",
+   "domain": "电网调度",
+   "type": "Domain",
+   "alt_text": "电网调度业务",
+   "decl_text": "电网调度",
+   "decl_all": [
+    "电网调度"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    6
+   ],
+   "sentence": "该组能力主要面向电网调度业务，须与相关系统协同运行。",
+   "n_sent": 8,
+   "len_item": 6,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-28",
+   "doc": "CIV-工业生产监控-015",
+   "domain": "工业生产监控",
+   "type": "Domain",
+   "alt_text": "工业生产监控业务",
+   "decl_text": "工业生产监控",
+   "decl_all": [
+    "工业生产监控"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    9
+   ],
+   "sentence": "该组能力主要面向工业生产监控业务，须与相关系统协同运行。",
+   "n_sent": 10,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-29",
+   "doc": "CIV-民航航班保障-019",
+   "domain": "民航航班保障",
+   "type": "Condition",
+   "alt_text": "偏远地区环境条件",
+   "decl_text": "偏远地区环境",
+   "decl_all": [
+    "偏远地区环境"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    3,
+    12
+   ],
+   "sentence": "在偏远地区环境条件下，该能力应连续稳定运行不少于48小时。",
+   "n_sent": 16,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-30",
+   "doc": "CIV-银行支付清算-019",
+   "domain": "银行支付清算",
+   "type": "Metric",
+   "alt_text": "处理容量",
+   "decl_text": "处理容量不低于5000条/秒",
+   "decl_all": [
+    "处理容量不低于5000条/秒"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    2
+   ],
+   "sentence": "在性能方面，该能力的准确率不低于95%，处理容量不低于5000条/秒。",
+   "n_sent": 18,
+   "len_item": 4,
+   "len_decl": 14
+  },
+  {
+   "id": "X2-31",
+   "doc": "CIV-政务服务审批-014",
+   "domain": "政务服务审批",
+   "type": "Domain",
+   "alt_text": "政务服务审批业务",
+   "decl_text": "政务服务审批",
+   "decl_all": [
+    "政务服务审批"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "该组能力主要面向政务服务审批业务，须与相关系统协同运行。",
+   "n_sent": 6,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-32",
+   "doc": "CIV-银行支付清算-012",
+   "domain": "银行支付清算",
+   "type": "Domain",
+   "alt_text": "银行支付清算业务",
+   "decl_text": "银行支付清算",
+   "decl_all": [
+    "银行支付清算"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    9
+   ],
+   "sentence": "该组能力主要面向银行支付清算业务，须与相关系统协同运行。",
+   "n_sent": 11,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-33",
+   "doc": "CIV-城市运行管理-011",
+   "domain": "城市运行管理",
+   "type": "Domain",
+   "alt_text": "城市运行管理业务场景",
+   "decl_text": "城市运行管理",
+   "decl_all": [
+    "城市运行管理"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "上述各项能力应用于城市运行管理业务场景，并支撑相关业务协同实施。",
+   "n_sent": 6,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-34",
+   "doc": "CIV-政务服务审批-018",
+   "domain": "政务服务审批",
+   "type": "Metric",
+   "alt_text": "响应时间",
+   "decl_text": "响应时间不超过2秒",
+   "decl_all": [
+    "响应时间不超过2秒"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    2
+   ],
+   "sentence": "在性能方面，该能力的响应时间不超过2秒，准确率不低于85%。",
+   "n_sent": 8,
+   "len_item": 4,
+   "len_decl": 9
+  },
+  {
+   "id": "X2-35",
+   "doc": "CIV-医院信息平台-015",
+   "domain": "医院信息平台",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    3
+   ],
+   "sentence": "同时系统应实现分诊引导管理功能，覆盖号源数据及其关联数据。",
+   "n_sent": 6,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-36",
+   "doc": "CIV-电网调度-010",
+   "domain": "电网调度",
+   "type": "Domain",
+   "alt_text": "电网调度业务场景",
+   "decl_text": "电网调度",
+   "decl_all": [
+    "电网调度"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    12
+   ],
+   "sentence": "上述各项能力应用于电网调度业务场景，并支撑相关业务协同实施。",
+   "n_sent": 13,
+   "len_item": 8,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-37",
+   "doc": "CIV-环境监测预警-010",
+   "domain": "环境监测预警",
+   "type": "Domain",
+   "alt_text": "环境监测预警业务",
+   "decl_text": "环境监测预警",
+   "decl_all": [
+    "环境监测预警"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    10
+   ],
+   "sentence": "该组能力主要面向环境监测预警业务，须与相关系统协同运行。",
+   "n_sent": 12,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-38",
+   "doc": "CIV-城市运行管理-009",
+   "domain": "城市运行管理",
+   "type": "Domain",
+   "alt_text": "城市运行管理业务场景",
+   "decl_text": "城市运行管理",
+   "decl_all": [
+    "城市运行管理"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    3
+   ],
+   "sentence": "上述各项能力应用于城市运行管理业务场景，并支撑相关业务协同实施。",
+   "n_sent": 5,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-39",
+   "doc": "CIV-电信网络运维-012",
+   "domain": "电信网络运维",
+   "type": "Domain",
+   "alt_text": "电信网络运维业务",
+   "decl_text": "电信网络运维",
+   "decl_all": [
+    "电信网络运维"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    6
+   ],
+   "sentence": "该组能力主要面向电信网络运维业务，须与相关系统协同运行。",
+   "n_sent": 8,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-40",
+   "doc": "CIV-高速公路运营-010",
+   "domain": "高速公路运营",
+   "type": "Condition",
+   "alt_text": "弱网离线环境条件",
+   "decl_text": "弱网离线环境",
+   "decl_all": [
+    "弱网离线环境"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    8
+   ],
+   "sentence": "在弱网离线环境条件下，该能力应连续稳定运行不少于48小时。",
+   "n_sent": 13,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-41",
+   "doc": "CIV-智慧农业-012",
+   "domain": "智慧农业",
+   "type": "Domain",
+   "alt_text": "智慧农业业务",
+   "decl_text": "智慧农业",
+   "decl_all": [
+    "智慧农业"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    10
+   ],
+   "sentence": "该组能力主要面向智慧农业业务，须与相关系统协同运行。",
+   "n_sent": 12,
+   "len_item": 6,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-42",
+   "doc": "CIV-工业生产监控-013",
+   "domain": "工业生产监控",
+   "type": "Domain",
+   "alt_text": "工业生产监控业务",
+   "decl_text": "工业生产监控",
+   "decl_all": [
+    "工业生产监控"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    6
+   ],
+   "sentence": "该组能力主要面向工业生产监控业务，须与相关系统协同运行。",
+   "n_sent": 8,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-43",
+   "doc": "CIV-应急救援指挥-013",
+   "domain": "应急救援指挥",
+   "type": "Domain",
+   "alt_text": "应急救援指挥业务",
+   "decl_text": "应急救援指挥",
+   "decl_all": [
+    "应急救援指挥"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    7
+   ],
+   "sentence": "该组能力主要面向应急救援指挥业务，须与相关系统协同运行。",
+   "n_sent": 9,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-44",
+   "doc": "CIV-工业生产监控-015",
+   "domain": "工业生产监控",
+   "type": "Metric",
+   "alt_text": "准确率",
+   "decl_text": "准确率不低于98%",
+   "decl_all": [
+    "准确率不低于98%",
+    "准确率不低于92%"
+   ],
+   "kind": "item_inside_gold",
+   "stratum": "span",
+   "sent_idx": [
+    2,
+    7
+   ],
+   "sentence": "在性能方面，该能力的准确率不低于98%，处理容量不低于2000条/秒。",
+   "n_sent": 10,
+   "len_item": 3,
+   "len_decl": 9
+  },
+  {
+   "id": "X2-45",
+   "doc": "CIV-工业生产监控-003",
+   "domain": "工业生产监控",
+   "type": "Domain",
+   "alt_text": "工业生产监控业务",
+   "decl_text": "工业生产监控",
+   "decl_all": [
+    "工业生产监控"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "该组能力主要面向工业生产监控业务，须与相关系统协同运行。",
+   "n_sent": 7,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-46",
+   "doc": "CIV-气象服务保障-004",
+   "domain": "气象服务保障",
+   "type": "Domain",
+   "alt_text": "气象服务保障业务",
+   "decl_text": "气象服务保障",
+   "decl_all": [
+    "气象服务保障"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    11
+   ],
+   "sentence": "该组能力主要面向气象服务保障业务，须与相关系统协同运行。",
+   "n_sent": 13,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-47",
+   "doc": "CIV-医院信息平台-018",
+   "domain": "医院信息平台",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    4,
+    14
+   ],
+   "sentence": "同时系统应实现检查报告审核功能，覆盖电子病历及其关联数据。",
+   "n_sent": 17,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-48",
+   "doc": "CIV-民航航班保障-017",
+   "domain": "民航航班保障",
+   "type": "Domain",
+   "alt_text": "民航航班保障业务场景",
+   "decl_text": "民航航班保障",
+   "decl_all": [
+    "民航航班保障"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    10
+   ],
+   "sentence": "上述各项能力应用于民航航班保障业务场景，并支撑相关业务协同实施。",
+   "n_sent": 12,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-49",
+   "doc": "CIV-电网调度-018",
+   "domain": "电网调度",
+   "type": "Domain",
+   "alt_text": "电网调度业务",
+   "decl_text": "电网调度",
+   "decl_all": [
+    "电网调度"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "该组能力主要面向电网调度业务，须与相关系统协同运行。",
+   "n_sent": 7,
+   "len_item": 6,
+   "len_decl": 4
+  },
+  {
+   "id": "X2-50",
+   "doc": "CIV-电信网络运维-009",
+   "domain": "电信网络运维",
+   "type": "Domain",
+   "alt_text": "电信网络运维业务场景",
+   "decl_text": "电信网络运维",
+   "decl_all": [
+    "电信网络运维"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    12
+   ],
+   "sentence": "上述各项能力应用于电信网络运维业务场景，并支撑相关业务协同实施。",
+   "n_sent": 14,
+   "len_item": 10,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-51",
+   "doc": "CIV-高速公路运营-010",
+   "domain": "高速公路运营",
+   "type": "Condition",
+   "alt_text": "偏远地区环境条件",
+   "decl_text": "偏远地区环境",
+   "decl_all": [
+    "偏远地区环境"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    3
+   ],
+   "sentence": "在偏远地区环境条件下，该能力应连续稳定运行不少于72小时。",
+   "n_sent": 13,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-52",
+   "doc": "CIV-工业生产监控-015",
+   "domain": "工业生产监控",
+   "type": "Condition",
+   "alt_text": "偏远地区环境条件",
+   "decl_text": "偏远地区环境",
+   "decl_all": [
+    "偏远地区环境"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    3
+   ],
+   "sentence": "在偏远地区环境条件下，该能力应支持不少于1000个并发处理。",
+   "n_sent": 10,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-53",
+   "doc": "CIV-应急救援指挥-011",
+   "domain": "应急救援指挥",
+   "type": "Domain",
+   "alt_text": "应急救援指挥业务",
+   "decl_text": "应急救援指挥",
+   "decl_all": [
+    "应急救援指挥"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    8
+   ],
+   "sentence": "该组能力主要面向应急救援指挥业务，须与相关系统协同运行。",
+   "n_sent": 10,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-54",
+   "doc": "CIV-民航航班保障-001",
+   "domain": "民航航班保障",
+   "type": "Domain",
+   "alt_text": "民航航班保障业务",
+   "decl_text": "民航航班保障",
+   "decl_all": [
+    "民航航班保障"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    5
+   ],
+   "sentence": "该组能力主要面向民航航班保障业务，须与相关系统协同运行。",
+   "n_sent": 7,
+   "len_item": 8,
+   "len_decl": 6
+  },
+  {
+   "id": "X2-55",
+   "doc": "CIV-城市运行管理-011",
+   "domain": "城市运行管理",
+   "type": "Object",
+   "alt_text": "关联数据",
+   "decl_text": null,
+   "decl_all": [],
+   "kind": "no_overlap",
+   "stratum": "extract",
+   "sent_idx": [
+    3
+   ],
+   "sentence": "同时系统应实现专项督办跟踪功能，覆盖运行指标及其关联数据。",
+   "n_sent": 6,
+   "len_item": 4,
+   "len_decl": null
+  },
+  {
+   "id": "X2-56",
+   "doc": "CIV-电网调度-010",
+   "domain": "电网调度",
+   "type": "Object",
+   "alt_text": "故障工单及其关联数据",
+   "decl_text": "故障工单",
+   "decl_all": [
+    "故障工单"
+   ],
+   "kind": "gold_inside_item",
+   "stratum": "span",
+   "sent_idx": [
+    4
+   ],
+   "sentence": "同时系统应实现电压无功调节功能，覆盖故障工单及其关联数据。",
+   "n_sent": 13,
+   "len_item": 10,
+   "len_decl": 4
+  }
+ ]
+}

@@ -1,0 +1,1359 @@
+{
+ "run": "ND1",
+ "scope": "formal",
+ "generated_at": "2026-12-09T14:47:23+08:00",
+ "all_pass": true,
+ "n_required": 94,
+ "n_fail": 0,
+ "checks": [
+  {
+   "gate": "G1",
+   "name": "heldout.proto.strict",
+   "reproduced": 0.6158959484837748,
+   "stored": 0.6158959484837748,
+   "match": true,
+   "exact": true,
+   "required": true
+  },
+  {
+   "gate": "G1",
+   "name": "heldout.rand_raw.strict",
+   "reproduced": 0.9639468289720591,
+   "stored": 0.9639468289720591,
+   "match": true,
+   "exact": true,
+   "required": true
+  },
+  {
+   "gate": "G1",
+   "name": "heldout.rand_rules.strict",
+   "reproduced": 0.9654387388939226,
+   "stored": 0.9654387388939226,
+   "match": true,
+   "exact": true,
+   "required": true
+  },
+  {
+   "gate": "G1",
+   "name": "pool_d0.strict(setF1)",
+   "reproduced": 0.6272,
+   "stored": 0.6272,
+   "match": true,
+   "exact": true,
+   "required": true
+  },
+  {
+   "gate": "G1",
+   "name": "pool_d0.strict(docF1)",
+   "reproduced": 0.6272,
+   "stored": 0.6272,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_d0.per_model.qwen2.5-7b",
+   "reproduced": 0.6154,
+   "stored": 0.6154,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_d0.per_model.qwen3-8b",
+   "reproduced": 0.8015,
+   "stored": 0.8015,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_d0.per_model.llama3.1-8b",
+   "reproduced": 0.5741,
+   "stored": 0.5741,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_d0.per_model.falcon3-7b",
+   "reproduced": 0.5179,
+   "stored": 0.5179,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand.strict(setF1)",
+   "reproduced": 0.9691,
+   "stored": 0.9691,
+   "match": true,
+   "exact": true,
+   "required": true
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand.strict(docF1)",
+   "reproduced": 0.9691,
+   "stored": 0.9691,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand.per_model.qwen2.5-7b",
+   "reproduced": 0.9745,
+   "stored": 0.9745,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand.per_model.qwen3-8b",
+   "reproduced": 0.9832,
+   "stored": 0.9832,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand.per_model.llama3.1-8b",
+   "reproduced": 0.9678,
+   "stored": 0.9678,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand.per_model.falcon3-7b",
+   "reproduced": 0.9508,
+   "stored": 0.9508,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand_vcap.strict(setF1)",
+   "reproduced": 0.9703,
+   "stored": 0.9703,
+   "match": true,
+   "exact": true,
+   "required": true
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand_vcap.strict(docF1)",
+   "reproduced": 0.9703,
+   "stored": 0.9703,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand_vcap.per_model.qwen2.5-7b",
+   "reproduced": 0.9745,
+   "stored": 0.9745,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand_vcap.per_model.qwen3-8b",
+   "reproduced": 0.9832,
+   "stored": 0.9832,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand_vcap.per_model.llama3.1-8b",
+   "reproduced": 0.9695,
+   "stored": 0.9695,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G1",
+   "name": "pool_rand_vcap.per_model.falcon3-7b",
+   "reproduced": 0.9543,
+   "stored": 0.9543,
+   "match": true,
+   "exact": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.strict",
+   "reproduced": 0.9654,
+   "stored": 0.9654,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.lo",
+   "reproduced": 0.9555,
+   "stored": 0.9555,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.hi",
+   "reproduced": 0.9738,
+   "stored": 0.9738,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.dev",
+   "reproduced": 152,
+   "stored": 152,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.cap_spur",
+   "reproduced": 4,
+   "stored": 4,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.cap_bd",
+   "reproduced": 1,
+   "stored": 1,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.cap_miss",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.rho",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.guard",
+   "reproduced": 1.0051,
+   "stored": 1.0051,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.i",
+   "reproduced": 0.09026128266033254,
+   "stored": 0.09026128266033254,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.pass_frozen",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.pass_revised",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.loose",
+   "reproduced": 0.9833,
+   "stored": 0.9833,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.per_annotation",
+   "reproduced": 0.76,
+   "stored": 0.76,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.cut",
+   "reproduced": 37,
+   "stored": 37,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.rho_incl",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.per_model",
+   "reproduced": {
+    "qwen2.5-7b": 0.9778,
+    "qwen3-8b": 0.9717,
+    "llama3.1-8b": 0.967,
+    "falcon3-7b": 0.9453
+   },
+   "stored": {
+    "qwen2.5-7b": 0.9778,
+    "qwen3-8b": 0.9717,
+    "llama3.1-8b": 0.967,
+    "falcon3-7b": 0.9453
+   },
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ii",
+   "reproduced": 0.9654,
+   "stored": 0.9654,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.iii",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.iv",
+   "reproduced": 1.0051,
+   "stored": 1.0051,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.rel",
+   "reproduced": 0.342,
+   "stored": 0.342,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ok.i",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ok.ii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ok.iii",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ok.iii_p",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ok.iv",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_rules.ok.rel_attested",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.loose",
+   "reproduced": 0.9817,
+   "stored": 0.9817,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.per_annotation",
+   "reproduced": 0.8,
+   "stored": 0.8,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.cut",
+   "reproduced": 37,
+   "stored": 37,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.rho_incl",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.per_model",
+   "reproduced": {
+    "qwen2.5-7b": 0.9778,
+    "qwen3-8b": 0.9708,
+    "llama3.1-8b": 0.9648,
+    "falcon3-7b": 0.9425
+   },
+   "stored": {
+    "qwen2.5-7b": 0.9778,
+    "qwen3-8b": 0.9708,
+    "llama3.1-8b": 0.9648,
+    "falcon3-7b": 0.9425
+   },
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ii",
+   "reproduced": 0.9639,
+   "stored": 0.9639,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.iii",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.iv",
+   "reproduced": 1.0154,
+   "stored": 1.0154,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.rel",
+   "reproduced": 0.342,
+   "stored": 0.342,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ok.i",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ok.ii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ok.iii",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ok.iii_p",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ok.iv",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.rand_raw.ok.rel_attested",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.strict",
+   "reproduced": 0.9832,
+   "stored": 0.9832,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.lo",
+   "reproduced": 0.9739,
+   "stored": 0.9739,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.hi",
+   "reproduced": 0.9913,
+   "stored": 0.9913,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.dev",
+   "reproduced": 18,
+   "stored": 18,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.cap_spur",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.cap_bd",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.cap_miss",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.rho",
+   "reproduced": null,
+   "stored": null,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.guard",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.i",
+   "reproduced": 0.05787781350482315,
+   "stored": 0.05787781350482315,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.pass_frozen",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.pass_revised",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.tau_after",
+   "reproduced": 0.3,
+   "stored": 0.3,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.strict",
+   "reproduced": 0.7752,
+   "stored": 0.7752,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.dev",
+   "reproduced": 311,
+   "stored": 311,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.cap_spur",
+   "reproduced": 21,
+   "stored": 21,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.cap_bd",
+   "reproduced": 2,
+   "stored": 2,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.cap_miss",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.rho",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.guard",
+   "reproduced": 1.1077,
+   "stored": 1.1077,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.rel",
+   "reproduced": 0.5507,
+   "stored": 0.5507,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.before.tau_before",
+   "reproduced": 0.3,
+   "stored": 0.3,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.ok.i",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.ok.ii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.ok.iii",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.ok.iii_p",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.ok.iv",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.heldout.deployable.ok.rel_attested",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.strict",
+   "reproduced": 0.9703,
+   "stored": 0.9703,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.lo",
+   "reproduced": 0.966,
+   "stored": 0.966,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.hi",
+   "reproduced": 0.9747,
+   "stored": 0.9747,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.dev",
+   "reproduced": 519,
+   "stored": 519,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.cap_spur",
+   "reproduced": 3,
+   "stored": 3,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.cap_bd",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.cap_miss",
+   "reproduced": 12,
+   "stored": 12,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.rho",
+   "reproduced": 0.2,
+   "stored": 0.2,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.guard",
+   "reproduced": 0.9972,
+   "stored": 0.9972,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.i",
+   "reproduced": 0.0788514129443938,
+   "stored": 0.0788514129443938,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.pass_frozen",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.pass_revised",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.loose",
+   "reproduced": 0.9868,
+   "stored": 0.9868,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.per_annotation",
+   "reproduced": 0.72,
+   "stored": 0.72,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.cut",
+   "reproduced": 173,
+   "stored": 173,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.rho_incl",
+   "reproduced": 0.2,
+   "stored": 0.2,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.per_model",
+   "reproduced": {
+    "qwen2.5-7b": 0.9745,
+    "qwen3-8b": 0.9832,
+    "llama3.1-8b": 0.9695,
+    "falcon3-7b": 0.9543
+   },
+   "stored": {
+    "qwen2.5-7b": 0.9745,
+    "qwen3-8b": 0.9832,
+    "llama3.1-8b": 0.9695,
+    "falcon3-7b": 0.9543
+   },
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ii",
+   "reproduced": 0.9703,
+   "stored": 0.9703,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.iii",
+   "reproduced": 0.2,
+   "stored": 0.2,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.iv",
+   "reproduced": 0.9972,
+   "stored": 0.9972,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.rel",
+   "reproduced": 0.3306,
+   "stored": 0.3306,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ok.i",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ok.ii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ok.iii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ok.iii_p",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ok.iv",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_rules.ok.rel_attested",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.loose",
+   "reproduced": 0.9855,
+   "stored": 0.9855,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.per_annotation",
+   "reproduced": 0.77,
+   "stored": 0.77,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.cut",
+   "reproduced": 173,
+   "stored": 173,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.rho_incl",
+   "reproduced": 0.75,
+   "stored": 0.75,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.per_model",
+   "reproduced": {
+    "qwen2.5-7b": 0.9745,
+    "qwen3-8b": 0.9832,
+    "llama3.1-8b": 0.9678,
+    "falcon3-7b": 0.9508
+   },
+   "stored": {
+    "qwen2.5-7b": 0.9745,
+    "qwen3-8b": 0.9832,
+    "llama3.1-8b": 0.9678,
+    "falcon3-7b": 0.9508
+   },
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ii",
+   "reproduced": 0.9691,
+   "stored": 0.9691,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.iii",
+   "reproduced": 0.75,
+   "stored": 0.75,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.iv",
+   "reproduced": 1.0076,
+   "stored": 1.0076,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.rel",
+   "reproduced": 0.3306,
+   "stored": 0.3306,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ok.i",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ok.ii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ok.iii",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ok.iii_p",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ok.iv",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.rand_raw.ok.rel_attested",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.strict",
+   "reproduced": 0.9836,
+   "stored": 0.9836,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.lo",
+   "reproduced": 0.9793,
+   "stored": 0.9793,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.hi",
+   "reproduced": 0.9881,
+   "stored": 0.9881,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.dev",
+   "reproduced": 73,
+   "stored": 73,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.cap_spur",
+   "reproduced": 1,
+   "stored": 1,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.cap_bd",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.cap_miss",
+   "reproduced": 0,
+   "stored": 0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.rho",
+   "reproduced": 1.0,
+   "stored": 1.0,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.guard",
+   "reproduced": 1.0013,
+   "stored": 1.0013,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.i",
+   "reproduced": 0.06541218637992832,
+   "stored": 0.06541218637992832,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.pass_frozen",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.pass_revised",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.tau_after",
+   "reproduced": 0.3,
+   "stored": 0.3,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.strict",
+   "reproduced": 0.7976,
+   "stored": 0.7976,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.dev",
+   "reproduced": 1116,
+   "stored": 1116,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.cap_spur",
+   "reproduced": 76,
+   "stored": 76,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.cap_bd",
+   "reproduced": 15,
+   "stored": 15,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.cap_miss",
+   "reproduced": 8,
+   "stored": 8,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.rho",
+   "reproduced": 0.9048,
+   "stored": 0.9048,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.guard",
+   "reproduced": 1.0858,
+   "stored": 1.0858,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.rel",
+   "reproduced": 0.521,
+   "stored": 0.521,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.before.tau_before",
+   "reproduced": 0.3,
+   "stored": 0.3,
+   "match": true,
+   "required": false
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.ok.i",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.ok.ii",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.ok.iii",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.ok.iii_p",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.ok.iv",
+   "reproduced": true,
+   "stored": true,
+   "match": true,
+   "required": true
+  },
+  {
+   "gate": "G2",
+   "name": "arms.pool.deployable.ok.rel_attested",
+   "reproduced": false,
+   "stored": false,
+   "match": true,
+   "required": true
+  }
+ ]
+}

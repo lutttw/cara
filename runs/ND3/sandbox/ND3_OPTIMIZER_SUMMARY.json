@@ -1,0 +1,59 @@
+{
+ "steps_run": 5,
+ "best_subset_score": 0.8868,
+ "baseline_subset_score": 0.8868,
+ "stop_rule": "budget or patience",
+ "history": [
+  {
+   "step": 0,
+   "kind": "baseline(g_b0)",
+   "score": 0.8868
+  },
+  {
+   "step": 1,
+   "scores": [
+    0.7423,
+    0.8331
+   ],
+   "best": 0.8868,
+   "improved": false
+  },
+  {
+   "step": 2,
+   "scores": [
+    0.4761,
+    0.4695
+   ],
+   "best": 0.8868,
+   "improved": false
+  },
+  {
+   "step": 3,
+   "scores": [
+    0.7158,
+    0.4917
+   ],
+   "best": 0.8868,
+   "improved": false
+  },
+  {
+   "step": 4,
+   "scores": [
+    0.5949,
+    0.7729
+   ],
+   "best": 0.8868,
+   "improved": false
+  },
+  {
+   "step": 5,
+   "scores": [
+    0.6325,
+    0.3995
+   ],
+   "best": 0.8868,
+   "improved": false
+  }
+ ],
+ "made_at": "2026-12-09T18:34:39+08:00"
+}

@@ -1,0 +1,31 @@
+{
+ "note": "Per-vote recall of wrong items under the strict-match wrongness rule (denominators 666/143/43/13). Supersedes CIV_DETECT_EXTRA.json stratum_recall, whose legacy cells (3-vote 44, 4-vote 23) counted gold items a greedy alignment mislabels. Only DS 3-vote (0.1364->0.1395) and CL 3-vote (0.3636->0.3721) change.",
+ "source": "<scratch>/R8-010/strata_recall.json",
+ "created": "2026-12-05T16:24:55",
+ "stratum_recall": {
+  "MV": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "DS": {
+   "1": 1.0,
+   "2": 0.6294,
+   "3": 0.1395,
+   "4": 0.0
+  },
+  "GLAD": {
+   "1": 1.0,
+   "2": 0.4126,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "CL": {
+   "1": 0.8498,
+   "2": 0.6853,
+   "3": 0.3721,
+   "4": 0.0
+  }
+ }
+}

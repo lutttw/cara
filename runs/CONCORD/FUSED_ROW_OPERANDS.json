@@ -1,0 +1,232 @@
+{
+ "script": "scoring/fuse_mv.py",
+ "tau": 0.3,
+ "fusion": "r4_common.mv_fused majority vote on the RAW rand arm (rule not applied first); rule-first variant disclosed separately",
+ "note": "The deployable fused row counts ONE annotation per document, so its S/B/O is not comparable with the per-annotator rows (Table tab:abl note).",
+ "splits": {
+  "heldout": {
+   "split": "heldout",
+   "n_docs": 50,
+   "n_annotators": 4,
+   "tau": 0.3,
+   "output": {
+    "path": "outputs\\CONCORD\\civ_heldout_rand_fused.jsonl",
+    "sha256": "eb5901e2f052a9599e023c810e60646fb35e90bae602c084d9536b693003d2cd",
+    "rows": 50
+   },
+   "inputs": {
+    "rand_raw": {
+     "path": "outputs\\CONCORD\\civ_heldout_rand.jsonl",
+     "sha256": "524cf4ee62bb67994d5dfb32a74c9ef3ae33b953a6bac5004249d9c0537ef29f"
+    },
+    "proto": {
+     "path": "outputs\\CONCORD\\civ_heldout_d0.jsonl",
+     "sha256": "55bdc133a446c143344fba321b39046194f348ef78ba9b01c685e0a3c4bf25b8"
+    }
+   },
+   "before_mv_on_d0": {
+    "strict": 0.7752,
+    "lo": 0.7526,
+    "hi": 0.7972,
+    "loose": 0.8899,
+    "spur": 107,
+    "bd": 126,
+    "miss": 78,
+    "dev": 311,
+    "per_annotation": 6.22,
+    "cap_spur": 21,
+    "cap_bd": 2,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "rho_incl": 1.0,
+    "guard": 1.1077,
+    "cut": 0,
+    "n_ann": 50,
+    "rel": 0.5507
+   },
+   "after_mv_on_rand_raw": {
+    "strict": 0.9832,
+    "lo": 0.9739,
+    "hi": 0.9913,
+    "loose": 0.9958,
+    "spur": 5,
+    "bd": 11,
+    "miss": 2,
+    "dev": 18,
+    "per_annotation": 0.36,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "rel": 0.4922
+   },
+   "eta": 0.0579,
+   "strict_gain": 0.208,
+   "tau_sweep_strict": {
+    "0.2": 0.9563,
+    "0.3": 0.9832,
+    "0.4": 0.9832,
+    "0.5": 0.9832,
+    "0.6": 0.9804,
+    "0.7": 0.9804,
+    "0.8": 0.9349
+   },
+   "fused_rule_first_disclosure": {
+    "strict": 0.9832,
+    "lo": 0.9739,
+    "hi": 0.9913,
+    "loose": 0.9958,
+    "spur": 5,
+    "bd": 11,
+    "miss": 2,
+    "dev": 18,
+    "per_annotation": 0.36,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50
+   },
+   "decomposition_conventions": {
+    "printed_convention": "match_pairs (detect_bench.match_pairs; strict-first one-to-one greedy pairing of predictions to deduplicated gold; omissions = unaligned gold items) — the convention behind Table tab:abl / CIV_ACCEPTANCE",
+    "match_pairs": {
+     "spur": 5,
+     "bd": 11,
+     "miss": 2,
+     "dev": 18
+    },
+    "gold_greedy": {
+     "spur": 5,
+     "bd": 10,
+     "miss": 2,
+     "dev": 17
+    },
+    "eval_core_set": {
+     "spur": 5,
+     "bd": 10,
+     "miss": 12,
+     "dev": 27
+    }
+   }
+  },
+  "pool": {
+   "split": "pool",
+   "n_docs": 180,
+   "n_annotators": 4,
+   "tau": 0.3,
+   "output": {
+    "path": "outputs\\CONCORD\\civ_pool_rand_fused.jsonl",
+    "sha256": "ceb9e1be14997fc10041b14ec37687db13a9f096675d240d8029bc3dc1e82f93",
+    "rows": 180
+   },
+   "inputs": {
+    "rand_raw": {
+     "path": "outputs\\CONCORD\\civ_pool_rand.jsonl",
+     "sha256": "10cc6d8b0b1733fb8b1b10f9f3d7ffa0d8ca19eab76ac21d3619e6357f9b0599"
+    },
+    "proto": {
+     "path": "outputs\\CONCORD\\civ_pool_d0.jsonl",
+     "sha256": "bd4183ea259ca9282f8da6eecfe255ea65e61ca550c5dcd2593af71783e7fe34"
+    }
+   },
+   "before_mv_on_d0": {
+    "strict": 0.7976,
+    "lo": 0.7856,
+    "hi": 0.8093,
+    "loose": 0.8837,
+    "spur": 375,
+    "bd": 366,
+    "miss": 375,
+    "dev": 1116,
+    "per_annotation": 6.2,
+    "cap_spur": 76,
+    "cap_bd": 15,
+    "cap_miss": 8,
+    "rho": 0.9048,
+    "rho_incl": 0.9192,
+    "guard": 1.0858,
+    "cut": 0,
+    "n_ann": 180,
+    "rel": 0.521
+   },
+   "after_mv_on_rand_raw": {
+    "strict": 0.9836,
+    "lo": 0.9793,
+    "hi": 0.9881,
+    "loose": 0.9934,
+    "spur": 29,
+    "bd": 31,
+    "miss": 13,
+    "dev": 73,
+    "per_annotation": 0.41,
+    "cap_spur": 1,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "rho_incl": 1.0,
+    "guard": 1.0013,
+    "cut": 0,
+    "n_ann": 180,
+    "rel": 0.4756
+   },
+   "eta": 0.0654,
+   "strict_gain": 0.186,
+   "tau_sweep_strict": {
+    "0.2": 0.9634,
+    "0.3": 0.9836,
+    "0.4": 0.9836,
+    "0.5": 0.9836,
+    "0.6": 0.9826,
+    "0.7": 0.9826,
+    "0.8": 0.9464
+   },
+   "fused_rule_first_disclosure": {
+    "strict": 0.9839,
+    "lo": 0.9796,
+    "hi": 0.9885,
+    "loose": 0.9937,
+    "spur": 28,
+    "bd": 31,
+    "miss": 13,
+    "dev": 72,
+    "per_annotation": 0.4,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 180
+   },
+   "decomposition_conventions": {
+    "printed_convention": "match_pairs (detect_bench.match_pairs; strict-first one-to-one greedy pairing of predictions to deduplicated gold; omissions = unaligned gold items) — the convention behind Table tab:abl / CIV_ACCEPTANCE",
+    "match_pairs": {
+     "spur": 29,
+     "bd": 31,
+     "miss": 13,
+     "dev": 73
+    },
+    "gold_greedy": {
+     "spur": 29,
+     "bd": 29,
+     "miss": 13,
+     "dev": 71
+    },
+    "eval_core_set": {
+     "spur": 29,
+     "bd": 29,
+     "miss": 42,
+     "dev": 100
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "rule": "no common substring of length >= 2 between any new item and any string of the comparison sets",
+ "new_items": [
+  "港口集装箱码头",
+  "岸桥装卸派发",
+  "泊位指派",
+  "堆场箱位划定",
+  "闸口放行复核",
+  "舱单比对",
+  "冷藏箱插电巡检",
+  "集卡拖运排队",
+  "船期靠离通告",
+  "岸桥",
+  "集装箱",
+  "泊位",
+  "舱单",
+  "集卡",
+  "码头闸口值班房",
+  "岸电接驳桩",
+  "堆场龙门吊",
+  "码头前沿哨亭"
+ ],
+ "civilian": [],
+ "english": [],
+ "pools": [],
+ "early": [],
+ "ok": true,
+ "early_items_compared": 237
+}

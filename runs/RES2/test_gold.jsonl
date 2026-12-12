@@ -1,0 +1,100 @@
+{"id": "test-22", "spans": [{"type": "ORG", "text": "本公司"}, {"type": "TITLE", "text": "独立董事"}, {"type": "ORG", "text": "深圳市汇洋企业管理咨询有限公司"}, {"type": "TITLE", "text": "总经理"}, {"type": "ORG", "text": "深圳岳华会计师事务所有限公司"}, {"type": "TITLE", "text": "副所长"}]}
+{"id": "test-73", "spans": [{"type": "ORG", "text": "沈阳金山能源股份有限公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "丹东金山热电公司"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "test-335", "spans": [{"type": "NAME", "text": "张宪华"}]}
+{"id": "test-251", "spans": [{"type": "LOC", "text": "辽宁省鞍山市"}]}
+{"id": "test-52", "spans": [{"type": "NAME", "text": "陈倩"}]}
+{"id": "test-424", "spans": [{"type": "ORG", "text": "重庆荣昌建设总公司"}, {"type": "ORG", "text": "重庆荣昌电厂"}]}
+{"id": "test-332", "spans": [{"type": "PRO", "text": "工商管理"}, {"type": "EDU", "text": "硕士"}, {"type": "TITLE", "text": "中共党员"}]}
+{"id": "test-450", "spans": [{"type": "TITLE", "text": "第九、十、十一、十二届全国人大代表"}]}
+{"id": "test-366", "spans": [{"type": "ORG", "text": "四川国栋建设股份有限公司"}, {"type": "TITLE", "text": "独立董事"}]}
+{"id": "test-278", "spans": [{"type": "ORG", "text": "云南省机电设备总公司"}, {"type": "TITLE", "text": "财务科长"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-87", "spans": [{"type": "ORG", "text": "甘肃工业大学"}, {"type": "ORG", "text": "中欧国际商学院"}]}
+{"id": "test-234", "spans": [{"type": "ORG", "text": "珠海经济特区富华集团股份限公司"}]}
+{"id": "test-157", "spans": [{"type": "ORG", "text": "重庆港九股份有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "ORG", "text": "重庆港客运总站"}, {"type": "TITLE", "text": "货运科长"}, {"type": "TITLE", "text": "副经理"}, {"type": "ORG", "text": "重庆港商务处"}, {"type": "TITLE", "text": "副处长"}, {"type": "ORG", "text": "重庆港江北公司"}, {"type": "TITLE", "text": "副经理"}, {"type": "ORG", "text": "重庆港集装箱公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "重庆港业务处"}, {"type": "TITLE", "text": "副处长"}, {"type": "ORG", "text": "重庆港江北公司"}, {"type": "TITLE", "text": "党委书记"}, {"type": "ORG", "text": "重庆港九股份有限公司九龙坡集装箱码头分公司"}, {"type": "TITLE", "text": "经理"}, {"type": "TITLE", "text": "党委书记"}]}
+{"id": "test-162", "spans": [{"type": "ORG", "text": "桂林集琦集团有限公司"}, {"type": "TITLE", "text": "董事会秘书"}, {"type": "TITLE", "text": "总经济师"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "test-414", "spans": [{"type": "NAME", "text": "高海龙"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "test-70", "spans": [{"type": "ORG", "text": "沈阳金山热电股份有限公司"}, {"type": "TITLE", "text": "总经理助理"}, {"type": "ORG", "text": "金山热电分公司"}, {"type": "TITLE", "text": "生产副总经理"}]}
+{"id": "test-0", "spans": [{"type": "NAME", "text": "常建良"}]}
+{"id": "test-299", "spans": [{"type": "ORG", "text": "中国人民解放军8023部队"}, {"type": "ORG", "text": "空九军"}]}
+{"id": "test-209", "spans": [{"type": "ORG", "text": "北京北纬通信科技股份有限公司"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "test-410", "spans": [{"type": "NAME", "text": "李英杰"}]}
+{"id": "test-93", "spans": [{"type": "NAME", "text": "于恩军"}, {"type": "ORG", "text": "海信集团公司"}, {"type": "TITLE", "text": "财务经理"}, {"type": "TITLE", "text": "总会计师"}]}
+{"id": "test-293", "spans": [{"type": "ORG", "text": "光正集团"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "test-401", "spans": [{"type": "EDU", "text": "硕士研究生学历"}]}
+{"id": "test-442", "spans": [{"type": "TITLE", "text": "全国优秀经营管理工作者"}]}
+{"id": "test-262", "spans": [{"type": "ORG", "text": "上海华谊集团企业发展有限公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "财务总监"}, {"type": "TITLE", "text": "财务部经理"}, {"type": "ORG", "text": "上海华谊（集团）公司"}, {"type": "TITLE", "text": "财务部副总经理"}]}
+{"id": "test-408", "spans": [{"type": "ORG", "text": "东北财经大学财政税务学院"}, {"type": "TITLE", "text": "教师"}, {"type": "ORG", "text": "东北财经大学会计学院"}, {"type": "TITLE", "text": "副院长"}, {"type": "ORG", "text": "中国内部控制研究中心"}, {"type": "TITLE", "text": "研究员"}, {"type": "ORG", "text": "中国资产评估协会"}, {"type": "TITLE", "text": "理事"}, {"type": "ORG", "text": "大连市政府"}, {"type": "TITLE", "text": "采购评标专家"}, {"type": "ORG", "text": "大连市资产评估协会"}, {"type": "TITLE", "text": "常务理事"}, {"type": "ORG", "text": "中国会计学会"}, {"type": "TITLE", "text": "会员"}, {"type": "TITLE", "text": "注册资产评估师"}, {"type": "TITLE", "text": "注册房地产估价师"}, {"type": "TITLE", "text": "司法鉴定人"}]}
+{"id": "test-385", "spans": [{"type": "NAME", "text": "李兵"}]}
+{"id": "test-391", "spans": [{"type": "ORG", "text": "天津新技术产业园区开发总公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "天津新技术产业园区房地产开发有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "test-419", "spans": [{"type": "ORG", "text": "苏州新海宜通信科技股份有限公司"}]}
+{"id": "test-461", "spans": [{"type": "NAME", "text": "贺竹磬"}]}
+{"id": "test-126", "spans": [{"type": "NAME", "text": "樊晔"}]}
+{"id": "test-148", "spans": [{"type": "ORG", "text": "本公司"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "test-176", "spans": [{"type": "NAME", "text": "郭忠"}, {"type": "EDU", "text": "大专文化"}]}
+{"id": "test-146", "spans": [{"type": "ORG", "text": "黄石市民政局"}, {"type": "TITLE", "text": "局长"}, {"type": "TITLE", "text": "党组书记"}]}
+{"id": "test-240", "spans": [{"type": "ORG", "text": "深圳拓邦股份有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "电控事业部总经理"}, {"type": "ORG", "text": "深圳市拓邦软件技术有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "ORG", "text": "重庆拓邦实业有限公司"}, {"type": "TITLE", "text": "监事"}]}
+{"id": "test-458", "spans": [{"type": "CONT", "text": "中国国籍"}, {"type": "EDU", "text": "大专"}, {"type": "TITLE", "text": "高级工程师"}]}
+{"id": "test-130", "spans": [{"type": "EDU", "text": "本科"}]}
+{"id": "test-381", "spans": [{"type": "ORG", "text": "山东鲁抗医药集团赛特有限责任公司"}, {"type": "TITLE", "text": "总经理"}, {"type": "TITLE", "text": "党支部书记"}]}
+{"id": "test-274", "spans": [{"type": "ORG", "text": "长春大学管理学院"}, {"type": "TITLE", "text": "教授"}, {"type": "ORG", "text": "长春高新技术产业(集团)股份有限公司"}, {"type": "TITLE", "text": "董事会外部董事"}]}
+{"id": "test-282", "spans": [{"type": "ORG", "text": "饶平县木材公司"}, {"type": "TITLE", "text": "总经理助理"}]}
+{"id": "test-326", "spans": [{"type": "ORG", "text": "湖北奥瑞金制罐有限公司"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "test-348", "spans": [{"type": "ORG", "text": "重庆大学工商管理学院"}, {"type": "PRO", "text": "工商管理专业"}]}
+{"id": "test-128", "spans": [{"type": "ORG", "text": "南京纺织品进出口股份有限公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-376", "spans": [{"type": "ORG", "text": "中国建筑材料工业建设总公司唐山安装公司"}, {"type": "TITLE", "text": "项目经理"}, {"type": "TITLE", "text": "副经理"}, {"type": "TITLE", "text": "经理"}, {"type": "ORG", "text": "中国建筑材料工业建设总公司"}, {"type": "TITLE", "text": "总经理助理"}, {"type": "ORG", "text": "中材建设有限公司"}, {"type": "TITLE", "text": "总经理"}, {"type": "ORG", "text": "中材国际工程股份有限公司"}, {"type": "TITLE", "text": "副总裁"}]}
+{"id": "test-217", "spans": [{"type": "ORG", "text": "宏源证券股份有限公司"}, {"type": "TITLE", "text": "党委委员"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-100", "spans": [{"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "第六届董事会独立董事"}]}
+{"id": "test-11", "spans": [{"type": "NAME", "text": "陈栋梁"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "test-227", "spans": [{"type": "ORG", "text": "山东齐鲁证券有限公司"}, {"type": "TITLE", "text": "部门经理"}]}
+{"id": "test-54", "spans": [{"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "人力资源部副经理"}, {"type": "ORG", "text": "乐普医疗"}, {"type": "TITLE", "text": "采购部经理"}, {"type": "TITLE", "text": "工会主席"}]}
+{"id": "test-188", "spans": [{"type": "ORG", "text": "浙江省粘接技术协会"}, {"type": "TITLE", "text": "副理事长"}]}
+{"id": "test-377", "spans": [{"type": "ORG", "text": "中材建设有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "中国建材工程建设协会"}, {"type": "TITLE", "text": "副会长"}]}
+{"id": "test-14", "spans": [{"type": "ORG", "text": "中航工业长空精密机械制造公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "总会计师"}, {"type": "ORG", "text": "陕西华燕航空仪表有限公司"}, {"type": "ORG", "text": "陕西千山航空电子有限责任公司"}, {"type": "TITLE", "text": "监事"}, {"type": "ORG", "text": "中航电测仪器股份有限公"}, {"type": "TITLE", "text": "监事会监事"}]}
+{"id": "test-30", "spans": [{"type": "NAME", "text": "虞兔良"}, {"type": "RACE", "text": "汉族"}, {"type": "CONT", "text": "中国国籍"}, {"type": "LOC", "text": "浙江绍兴人"}, {"type": "TITLE", "text": "中共党员"}, {"type": "EDU", "text": "MBA"}, {"type": "TITLE", "text": "经济师"}]}
+{"id": "test-16", "spans": [{"type": "TITLE", "text": "中共党员"}, {"type": "TITLE", "text": "高级工程师"}, {"type": "EDU", "text": "大专学历"}, {"type": "ORG", "text": "青岛海尔电冰箱总厂"}, {"type": "TITLE", "text": "生产技术部部长"}, {"type": "ORG", "text": "青岛海尔电冰柜有限公司"}, {"type": "TITLE", "text": "总经理"}, {"type": "ORG", "text": "海尔集团"}, {"type": "TITLE", "text": "工会主席"}, {"type": "ORG", "text": "海尔集团公司"}, {"type": "TITLE", "text": "组织部部长"}, {"type": "ORG", "text": "青岛海尔股份有限公司"}, {"type": "TITLE", "text": "第四届监事会主席"}]}
+{"id": "test-402", "spans": [{"type": "ORG", "text": "浙江财经学院"}, {"type": "TITLE", "text": "会计学教授"}, {"type": "TITLE", "text": "硕士研究生导师"}, {"type": "ORG", "text": "中国会计学会"}, {"type": "TITLE", "text": "个人会员"}, {"type": "ORG", "text": "浙江省会计制度与会计准则专家委员会"}, {"type": "TITLE", "text": "委员"}]}
+{"id": "test-317", "spans": [{"type": "EDU", "text": "博士"}, {"type": "PRO", "text": "工学"}, {"type": "EDU", "text": "硕士"}, {"type": "EDU", "text": "博士学位"}]}
+{"id": "test-90", "spans": [{"type": "ORG", "text": "TCL通讯科技控股有限公司"}, {"type": "TITLE", "text": "首席运营官"}, {"type": "ORG", "text": "翰林汇信息产业公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "TCL集团"}, {"type": "TITLE", "text": "助理总裁"}]}
+{"id": "test-353", "spans": [{"type": "RACE", "text": "汉族"}, {"type": "TITLE", "text": "中共党员"}, {"type": "ORG", "text": "江苏大学"}, {"type": "PRO", "text": "汽车设计与制造专业"}, {"type": "PRO", "text": "工学"}, {"type": "EDU", "text": "学士"}, {"type": "TITLE", "text": "高级工程师"}]}
+{"id": "test-433", "spans": [{"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "市场营销部副部长"}]}
+{"id": "test-31", "spans": [{"type": "NAME", "text": "虞兔良"}, {"type": "ORG", "text": "浙江老凤祥首饰厂"}, {"type": "TITLE", "text": "副厂长"}]}
+{"id": "test-340", "spans": [{"type": "ORG", "text": "永辉超市股份有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "副总裁"}]}
+{"id": "test-191", "spans": [{"type": "ORG", "text": "道明光学"}, {"type": "TITLE", "text": "独立董事"}, {"type": "ORG", "text": "浙江赞宇科技股份有限公司"}, {"type": "TITLE", "text": "独立董事"}]}
+{"id": "test-295", "spans": [{"type": "ORG", "text": "光正集团"}, {"type": "TITLE", "text": "董事"}, {"type": "ORG", "text": "新疆建筑设计研究院"}, {"type": "TITLE", "text": "副院长"}]}
+{"id": "test-21", "spans": [{"type": "NAME", "text": "苏洋"}, {"type": "EDU", "text": "大学学历"}, {"type": "TITLE", "text": "中国注册会计师"}, {"type": "TITLE", "text": "会计师"}]}
+{"id": "test-264", "spans": [{"type": "NAME", "text": "季贵荣"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "test-59", "spans": [{"type": "LOC", "text": "重庆市璧山县人"}, {"type": "TITLE", "text": "中共党员"}, {"type": "ORG", "text": "中国农业科学院研究生院"}, {"type": "EDU", "text": "博士"}]}
+{"id": "test-84", "spans": [{"type": "NAME", "text": "廖廷建"}, {"type": "EDU", "text": "大学文化程度"}, {"type": "ORG", "text": "北京城建投资发展股份有限公司"}, {"type": "TITLE", "text": "工会副主席"}, {"type": "ORG", "text": "北京城建投资发展股份有限公司"}, {"type": "TITLE", "text": "纪委书记"}, {"type": "TITLE", "text": "工会主席"}]}
+{"id": "test-394", "spans": [{"type": "ORG", "text": "江西有线电厂"}, {"type": "ORG", "text": "广州通信研究所"}]}
+{"id": "test-91", "spans": [{"type": "NAME", "text": "于恩军"}, {"type": "ORG", "text": "翰林汇信息产业公司"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "test-235", "spans": [{"type": "ORG", "text": "珠海港股份有限公司"}]}
+{"id": "test-470", "spans": [{"type": "ORG", "text": "北京双鹤药业经营有限责任公司"}, {"type": "TITLE", "text": "财务总监"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-302", "spans": [{"type": "ORG", "text": "四川富临捷达公司"}, {"type": "TITLE", "text": "经理"}]}
+{"id": "test-1", "spans": [{"type": "PRO", "text": "工科"}, {"type": "EDU", "text": "学士"}, {"type": "TITLE", "text": "高级工程师"}, {"type": "ORG", "text": "北京物资学院"}, {"type": "TITLE", "text": "客座副教授"}]}
+{"id": "test-192", "spans": [{"type": "NAME", "text": "尚兴中"}, {"type": "RACE", "text": "汉族"}]}
+{"id": "test-318", "spans": [{"type": "ORG", "text": "清华大学电机系"}, {"type": "TITLE", "text": "讲师"}, {"type": "TITLE", "text": "副教授"}, {"type": "TITLE", "text": "教授"}]}
+{"id": "test-322", "spans": [{"type": "NAME", "text": "陈中革"}, {"type": "CONT", "text": "中国籍"}]}
+{"id": "test-390", "spans": [{"type": "ORG", "text": "天津三建建筑工程公司"}]}
+{"id": "test-284", "spans": [{"type": "ORG", "text": "广东省宜华木业股份有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-50", "spans": [{"type": "ORG", "text": "中国化工进出口总公司"}, {"type": "TITLE", "text": "财务部会计科职员"}, {"type": "ORG", "text": "中化伯利兹有限公司"}, {"type": "TITLE", "text": "财务部财务总监"}, {"type": "ORG", "text": "中国化工进出口总公司"}, {"type": "TITLE", "text": "财会部投资科经理"}, {"type": "ORG", "text": "中化国际实业公司"}, {"type": "TITLE", "text": "财务部经理"}, {"type": "ORG", "text": "中国化工进出口总公司石油中心"}, {"type": "TITLE", "text": "财务部副总经理"}, {"type": "ORG", "text": "化肥中心"}, {"type": "TITLE", "text": "财务部副总经理"}, {"type": "ORG", "text": "中国中化集团公司"}, {"type": "TITLE", "text": "投资部副总经理"}, {"type": "ORG", "text": "西北办事处"}, {"type": "TITLE", "text": "主任"}, {"type": "TITLE", "text": "风险管理部副总经理"}, {"type": "TITLE", "text": "保险部总经理"}, {"type": "TITLE", "text": "风险管理部总经理"}]}
+{"id": "test-35", "spans": [{"type": "ORG", "text": "浙江明牌实业股份有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "test-149", "spans": [{"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "副总裁"}]}
+{"id": "test-180", "spans": [{"type": "NAME", "text": "钟明强"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "test-327", "spans": [{"type": "NAME", "text": "赵成彦"}]}
+{"id": "test-85", "spans": [{"type": "NAME", "text": "于恩军"}]}
+{"id": "test-269", "spans": [{"type": "ORG", "text": "上海机电股份有限公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "上海电气集团印刷包装机械有限公司"}, {"type": "TITLE", "text": "董事长"}]}
+{"id": "test-169", "spans": [{"type": "ORG", "text": "烟台东诚药业集团股份有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "北方制药"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "test-254", "spans": [{"type": "ORG", "text": "安赛乐米塔尔"}, {"type": "TITLE", "text": "研究发展部负责人"}, {"type": "TITLE", "text": "经理"}]}
+{"id": "test-221", "spans": [{"type": "ORG", "text": "襄阳汽车轴承股份有限公司"}, {"type": "TITLE", "text": "人事部人事科科长"}, {"type": "TITLE", "text": "党委组织部干部科科长"}, {"type": "TITLE", "text": "党委工作部副部长"}, {"type": "TITLE", "text": "人力资源部副部长"}, {"type": "TITLE", "text": "部长"}, {"type": "TITLE", "text": "总裁办公室副主任"}]}
+{"id": "test-345", "spans": [{"type": "ORG", "text": "江苏恒瑞医药股份有限公司"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-409", "spans": [{"type": "NAME", "text": "沈振云"}, {"type": "EDU", "text": "大学学历"}, {"type": "TITLE", "text": "工程师"}, {"type": "ORG", "text": "秦皇岛耀华国投浮法玻璃有限公司"}, {"type": "TITLE", "text": "装备部经理"}, {"type": "ORG", "text": "沈阳耀华玻璃有限公司"}, {"type": "TITLE", "text": "总经理助理"}, {"type": "ORG", "text": "集团公司"}, {"type": "TITLE", "text": "生产部副部长"}]}
+{"id": "test-456", "spans": [{"type": "ORG", "text": "中国制浆造纸研究院"}, {"type": "TITLE", "text": "院长"}]}
+{"id": "test-367", "spans": [{"type": "ORG", "text": "成都市新筑路桥机械股份有限公司"}, {"type": "TITLE", "text": "独立董事"}]}
+{"id": "test-196", "spans": [{"type": "NAME", "text": "赵学"}]}
+{"id": "test-330", "spans": [{"type": "ORG", "text": "徐工集团工程机械股份有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "TITLE", "text": "财务部部长"}, {"type": "ORG", "text": "徐州徐工随车起重机有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "ORG", "text": "徐州徐工筑路机械有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "ORG", "text": "徐州重型机械有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "ORG", "text": "徐州徐工挖掘机械有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "ORG", "text": "徐工重庆工程机械有限公司"}, {"type": "TITLE", "text": "监事会主席"}, {"type": "ORG", "text": "徐州徐工物资供应有限公司"}, {"type": "TITLE", "text": "监事"}]}
+{"id": "test-440", "spans": [{"type": "ORG", "text": "华泰集团有限公司"}, {"type": "TITLE", "text": "董事长"}]}
+{"id": "test-218", "spans": [{"type": "NAME", "text": "袁湛"}]}
+{"id": "test-202", "spans": [{"type": "ORG", "text": "四川汇源光通信股份有限公司"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "test-103", "spans": [{"type": "CONT", "text": "中国国籍"}]}
+{"id": "test-136", "spans": [{"type": "ORG", "text": "方圆支承"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "长沙方圆回转支承有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "浏阳方圆液压有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "马鞍山方圆动力科技有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "安徽同盛环件股份有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "ORG", "text": "惊天智能装备股份有限公司"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "test-471", "spans": [{"type": "ORG", "text": "北京双鹤药业股份有限公司"}, {"type": "TITLE", "text": "金鹤工程（信息化建设）总经理"}, {"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "财务总监"}]}

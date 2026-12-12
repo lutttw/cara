@@ -1,0 +1,30 @@
+{
+ "run": "ND3",
+ "scope": "formal",
+ "generated_at": "2026-12-09T18:37:10+08:00",
+ "all_pass": true,
+ "checks": [
+  {
+   "name": "heldout.proto.strict",
+   "reproduced": 0.6159,
+   "stored": 0.6158959484837748,
+   "match": true
+  },
+  {
+   "name": "heldout.rand_raw.strict",
+   "reproduced": 0.9639,
+   "stored": 0.9639468289720591,
+   "match": true
+  },
+  {
+   "name": "heldout.rand_rules.strict",
+   "reproduced": 0.9654,
+   "stored": 0.9654387388939226,
+   "match": true
+  }
+ ],
+ "hashes": {
+  "public_batch": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2",
+  "g_b0": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654"
+ }
+}

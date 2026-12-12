@@ -1,0 +1,22 @@
+{
+ "n_new": 280,
+ "seen_sets": {
+  "CONCORD_civilian": 280,
+  "V18_all": 280
+ },
+ "seen_set_total": 560,
+ "author_decision_named": "已确认（处理作者，2026-12-06）：去重集合恰为 CONCORD 280 + V18 280 = 560 篇（含 V18 未用 175 与沙盘 5）",
+ "exact_duplicates_vs_seen": 0,
+ "max_jaccard_per_new_doc": {
+  "median": 0.161,
+  "p90": 0.222,
+  "max": 0.364,
+  "n_ge_0.8": 0,
+  "n_ge_0.5": 0
+ },
+ "near_dup_alert_ge_0.5": false,
+ "seed": 20261208,
+ "docs_all_sha256": "25f15923bfbabdc27c0b270133819fee2a0338f5fca2e38c93d819bee9af6f50",
+ "generated_at": "2026-12-06T18:36:30+08:00",
+ "scratch_dryrun": false
+}

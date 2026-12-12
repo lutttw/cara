@@ -1,0 +1,457 @@
+{
+ "run": "V18",
+ "generated_at": "2026-12-06T14:45:00+08:00",
+ "tau": 0.3,
+ "seeds": {
+  "boot_arm_ci": [
+   1000,
+   2026
+  ],
+  "h2_h3": [
+   10000,
+   20261206
+  ]
+ },
+ "h3_targets": {
+  "selection_set": 0.9654,
+  "replication_pool": 0.9703
+ },
+ "batches": {
+  "A": {
+   "batch": "A",
+   "n_docs": 50,
+   "sha256_batch": "6f2c9cf80e1879ebe8eb1e032e862850007cb6e0fd2c79a6d64b5b4035c9f1ff",
+   "U": {
+    "strict": 0.6333,
+    "lo": 0.6143,
+    "hi": 0.6505,
+    "loose": 0.8541,
+    "spur": 442,
+    "bd": 804,
+    "miss": 613,
+    "dev": 1859,
+    "per_annotation": 9.29,
+    "cap_spur": 165,
+    "cap_bd": 188,
+    "cap_miss": 25,
+    "rho": 0.8684,
+    "rho_incl": 0.9339,
+    "guard": 1.1483,
+    "cut": 35,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.6317,
+     "qwen3-8b": 0.7932,
+     "llama3.1-8b": 0.5914,
+     "falcon3-7b": 0.517
+    },
+    "rel": 0.3196
+   },
+   "R": {
+    "strict": 0.9787,
+    "lo": 0.9728,
+    "hi": 0.9841,
+    "loose": 0.9888,
+    "spur": 24,
+    "bd": 38,
+    "miss": 55,
+    "dev": 117,
+    "per_annotation": 0.58,
+    "cap_spur": 1,
+    "cap_bd": 0,
+    "cap_miss": 2,
+    "rho": 0.3333,
+    "rho_incl": 0.3333,
+    "guard": 0.9989,
+    "cut": 41,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.986,
+     "qwen3-8b": 0.9916,
+     "llama3.1-8b": 0.9691,
+     "falcon3-7b": 0.9682
+    },
+    "rel": 0.3357
+   },
+   "F_u": {
+    "strict": 0.7955,
+    "lo": 0.7685,
+    "hi": 0.8185,
+    "loose": 0.8862,
+    "spur": 103,
+    "bd": 113,
+    "miss": 111,
+    "dev": 327,
+    "per_annotation": 6.54,
+    "cap_spur": 11,
+    "cap_bd": 13,
+    "cap_miss": 5,
+    "rho": 0.6875,
+    "rho_incl": 0.8276,
+    "guard": 1.0254,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.7955
+    },
+    "rel": 0.5045
+   },
+   "F_r": {
+    "strict": 0.9909,
+    "lo": 0.9855,
+    "hi": 0.9957,
+    "loose": 0.9956,
+    "spur": 5,
+    "bd": 5,
+    "miss": 3,
+    "dev": 13,
+    "per_annotation": 0.26,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.9909
+    },
+    "rel": 0.482
+   },
+   "F_r_vcap_first": {
+    "strict": 0.9909,
+    "lo": 0.9855,
+    "hi": 0.9957,
+    "loose": 0.9956,
+    "spur": 5,
+    "bd": 5,
+    "miss": 3,
+    "dev": 13,
+    "per_annotation": 0.26,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.9909
+    },
+    "rel": 0.482
+   },
+   "cmp_R_vs_U": {
+    "i": 0.06293706293706294,
+    "ii": 0.9787,
+    "iii_p": null,
+    "iv": 0.9989,
+    "rho": 0.3333,
+    "lo": 0.9728,
+    "hi": 0.9841,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true,
+    "paired_boot": {
+     "mean": 0.3454,
+     "lo": 0.328,
+     "hi": 0.3631,
+     "excludes_zero": true
+    }
+   },
+   "cmp_F_r_vs_F_u": {
+    "i": 0.039755351681957186,
+    "ii": 0.9909,
+    "iii_p": null,
+    "iv": 1.0,
+    "rho": null,
+    "lo": 0.9855,
+    "hi": 0.9957,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true,
+    "paired_boot": {
+     "mean": 0.1954,
+     "lo": 0.1705,
+     "hi": 0.2226,
+     "excludes_zero": true
+    }
+   },
+   "h3": {
+    "selection_set": {
+     "target": 0.9654,
+     "reading": 0.9787,
+     "diff_mean": 0.0133,
+     "ci90_reading": {
+      "lo": 0.9738,
+      "hi": 0.9834
+     },
+     "ci90_diff": {
+      "lo": 0.0084,
+      "hi": 0.018
+     },
+     "equivalent": true
+    },
+    "replication_pool": {
+     "target": 0.9703,
+     "reading": 0.9787,
+     "diff_mean": 0.0084,
+     "ci90_reading": {
+      "lo": 0.9738,
+      "hi": 0.9834
+     },
+     "ci90_diff": {
+      "lo": 0.0035,
+      "hi": 0.0131
+     },
+     "equivalent": true
+    }
+   },
+   "truncation": {
+    "U": {
+     "qwen2.5-7b": 4,
+     "qwen3-8b": 1,
+     "llama3.1-8b": 14,
+     "falcon3-7b": 16
+    },
+    "R": {
+     "qwen2.5-7b": 1,
+     "qwen3-8b": 5,
+     "llama3.1-8b": 15,
+     "falcon3-7b": 20
+    }
+   },
+   "parse_failures": {
+    "U": [],
+    "R": []
+   }
+  },
+  "B": {
+   "batch": "B",
+   "n_docs": 50,
+   "sha256_batch": "8e602b3de0a0cc2fd1f2c9f8c9087fe0e91e86cf8c31971b5bcc27b0f201ce28",
+   "U": {
+    "strict": 0.6317,
+    "lo": 0.6096,
+    "hi": 0.6527,
+    "loose": 0.8452,
+    "spur": 424,
+    "bd": 741,
+    "miss": 625,
+    "dev": 1790,
+    "per_annotation": 8.95,
+    "cap_spur": 185,
+    "cap_bd": 168,
+    "cap_miss": 29,
+    "rho": 0.8645,
+    "rho_incl": 0.9241,
+    "guard": 1.1789,
+    "cut": 29,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.6332,
+     "qwen3-8b": 0.8036,
+     "llama3.1-8b": 0.5685,
+     "falcon3-7b": 0.5215
+    },
+    "rel": 0.3173
+   },
+   "R": {
+    "strict": 0.9701,
+    "lo": 0.9604,
+    "hi": 0.978,
+    "loose": 0.9822,
+    "spur": 35,
+    "bd": 41,
+    "miss": 85,
+    "dev": 161,
+    "per_annotation": 0.81,
+    "cap_spur": 6,
+    "cap_bd": 0,
+    "cap_miss": 2,
+    "rho": 0.75,
+    "rho_incl": 0.75,
+    "guard": 1.0046,
+    "cut": 48,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9766,
+     "qwen3-8b": 0.9848,
+     "llama3.1-8b": 0.9705,
+     "falcon3-7b": 0.9485
+    },
+    "rel": 0.3117
+   },
+   "F_u": {
+    "strict": 0.799,
+    "lo": 0.7744,
+    "hi": 0.8198,
+    "loose": 0.8904,
+    "spur": 87,
+    "bd": 104,
+    "miss": 105,
+    "dev": 296,
+    "per_annotation": 5.92,
+    "cap_spur": 26,
+    "cap_bd": 14,
+    "cap_miss": 4,
+    "rho": 0.8667,
+    "rho_incl": 0.9091,
+    "guard": 1.1009,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.799
+    },
+    "rel": 0.4732
+   },
+   "F_r": {
+    "strict": 0.9897,
+    "lo": 0.9803,
+    "hi": 0.9963,
+    "loose": 0.9954,
+    "spur": 7,
+    "bd": 6,
+    "miss": 1,
+    "dev": 14,
+    "per_annotation": 0.28,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.9897
+    },
+    "rel": 0.4744
+   },
+   "F_r_vcap_first": {
+    "strict": 0.9897,
+    "lo": 0.9803,
+    "hi": 0.9963,
+    "loose": 0.9954,
+    "spur": 7,
+    "bd": 6,
+    "miss": 1,
+    "dev": 14,
+    "per_annotation": 0.28,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.9897
+    },
+    "rel": 0.4744
+   },
+   "cmp_R_vs_U": {
+    "i": 0.08994413407821229,
+    "ii": 0.9701,
+    "iii_p": null,
+    "iv": 1.0046,
+    "rho": 0.75,
+    "lo": 0.9604,
+    "hi": 0.978,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true,
+    "paired_boot": {
+     "mean": 0.3384,
+     "lo": 0.3174,
+     "hi": 0.3597,
+     "excludes_zero": true
+    }
+   },
+   "cmp_F_r_vs_F_u": {
+    "i": 0.0472972972972973,
+    "ii": 0.9897,
+    "iii_p": null,
+    "iv": 1.0,
+    "rho": null,
+    "lo": 0.9803,
+    "hi": 0.9963,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true,
+    "paired_boot": {
+     "mean": 0.1906,
+     "lo": 0.1677,
+     "hi": 0.2151,
+     "excludes_zero": true
+    }
+   },
+   "h3": {
+    "selection_set": {
+     "target": 0.9654,
+     "reading": 0.9701,
+     "diff_mean": 0.0047,
+     "ci90_reading": {
+      "lo": 0.9625,
+      "hi": 0.9771
+     },
+     "ci90_diff": {
+      "lo": -0.0029,
+      "hi": 0.0117
+     },
+     "equivalent": true
+    },
+    "replication_pool": {
+     "target": 0.9703,
+     "reading": 0.9701,
+     "diff_mean": -0.0002,
+     "ci90_reading": {
+      "lo": 0.9625,
+      "hi": 0.9771
+     },
+     "ci90_diff": {
+      "lo": -0.0078,
+      "hi": 0.0068
+     },
+     "equivalent": true
+    }
+   },
+   "truncation": {
+    "U": {
+     "qwen2.5-7b": 5,
+     "qwen3-8b": 4,
+     "llama3.1-8b": 7,
+     "falcon3-7b": 13
+    },
+    "R": {
+     "qwen2.5-7b": 3,
+     "qwen3-8b": 10,
+     "llama3.1-8b": 15,
+     "falcon3-7b": 20
+    }
+   },
+   "parse_failures": {
+    "U": [],
+    "R": []
+   }
+  }
+ }
+}

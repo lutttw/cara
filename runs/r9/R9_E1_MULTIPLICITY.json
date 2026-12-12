@@ -1,0 +1,1584 @@
+{
+ "experiment": "R9-E1 multiplicity control re-analysis (revision items R3, S2)",
+ "prereg": {
+  "frozen_before_recompute": true
+ },
+ "generated": "2026-12-06 18:26:50",
+ "environment": "python (pytorch env), numpy/scipy only; no model calls, no GPU, no access-logged script executed; Holm (k=5) and BH (m=28) recomputed by r10_e3_multiplicity_record.py from the raw p-values of the reported family (holm/bh functions copied verbatim from the re-analysis)",
+ "methods": {
+  "statistic": "per-document paired difference d_i = x_i - y_i; test statistic = mean(d)",
+  "p_values": "sign-flip permutation, two-sided; exact enumeration for n<=20; Monte Carlo B=100,000 with seed 20261206 and add-one continuity ((cnt+1)/(B+1)) for larger n (conservative)",
+  "identity_pattern_counting": "the observed arrangement counts toward the tail (conservative; standard for exact enumeration)",
+  "confirmatory_adjustment": "Holm over the five reported comparisons (C1-C4, C7); adjusted intervals: percentile bootstrap at level 1-0.05/5, 10,000 resamples, seed 20261206",
+  "exploratory_adjustment": "Holm (reference) and BH q=0.05 over the 28 tested comparisons reported (m=28); adjusted intervals: percentile bootstrap at level 1-0.05/28, 10,000 resamples, seed 20261206; annotator-cluster bootstrap for the correlation-type members",
+  "correlation_type_members": "E32/E33/E34 report bootstrap CIs of Spearman rank correlations on paired points; the prereg mean-difference sign-flip does not test the reported claim, so p = permutation of the pairing (exchangeability under H0: no association), documented as a prereg ambiguity resolved conservatively (both statistics reported)",
+  "equivalence_C5": "90% two-sample bootstrap CI (the stored scheme reproduced exactly: seed 20261130, 1000 draws, percentile [49,950]) must lie inside +-0.03; excluded from Holm per prereg"
+ },
+ "family_definitions": {
+  "confirmatory": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C7"
+  ],
+  "exploratory": [
+   "E01",
+   "E02",
+   "E03",
+   "E04",
+   "E05",
+   "E06",
+   "E07",
+   "E08",
+   "E09",
+   "E10",
+   "E11",
+   "E12",
+   "E13",
+   "E14",
+   "E15",
+   "E16",
+   "E17",
+   "E18",
+   "E19",
+   "E20",
+   "E21",
+   "E22",
+   "E23",
+   "E28",
+   "E29",
+   "E30",
+   "E31",
+   "E32",
+   "E33",
+   "E34"
+  ],
+  "note": "Families as tabulated in Section S8.5 of the article; C5 (equivalence) is reported in the article text, not in the Holm family.",
+  "gate_checks_no_p": "the five acceptance-condition operand checks on the selection set and pool for the final and deployable configurations are reported as gate readings without p-values per the prereg (CIV_ACCEPTANCE.json; CIV_COMPOSITION.json pool notes)"
+ },
+ "manuscript_tables": {
+  "confirmatory": "supplementary_eswa.tex, Table S42 (label tab:mult): multiplicity control, confirmatory family (5 comparisons, Holm, 99% adjusted intervals)",
+  "exploratory": "supplementary_eswa.tex, Table S43 (label tab:multx): multiplicity control, exploratory family (30 members, of which 28 are tested; BH at q = 0.05, 99.82% adjusted intervals)",
+  "printed_rows": "each comparison carries the verbatim printed row in printed_row.cells (ID, comparison, documents, n, mean difference, reported 95% interval, p, Holm/BH adjusted value, adjusted interval, status)"
+ },
+ "comparisons": [
+  {
+   "id": "C1",
+   "family": "confirmatory",
+   "location": "Suppl. Table S9 (tab:poolmain) note; MS 5.2; abstract",
+   "comparison": "final per-annotator config (rand_rules) - unrevised (D0), selection set",
+   "reported": "+0.350 [+0.330, +0.371]  [FINAL_CIV.json repair.rand_rules.paired, sign-flipped]",
+   "n": 50,
+   "mean_diff": 0.349543,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 5e-05,
+   "adjusted_ci": [
+    0.3237,
+    0.3769
+   ],
+   "reproduced_ci95": [
+    0.329534,
+    0.371206
+   ],
+   "status": "confirmatory support (Holm p<0.05)",
+   "printed_row": {
+    "table": "S42 (tab:mult)",
+    "cells": [
+     "C1",
+     "final per-annotator config (rand\\_rules) $-$ unrevised (D0), selection set",
+     "selection set (50)",
+     "50",
+     "+0.350",
+     "[+0.330, +0.371]",
+     "<0.001",
+     "<0.001",
+     "[+0.3237, +0.3769]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "C2",
+   "family": "confirmatory",
+   "location": "Suppl. Table S9 (tab:poolmain) note; MS 5.2",
+   "comparison": "final per-annotator config - majority-vote aggregation (unrevised outputs)",
+   "reported": "+0.190 [+0.167, +0.214]  [FINAL_CIV.json repair.mv.paired]",
+   "n": 50,
+   "mean_diff": 0.190211,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 5e-05,
+   "adjusted_ci": [
+    0.1599,
+    0.2204
+   ],
+   "reproduced_ci95": [
+    0.167007,
+    0.213505
+   ],
+   "status": "confirmatory support (Holm p<0.05)",
+   "printed_row": {
+    "table": "S42 (tab:mult)",
+    "cells": [
+     "C2",
+     "final per-annotator config $-$ majority-vote aggregation (unrevised outputs)",
+     "selection set (50)",
+     "50",
+     "+0.190",
+     "[+0.167, +0.214]",
+     "<0.001",
+     "<0.001",
+     "[+0.1599, +0.2204]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "C3",
+   "family": "confirmatory",
+   "location": "MS 5.2 composition paragraph; Suppl. Table S9 rows",
+   "comparison": "deployable MV-fusion of demonstrated team - MV-fusion of unrevised team",
+   "reported": "0.983 vs 0.775 (no paired CI printed)",
+   "n": 50,
+   "mean_diff": 0.208012,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": "ARM_READINGS",
+   "mean_matches_report": null,
+   "holm_p": 5e-05,
+   "adjusted_ci": [
+    0.1802,
+    0.2359
+   ],
+   "reproduced_ci95": [
+    0.18679,
+    0.228765
+   ],
+   "status": "confirmatory support (Holm p<0.05)",
+   "printed_row": {
+    "table": "S42 (tab:mult)",
+    "cells": [
+     "C3",
+     "deployable MV-fusion of demonstrated team $-$ MV-fusion of unrevised team",
+     "selection set (50)",
+     "50",
+     "+0.208",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.1802, +0.2359]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "C4",
+   "family": "confirmatory",
+   "location": "Suppl. Table S9 note; MS abstract; Suppl. Table S6 note",
+   "comparison": "deployable MV-fusion - final per-annotator config",
+   "reported": "+0.018 [+0.012, +0.023]  [CIV_COMPOSITION.json heldout.rand_raw.mv.vs_final]",
+   "n": 50,
+   "mean_diff": 0.0178,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 5e-05,
+   "adjusted_ci": [
+    0.0105,
+    0.0257
+   ],
+   "reproduced_ci95": [
+    0.01223,
+    0.023117
+   ],
+   "status": "confirmatory support (Holm p<0.05)",
+   "printed_row": {
+    "table": "S42 (tab:mult)",
+    "cells": [
+     "C4",
+     "deployable MV-fusion $-$ final per-annotator config",
+     "selection set (50)",
+     "50",
+     "+0.018",
+     "[+0.012, +0.023]",
+     "<0.001",
+     "<0.001",
+     "[+0.0105, +0.0257]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "C7",
+   "family": "confirmatory",
+   "location": "MS 5.4 (CoNLL-2003 certificate); Suppl. tab:v17",
+   "comparison": "certified configuration - unrepaired D0* (JSON), same 100 gate articles",
+   "reported": "0.926 vs 0.534; LB95 0.909 (no paired CI printed)  [V17_VERDICT.json + per-article recomputation]",
+   "n": 100,
+   "mean_diff": 0.392093,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": "ARM_READINGS",
+   "mean_matches_report": null,
+   "holm_p": 5e-05,
+   "adjusted_ci": [
+    0.3223,
+    0.4648
+   ],
+   "reproduced_ci95": [
+    0.3382,
+    0.452484
+   ],
+   "status": "confirmatory support (Holm p<0.05)",
+   "printed_row": {
+    "table": "S42 (tab:mult)",
+    "cells": [
+     "C7",
+     "certified configuration $-$ unrepaired D0* (JSON), same 100 gate articles",
+     "CoNLL gate (100)",
+     "100",
+     "+0.392",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.3223, +0.4648]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E01",
+   "family": "exploratory",
+   "location": "MS 3.3; Suppl. S8.2 tab:layers note; R8-060_EVAL",
+   "comparison": "protocol-layer control (1,800-token cap) - unrevised",
+   "reported": "0.000 [-0.0003, +0.0002]",
+   "n": 50,
+   "mean_diff": -4.1e-05,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1.0,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 1.0,
+   "bh_q": 1.0,
+   "adjusted_ci": [
+    -0.0005,
+    0.0002
+   ],
+   "reproduced_ci95": [
+    -0.000294,
+    0.000171
+   ],
+   "status": "indistinguishable from zero after BH",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E01",
+     "protocol-layer control (1,800-token cap) $-$ unrevised",
+     "selection set (50)",
+     "50",
+     "0.000",
+     "[-0.0003, +0.0002]",
+     "1",
+     "1",
+     "[-0.0005, +0.0002]",
+     "not distinguishable from zero"
+    ]
+   }
+  },
+  {
+   "id": "E02",
+   "family": "exploratory",
+   "location": "MS 5.2 ablation; Suppl. S8.2 tab:dose note",
+   "comparison": "gold-demonstration layer (rand_raw) - unrevised",
+   "reported": "+0.348 [+0.328, +0.369]",
+   "n": 50,
+   "mean_diff": 0.348051,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.3168,
+    0.3809
+   ],
+   "reproduced_ci95": [
+    0.328223,
+    0.369499
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E02",
+     "gold-demonstration layer (rand\\_raw) $-$ unrevised",
+     "selection set (50)",
+     "50",
+     "+0.348",
+     "[+0.328, +0.369]",
+     "<0.001",
+     "<0.001",
+     "[+0.3168, +0.3809]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E03",
+   "family": "exploratory",
+   "location": "Suppl. S3 tab:decomp note",
+   "comparison": "validation-rule increment: rand_rules - rand_raw",
+   "reported": "+0.0015 [+0.0006, +0.0026]",
+   "n": 50,
+   "mean_diff": 0.001492,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 0.01587,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.09522,
+   "bh_q": 0.01932,
+   "adjusted_ci": [
+    0.0002,
+    0.0034
+   ],
+   "reproduced_ci95": [
+    0.000621,
+    0.002591
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E03",
+     "validation-rule increment: rand\\_rules $-$ rand\\_raw",
+     "selection set (50)",
+     "50",
+     "+0.001",
+     "[+0.0006, +0.0026]",
+     "0.0159",
+     "0.0193",
+     "[+0.0002, +0.0034]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E04",
+   "family": "exploratory",
+   "location": "MS 5.2 demonstration-source control",
+   "comparison": "length-matched min-overlap repeat (zo2) - random draw (rand_raw)",
+   "reported": "-0.006 [-0.019, +0.007]",
+   "n": 50,
+   "mean_diff": -0.006412,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 0.348177,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 1.0,
+   "bh_q": 0.37495984615384614,
+   "adjusted_ci": [
+    -0.0266,
+    0.0157
+   ],
+   "reproduced_ci95": [
+    -0.019407,
+    0.006821
+   ],
+   "status": "indistinguishable from zero after BH",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E04",
+     "length-matched min-overlap repeat (zo2) $-$ random draw (rand\\_raw)",
+     "selection set (50)",
+     "50",
+     "-0.006",
+     "[-0.019, +0.007]",
+     "0.348",
+     "0.375",
+     "[-0.0266, +0.0157]",
+     "not distinguishable from zero"
+    ]
+   }
+  },
+  {
+   "id": "E05",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a (fig:forest)",
+   "comparison": "final config - judge filter",
+   "reported": "+0.301 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.301228,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.2713,
+    0.3324
+   ],
+   "reproduced_ci95": [
+    0.283536,
+    0.321688
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E05",
+     "final config $-$ judge filter",
+     "selection set (50)",
+     "50",
+     "+0.301",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.2713, +0.3324]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E06",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a",
+   "comparison": "final config - self-consistency voting",
+   "reported": "+0.350 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.349768,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.3193,
+    0.3814
+   ],
+   "reproduced_ci95": [
+    0.330522,
+    0.369163
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E06",
+     "final config $-$ self-consistency voting",
+     "selection set (50)",
+     "50",
+     "+0.350",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.3193, +0.3814]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E07",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a",
+   "comparison": "final config - Dawid-Skene aggregation",
+   "reported": "+0.273 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.272502,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.2274,
+    0.3179
+   ],
+   "reproduced_ci95": [
+    0.245251,
+    0.302329
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E07",
+     "final config $-$ Dawid-Skene aggregation",
+     "selection set (50)",
+     "50",
+     "+0.273",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.2274, +0.3179]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E08",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a",
+   "comparison": "final config - GLAD aggregation",
+   "reported": "+0.200 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.200133,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.1584,
+    0.2408
+   ],
+   "reproduced_ci95": [
+    0.173732,
+    0.227386
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E08",
+     "final config $-$ GLAD aggregation",
+     "selection set (50)",
+     "50",
+     "+0.200",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.1584, +0.2408]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E09",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a",
+   "comparison": "final config - confident learning",
+   "reported": "+0.226 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.228596,
+   "stat_type": "mean",
+   "method_note": "not_recomputable: sklearn numeric drift, arm mean reproduces to 0.7368 vs stored 0.7391",
+   "p_raw": null,
+   "status_recompute": "not_recomputable",
+   "reported_mean": null,
+   "status": "not_recomputable (reported interval retained, disclosed)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E09",
+     "final config $-$ confident learning",
+     "selection set (50)",
+     "50",
+     "+0.229",
+     null,
+     null,
+     null,
+     null,
+     "not rebuilt"
+    ]
+   }
+  },
+  {
+   "id": "E10",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a; MS abstract (\"by 0.12\")",
+   "comparison": "final config - hand-written examples (b6_rules)",
+   "reported": "+0.121 [+0.107, +0.134]",
+   "n": 50,
+   "mean_diff": 0.120649,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.0995,
+    0.1419
+   ],
+   "reproduced_ci95": [
+    0.107391,
+    0.133586
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E10",
+     "final config $-$ hand-written examples (b6\\_rules)",
+     "selection set (50)",
+     "50",
+     "+0.121",
+     "[+0.107, +0.134]",
+     "<0.001",
+     "<0.001",
+     "[+0.0995, +0.1419]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E11",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a",
+   "comparison": "final config - min-overlap gold examples (zo_rules)",
+   "reported": "+0.025 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.025072,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.0095,
+    0.0391
+   ],
+   "reproduced_ci95": [
+    0.01591,
+    0.034175
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E11",
+     "final config $-$ min-overlap gold examples (zo\\_rules)",
+     "selection set (50)",
+     "50",
+     "+0.025",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.0095, +0.0391]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E12",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3a; MS abstract (\"by 0.04\")",
+   "comparison": "final config - strong-model outputs as examples (boot_rules)",
+   "reported": "+0.044 (plotted; FINAL_CIV.json)",
+   "n": 50,
+   "mean_diff": 0.044408,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.0254,
+    0.0622
+   ],
+   "reproduced_ci95": [
+    0.032058,
+    0.056885
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E12",
+     "final config $-$ strong-model outputs as examples (boot\\_rules)",
+     "selection set (50)",
+     "50",
+     "+0.044",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.0254, +0.0622]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E13",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3b",
+   "comparison": "strong-model hand-written + rule - direct strong model",
+   "reported": "+0.082 [+0.063, +0.105] (CIV_DS_PAIRED.json, sign-flipped)",
+   "n": 50,
+   "mean_diff": 0.082479,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.0514,
+    0.1149
+   ],
+   "reproduced_ci95": [
+    0.062812,
+    0.104678
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E13",
+     "strong-model hand-written + rule $-$ direct strong model",
+     "selection set (50)",
+     "50",
+     "+0.082",
+     "[+0.063, +0.105]",
+     "<0.001",
+     "<0.001",
+     "[+0.0514, +0.1149]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E14",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3b",
+   "comparison": "strong-model gold examples + rule - direct strong model",
+   "reported": "+0.192 [+0.167, +0.217] (CIV_DS_PAIRED.json, sign-flipped)",
+   "n": 50,
+   "mean_diff": 0.191799,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.152,
+    0.2316
+   ],
+   "reproduced_ci95": [
+    0.166775,
+    0.216849
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E14",
+     "strong-model gold examples + rule $-$ direct strong model",
+     "selection set (50)",
+     "50",
+     "+0.192",
+     "[+0.167, +0.217]",
+     "<0.001",
+     "<0.001",
+     "[+0.1520, +0.2316]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E15",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3b",
+   "comparison": "iterated specification (strong model) - direct strong model",
+   "reported": "+0.215 [+0.188, +0.242] (CIV_DS_PAIRED.json, sign-flipped)",
+   "n": 50,
+   "mean_diff": 0.214886,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.1728,
+    0.2583
+   ],
+   "reproduced_ci95": [
+    0.188226,
+    0.241777
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E15",
+     "iterated specification (strong model) $-$ direct strong model",
+     "selection set (50)",
+     "50",
+     "+0.215",
+     "[+0.188, +0.242]",
+     "<0.001",
+     "<0.001",
+     "[+0.1728, +0.2583]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E16",
+   "family": "exploratory",
+   "location": "Suppl. Fig. S3b",
+   "comparison": "strong-model 5-sample self-consistency - direct strong model",
+   "reported": "+0.030 [+0.011, +0.050] (CIV_DS_PAIRED.json, sign-flipped)",
+   "n": 50,
+   "mean_diff": 0.030061,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 0.00325,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.026,
+   "bh_q": 0.004333333333333333,
+   "adjusted_ci": [
+    0.0001,
+    0.0627
+   ],
+   "reproduced_ci95": [
+    0.011249,
+    0.049792
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E16",
+     "strong-model 5-sample self-consistency $-$ direct strong model",
+     "selection set (50)",
+     "50",
+     "+0.030",
+     "[+0.011, +0.050]",
+     "0.00325",
+     "0.00433",
+     "[+0.0001, +0.0627]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E17",
+   "family": "exploratory",
+   "location": "Suppl. S3 composition note (\"not distinguishable\" claim)",
+   "comparison": "CL fusion of demonstrated team - final per-annotator config",
+   "reported": "+0.0043 [-0.0028, +0.0115]",
+   "n": 50,
+   "mean_diff": 0.002412,
+   "stat_type": "mean",
+   "method_note": "not_recomputable: sklearn numeric drift (0.9679 vs stored 0.9697)",
+   "p_raw": null,
+   "status_recompute": "not_recomputable",
+   "reported_mean": null,
+   "status": "not_recomputable (reported interval retained, disclosed)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E17",
+     "CL fusion of demonstrated team $-$ final per-annotator config",
+     "selection set (50)",
+     "50",
+     "+0.002",
+     "[-0.0028, +0.0115]",
+     null,
+     null,
+     null,
+     "not rebuilt"
+    ]
+   }
+  },
+  {
+   "id": "E18",
+   "family": "exploratory",
+   "location": "Suppl. S3 composition note (printed)",
+   "comparison": "pool MV fusion - pool final per-annotator config (n=180)",
+   "reported": "+0.013 [+0.011, +0.016]",
+   "n": 180,
+   "mean_diff": 0.013285,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.0089,
+    0.0177
+   ],
+   "reproduced_ci95": [
+    0.010638,
+    0.016025
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E18",
+     "pool MV fusion $-$ pool final per-annotator config (n=180)",
+     "replication pool (180)",
+     "180",
+     "+0.013",
+     "[+0.011, +0.016]",
+     "<0.001",
+     "<0.001",
+     "[+0.0089, +0.0177]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E19",
+   "family": "exploratory",
+   "location": "MS 5.2 lineage matrix (\"paired +0.011\")",
+   "comparison": "strong model (DeepSeek) under same demonstration protocol - 7B team",
+   "reported": "+0.011 [-0.0006, +0.0223]",
+   "n": 50,
+   "mean_diff": 0.01083,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 0.059309,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.296545,
+   "bh_q": 0.06919383333333333,
+   "adjusted_ci": [
+    -0.007,
+    0.0289
+   ],
+   "reproduced_ci95": [
+    -0.000636,
+    0.022277
+   ],
+   "status": "indistinguishable from zero after BH",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E19",
+     "strong model (DeepSeek) under same demonstration protocol $-$ 7B team",
+     "selection set (50)",
+     "50",
+     "+0.011",
+     "[-0.0006, +0.0223]",
+     "0.0593",
+     "0.0692",
+     "[-0.0070, +0.0289]",
+     "not distinguishable from zero"
+    ]
+   }
+  },
+  {
+   "id": "E20",
+   "family": "exploratory",
+   "location": "Suppl. Table tab:xlang (\"paired +0.0061\")",
+   "comparison": "EN validation-rule increment on CONCORD-EN (n=56)",
+   "reported": "+0.0061 [0.0040, 0.0085]",
+   "n": 56,
+   "mean_diff": 0.006082,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.003,
+    0.01
+   ],
+   "reproduced_ci95": [
+    0.003971,
+    0.00853
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E20",
+     "EN validation-rule increment on CONCORD-EN (n=56)",
+     "CONCORD-EN (56)",
+     "56",
+     "+0.006",
+     "[0.0040, 0.0085]",
+     "<0.001",
+     "<0.001",
+     "[+0.0030, +0.0100]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E21",
+   "family": "exploratory",
+   "location": "MS 5.5 (\"+0.62\"); Suppl. tab:xlang",
+   "comparison": "gold demonstrations - definitions only on CONCORD-EN (n=56)",
+   "reported": "+0.62 (no CI)",
+   "n": 56,
+   "mean_diff": 0.624266,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": 0.62,
+   "mean_matches_report": true,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.5895,
+    0.6585
+   ],
+   "reproduced_ci95": [
+    0.60311,
+    0.646234
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E21",
+     "gold demonstrations $-$ definitions only on CONCORD-EN (n=56)",
+     "CONCORD-EN (56)",
+     "56",
+     "+0.624",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.5895, +0.6585]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E22",
+   "family": "exploratory",
+   "location": "Suppl. tab:xlang row \"gold demonstrations (Chinese)\"",
+   "comparison": "Chinese-language demonstrations on EN - EN demonstrations on EN (n=56)",
+   "reported": "0.583 vs 0.933 (no CI)",
+   "n": 56,
+   "mean_diff": -0.350066,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": "ARM_READINGS",
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    -0.3915,
+    -0.31
+   ],
+   "reproduced_ci95": [
+    -0.376088,
+    -0.325537
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E22",
+     "Chinese-language demonstrations on EN $-$ EN demonstrations on EN (n=56)",
+     "CONCORD-EN (56)",
+     "56",
+     "-0.350",
+     null,
+     "<0.001",
+     "<0.001",
+     "[-0.3915, -0.3100]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E23",
+   "family": "exploratory",
+   "location": "Suppl. tab:xlang row \"gold demonstrations (English)\" on ZH (stored E10a CI)",
+   "comparison": "EN demonstrations on ZH - ZH demonstrations on ZH",
+   "reported": "0.903 vs 0.964; stored CI [-0.0697, -0.0511]",
+   "n": 50,
+   "mean_diff": -0.060547,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": "ARM_READINGS",
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    -0.0748,
+    -0.0443
+   ],
+   "reproduced_ci95": [
+    -0.069667,
+    -0.051053
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E23",
+     "EN demonstrations on ZH $-$ ZH demonstrations on ZH",
+     "selection set (50)",
+     "50",
+     "-0.061",
+     "[-0.0697, -0.0511]",
+     "<0.001",
+     "<0.001",
+     "[-0.0748, -0.0443]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E28",
+   "family": "exploratory",
+   "location": "Suppl. S8.2 tab:dose note (\"not truncation artefacts\")",
+   "comparison": "demonstration gain excluding both-arm-truncated documents (n=12)",
+   "reported": "+0.352 [+0.322, +0.382]",
+   "n": 12,
+   "mean_diff": 0.352283,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 0.000488,
+   "p_method": "exact sign-flip, 4096 patterns",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.004392,
+   "bh_q": 0.0006831999999999999,
+   "adjusted_ci": [
+    0.308,
+    0.3992
+   ],
+   "reproduced_ci95": [
+    0.32196,
+    0.381861
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E28",
+     "demonstration gain excluding both-arm-truncated documents (n=12)",
+     "selection subset (12)",
+     "12",
+     "+0.352",
+     "[+0.322, +0.382]",
+     "<0.001",
+     "<0.001",
+     "[+0.3080, +0.3992]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E29",
+   "family": "exploratory",
+   "location": "MS 5.5 convention paragraph; Suppl. tab:conv",
+   "comparison": "unrevised team under alternative gold - declared gold (same outputs)",
+   "reported": "+0.056 (no CI)",
+   "n": 50,
+   "mean_diff": 0.056459,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.036,
+    0.0799
+   ],
+   "reproduced_ci95": [
+    0.044182,
+    0.070545
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E29",
+     "unrevised team under alternative gold $-$ declared gold (same outputs)",
+     "selection set (50)",
+     "50",
+     "+0.056",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.0360, +0.0799]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E30",
+   "family": "exploratory",
+   "location": "MS 5.5 convention paragraph; Suppl. tab:conv",
+   "comparison": "demonstrated team under alternative gold - declared gold (same outputs)",
+   "reported": "-0.057 (no CI)",
+   "n": 50,
+   "mean_diff": -0.057079,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    -0.0831,
+    -0.0351
+   ],
+   "reproduced_ci95": [
+    -0.07141,
+    -0.042474
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E30",
+     "demonstrated team under alternative gold $-$ declared gold (same outputs)",
+     "selection set (50)",
+     "50",
+     "-0.057",
+     null,
+     "<0.001",
+     "<0.001",
+     "[-0.0831, -0.0351]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E31",
+   "family": "exploratory",
+   "location": "MS 3.3 (\"+0.0185, 12 times its gain\"); tab:planner",
+   "comparison": "validation rule applied directly to unrevised output - unrevised",
+   "reported": "+0.0185 (no CI)",
+   "n": 50,
+   "mean_diff": 0.018483,
+   "stat_type": "mean",
+   "method_note": "",
+   "p_raw": 1e-05,
+   "p_method": "MC sign-flip, B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "reported_mean": null,
+   "mean_matches_report": null,
+   "holm_p": 0.00028000000000000003,
+   "bh_q": 1.473684210526316e-05,
+   "adjusted_ci": [
+    0.0144,
+    0.0223
+   ],
+   "reproduced_ci95": [
+    0.015759,
+    0.02108
+   ],
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E31",
+     "validation rule applied directly to unrevised output $-$ unrevised",
+     "selection set (50)",
+     "50",
+     "+0.018",
+     null,
+     "<0.001",
+     "<0.001",
+     "[+0.0144, +0.0223]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E32",
+   "family": "exploratory",
+   "location": "MS 5.4 HacRED paragraph; tab:realglance",
+   "comparison": "HacRED reference-vs-real tracking, Spearman over 12 annotator-guideline points",
+   "reported": "0.72 [0.035, 0.979]  [CIV_HACRED_MODELLEVEL cluster_boot_12pts]",
+   "n": 12,
+   "mean_diff": null,
+   "stat_type": "spearman12",
+   "method_note": "statistic is a correlation; p = permutation of pairing (exchangeability under H0)",
+   "p_raw": 0.01074,
+   "p_method": "permutation of pairing, MC B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "holm_p": 0.07518,
+   "bh_q": 0.013669090909090909,
+   "adjusted_ci": [
+    -0.5,
+    1.0
+   ],
+   "spearman_recomputed": 0.7203,
+   "status": "exploratory support (BH q<0.05)",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E32",
+     "HacRED reference-vs-real tracking, Spearman over 12 annotator-guideline points",
+     "12 paired points",
+     "12",
+     "$\\rho = $0.72",
+     "[0.035, 0.979]",
+     "0.0107",
+     "0.0137",
+     "[-0.5000, +1.0000]",
+     "supported"
+    ]
+   }
+  },
+  {
+   "id": "E33",
+   "family": "exploratory",
+   "location": "MS 5.4 HacRED paragraph; tab:realglance; S2",
+   "comparison": "HacRED model-level tracking, Spearman over 4 model means",
+   "reported": "0.20 (p = 0.92)",
+   "n": 4,
+   "mean_diff": null,
+   "stat_type": "spearman4",
+   "method_note": "S2 test identity: exact permutation over 4! label arrangements, two-sided",
+   "p_raw": 0.916667,
+   "p_method": "exact permutation over 24 label arrangements, two-sided",
+   "status_recompute": "recomputed",
+   "holm_p": 1.0,
+   "bh_q": 0.9506176296296296,
+   "adjusted_ci": [
+    -1.0,
+    1.0
+   ],
+   "spearman_recomputed": 0.2,
+   "status": "indistinguishable from zero after BH",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E33",
+     "HacRED model-level tracking, Spearman over 4 model means",
+     "4 model means",
+     "4",
+     "$\\rho = $0.20",
+     null,
+     "0.917",
+     "0.951",
+     "[-1.0000, +1.0000]",
+     "not distinguishable from zero"
+    ]
+   }
+  },
+  {
+   "id": "E34",
+   "family": "exploratory",
+   "location": "MS 5.4 SciERC paragraph; tab:realglance; P1_STATS",
+   "comparison": "SciERC reference-vs-real tracking, Spearman over 12 annotator-guideline points",
+   "reported": "0.32 [0.09, 0.66]  [P1_STATS scierc_corr.spearman_ci]",
+   "n": 12,
+   "mean_diff": null,
+   "stat_type": "spearman12",
+   "method_note": "statistic is a correlation; p = permutation of pairing",
+   "p_raw": 0.309087,
+   "p_method": "permutation of pairing, MC B=100000, seed=20261206, add-one",
+   "status_recompute": "recomputed",
+   "holm_p": 1.0,
+   "bh_q": 0.34617744,
+   "adjusted_ci": [
+    -0.6571,
+    1.0
+   ],
+   "spearman_recomputed": 0.3217,
+   "status": "indistinguishable from zero after BH",
+   "printed_row": {
+    "table": "S43 (tab:multx)",
+    "cells": [
+     "E34",
+     "SciERC reference-vs-real tracking, Spearman over 12 annotator-guideline points",
+     "12 paired points",
+     "12",
+     "$\\rho = $0.32",
+     "[0.09, 0.66]",
+     "0.309",
+     "0.346",
+     "[-0.6571, +1.0000]",
+     "not distinguishable from zero"
+    ]
+   }
+  }
+ ],
+ "C5_equivalence": {
+  "note": "equivalence test, excluded from Holm per prereg; bound +-0.03; 90% CI must lie inside",
+  "variants": {
+   "pool_rand_vs_selection_rand_raw (prereg-listed reading +0.0049 [-0.0025, +0.0125])": {
+    "mean": 0.004885338177730078,
+    "lo95": -0.002519386624039721,
+    "hi95": 0.012486953593092043,
+    "lo90": -0.0015535672643542942,
+    "hi90": 0.011409667117474043,
+    "equivalent_90CI_within_0.03": true,
+    "equivalent_95CI_within_0.03": true
+   },
+   "pool_rand_vcap_vs_selection_rand_raw (manuscript reading +0.0065 [-0.0005, +0.0143])": {
+    "mean": 0.006453917573017792,
+    "lo95": -0.0004893773302088178,
+    "hi95": 0.014284769024873079,
+    "lo90": 0.0003811361933052648,
+    "hi90": 0.013148869267838204,
+    "equivalent_90CI_within_0.03": true,
+    "equivalent_95CI_within_0.03": true
+   }
+  }
+ },
+ "recompute_summary": {
+  "total_family_members": 35,
+  "recomputed": 33,
+  "not_recomputable": [
+   "E09",
+   "E17"
+  ],
+  "mean_mismatches_vs_manuscript": []
+ },
+ "reconstruction_checks_failed": [
+  {
+   "check": "cl strict",
+   "recomputed": 0.7368430718277936,
+   "stored": 0.7391,
+   "ok": false
+  },
+  {
+   "check": "fusion_cl_rand strict (0.9697)",
+   "recomputed": 0.9678502669182757,
+   "stored": 0.9697,
+   "ok": false
+  }
+ ],
+ "ambiguities_and_disclosures": [
+  {
+   "item": "C5 prereg vs manuscript reading",
+   "detail": "The prereg lists the C5 manuscript reading as +0.0049 [-0.0025, +0.0125], but the frozen manuscript prints +0.0065 [-0.0005, +0.0143]. Both exist in CIV_POOL_CONFIRM.json: the first is pool_rand vs selection rand_raw, the second is pool_rand_vcap vs selection rand_raw. Both were recomputed exactly (means to 1e-6); BOTH satisfy the +-0.03 equivalence bound at the 90% level, so the verdict is unaffected. Listed here because the prereg transcription differs from the frozen manuscript."
+  },
+  {
+   "item": "C4 description vs reading",
+   "detail": "Prereg C4 is described as \"deployable configuration vs majority-vote aggregation on unrevised outputs\", but its frozen reading +0.018 [+0.012, +0.023] is the interval for deployable fusion MINUS the final per-annotator configuration (CIV_COMPOSITION.json heldout.rand_raw.mv.vs_final). The described comparison (fusion vs fusion-of-unrevised) is numerically C3 (+0.208) and is already in the confirmatory family, so no second test is created; the preregistered reading (fusion vs final per-annotator) is tested as C4."
+  },
+  {
+   "item": "CL arms not cleanly recomputable",
+   "detail": "The confident-learning arms (E09 forest row; E17 CL-fusion claim) reproduce to 0.7368/0.9679 vs stored 0.7391/0.9697 because the stored values were computed with a different scikit-learn version (LogisticRegression/TF-IDF numeric drift). Per prereg Sec.3 they are marked not_recomputable, the reported intervals are retained without a corrected interval, and the fact is disclosed here (verified: BH over the 28 tested members, and BH over the same set with the two not-rebuilt members assigned p = 1, leave every other status unchanged)."
+  },
+  {
+   "item": "seeds (demonstration-draw randomisation)",
+   "detail": "The prereg lists seeds in the exploratory family, but the frozen manuscript reports only single-arm 95% CIs for the three seeds (0.964-0.970, \"overlapping intervals\"; CIV_SEEDS.json ci_s2/ci_s3) and no paired intervals or paired differences. No test is created for readings the paper does not report as paired comparisons."
+  }
+ ],
+ "inventory_only_no_p_value": [
+  "Single-arm document-level bootstrap 95% CIs throughout (tab:poolmain rows, fusion readings 0.984/0.983, rules arm 0.680 [0.659, 0.700], seed intervals, strong-model and dose readings) - not paired comparisons.",
+  "tab:detect shared-recall CIs and detector matrix readings - bootstrap CIs of a recall, not paired differences.",
+  "Real-gold program runs 1-11 (tab:realcase): means, LB95 gates, sensitivity readings (six CUAD scoring rules; GEval +- intervals; Kleister official scorer; run notes) - gate readings, not paired intervals; run 11 same-document comparison is C7.",
+  "Judge-detector across corpora (tab:judgecorr; P19_JUDGE_EVAL.json) and adjudication kappa (C2_ADJUDICATION_RESULTS.json) - point readings without paired intervals.",
+  "tab:planner cell values (reading-to-layer trajectory) and tab:acc operands - gate checks, no p-values per prereg.",
+  "E10a stored interval for the EN-on-ZH swap is included as E23 because the frozen tab:xlang prints the comparison row."
+ ],
+ "S2": {
+  "hacred_model_level": {
+   "quote": "MS 5.4 / tab:realglance: model means rho = 0.20 (p = 0.92)",
+   "file": "results/CIV_HACRED_MODELLEVEL.json",
+   "family": "transfer probes (SciERC / HacRED); exploratory",
+   "test": "exact permutation test of the Spearman rank correlation between the four model-level mean reference readings and mean real-document readings",
+   "statistic": 0.2,
+   "n": 4,
+   "tails": "two-sided",
+   "permutation_space": "all 4! = 24 label arrangements of the real-mean vector (exact enumeration, no MC)",
+   "count_ge_obs": 22,
+   "n_perm": 24,
+   "p_recomputed": 0.9167,
+   "p_stored": 0.9167,
+   "p_printed": 0.92,
+   "identity_confirmed": true
+  }
+ },
+ "source_record_note": "regenerated 2026-12-06 by r10_e3_multiplicity_record.py so that every Holm/BH value, adjusted interval and status matches the printed tables of Section S8.5; raw p-values and per-comparison provenance carried from the released source record"
+}

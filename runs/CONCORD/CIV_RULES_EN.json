@@ -1,0 +1,62 @@
+{
+ "window": 6,
+ "whitelist": [
+  "provide",
+  "implement",
+  "equipped",
+  "support"
+ ],
+ "n_gold_cap_induction": 109,
+ "retention_induction": 1.0,
+ "n_gold_cap_heldout": 242,
+ "retention_heldout": 1.0,
+ "top_preceding_words": [
+  [
+   "provide",
+   33
+  ],
+  [
+   "implement",
+   33
+  ],
+  [
+   "equipped",
+   24
+  ],
+  [
+   "support",
+   19
+  ]
+ ],
+ "d0": {
+  "strict": 0.3086,
+  "cap_spur": 301,
+  "cap_bd": 633,
+  "cap_miss": 53
+ },
+ "rand_raw": {
+  "strict": 0.9329,
+  "lo": 0.923,
+  "hi": 0.9424,
+  "cap_spur": 50,
+  "cap_bd": 0,
+  "cap_miss": 1
+ },
+ "rand_rule": {
+  "strict": 0.939,
+  "lo": 0.9298,
+  "hi": 0.9477,
+  "cap_spur": 2,
+  "cap_bd": 0,
+  "cap_miss": 1,
+  "paired_vs_raw": {
+   "mean": 0.0061,
+   "lo": 0.004,
+   "hi": 0.0085
+  }
+ },
+ "zh_table_on_en": {
+  "strict": 0.8045,
+  "note": "中文动词表直接用于英文输出≈删光全部 Capability（第四轮 R2-9：稻草人对照，仅作\"跳过重推导\"的示意"
+ }
+}

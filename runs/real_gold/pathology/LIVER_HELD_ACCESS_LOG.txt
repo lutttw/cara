@@ -1,0 +1,5 @@
+2026-12-02T22:27:07.775822 ACCESS split=all50 purpose=blind-gold-self-consistency-audit (no predictions read)
+2026-12-02T22:27:12.959827 ACCESS split=all50 purpose=blind-gold-self-consistency-audit (no predictions read)
+2026-12-02T22:31:33.585659 ACCESS split=gate toggles=[] purpose=final-scoring
+2026-12-02T22:32:10.562185 ACCESS split=gate purpose=post-verdict-error-anatomy (after final scoring)
+2026-12-02 22:35:31 ACCESS split=gate purpose=error-ledger-classification (post-verdict; texts + gold read by operator) verdict=REJECT LB=0.8035

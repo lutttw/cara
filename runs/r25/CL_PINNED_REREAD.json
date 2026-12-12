@@ -1,0 +1,154 @@
+{
+ "record": "CL_PINNED_REREAD",
+ "note": "rebuild of the scikit-learn-dependent readings under the interpreter of this run; constructions copied verbatim from scoring/final_eval_civ.py",
+ "environment": {
+  "scikit-learn": "1.8.0",
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "python": "3.13.13"
+ },
+ "final_config_rand_rules": {
+  "strict": 0.965439,
+  "check": "reproduces FINAL_CIV exactly"
+ },
+ "final_civ_cl_arm": {
+  "strict": 0.7368,
+  "tau": 0.4,
+  "stored_original_env": 0.739138147771817,
+  "pinned_env_recorded": 0.7368,
+  "check": "matches the pinned-environment value recorded in R9_E1_MULTIPLICITY.json (E09 method_note)"
+ },
+ "composition_rand_raw_cl": {
+  "strict": 0.9679,
+  "tau": 0.2,
+  "stored_original_env": 0.9697,
+  "stored_original_env_tau": 0.2,
+  "pinned_env_recorded": 0.9679,
+  "check": "matches the pinned-environment value recorded in R9_E1_MULTIPLICITY.json (E17 method_note)"
+ },
+ "E09_final_minus_cl": {
+  "comparison": "final config - confident learning",
+  "rebuilt_interval": {
+   "mean": 0.22859566706612888,
+   "lo": 0.19686883509490746,
+   "hi": 0.261451297054935,
+   "B": 10000,
+   "seed": 20261206,
+   "level": 0.9982142857142857,
+   "n": 50
+  },
+  "original_env_reported": "+0.226 (plotted; FINAL_CIV.json)",
+  "pinned_mean_recorded": 0.228596,
+  "interval_source": "percentile bootstrap over the 50 per-document strict values of this run"
+ },
+ "E17_cl_fusion_minus_final": {
+  "comparison": "CL fusion of demonstrated team - final per-annotator config",
+  "rebuilt_interval": {
+   "mean": 0.002411528024353047,
+   "lo": -0.008659687993459238,
+   "hi": 0.013537384030229261,
+   "B": 10000,
+   "seed": 20261206,
+   "level": 0.9982142857142857,
+   "n": 50
+  },
+  "original_env_reported": "+0.0043 [-0.0028, +0.0115]",
+  "pinned_mean_recorded": 0.002412,
+  "interval_source": "percentile bootstrap over the 50 per-document strict values of this run"
+ },
+ "table_S12_CL_rows_under_pinned_library": {
+  "source": "verify_readings.py run inside this same tree copy; the lines it prints for the confident-learning rows (it lists them as NOTED with the scikit-learn version note)",
+  "rows": [
+   {
+    "id": "det.CL.best.tau",
+    "printed": "0.50",
+    "pinned": "0.50"
+   },
+   {
+    "id": "det.CL.best.P",
+    "printed": "0.779",
+    "pinned": "0.747"
+   },
+   {
+    "id": "det.CL.best.R",
+    "printed": "0.715",
+    "pinned": "0.723"
+   },
+   {
+    "id": "det.CL.best.F1",
+    "printed": "0.746",
+    "pinned": "0.735"
+   },
+   {
+    "id": "det.CL.best.shared",
+    "printed": "0.265",
+    "pinned": "0.315"
+   },
+   {
+    "id": "det.CL.floor06.tau",
+    "printed": "0.60",
+    "pinned": "0.60"
+   },
+   {
+    "id": "det.CL.floor06.P",
+    "printed": "0.630",
+    "pinned": "0.631"
+   },
+   {
+    "id": "det.CL.floor06.R",
+    "printed": "0.838",
+    "pinned": "0.846"
+   },
+   {
+    "id": "det.CL.floor06.F1",
+    "printed": "0.719",
+    "pinned": "0.723"
+   },
+   {
+    "id": "det.CL.floor06.shared",
+    "printed": "0.414",
+    "pinned": "0.475"
+   },
+   {
+    "id": "det.stream.CL.SR.CI.lo",
+    "printed": "0.129",
+    "pinned": "0.165"
+   },
+   {
+    "id": "det.stream.CL.SR.CI.hi",
+    "printed": "0.391",
+    "pinned": "0.467"
+   },
+   {
+    "id": "det.CL.floor06.CI.lo",
+    "printed": "0.253",
+    "pinned": "0.302"
+   },
+   {
+    "id": "det.CL.floor06.CI.hi",
+    "printed": "0.559",
+    "pinned": "0.618"
+   },
+   {
+    "id": "strata.CL.1",
+    "printed": "0.850",
+    "pinned": "0.856"
+   },
+   {
+    "id": "strata.CL.2",
+    "printed": "0.685",
+    "pinned": "0.671"
+   },
+   {
+    "id": "strata.CL.3",
+    "printed": "0.372",
+    "pinned": "0.442"
+   },
+   {
+    "id": "strata.CL.4",
+    "printed": "0.000",
+    "pinned": "0.000"
+   }
+  ]
+ }
+}

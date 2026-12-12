@@ -1,0 +1,94 @@
+{
+ "note": "The eleven pre-registered runs of the real-gold program (tab:realcase, moved from the main text to the supplement on 2026-12-06): mean and LB95 (lower 95% bound of the run's declared statistic) and the verdict. Run 7 is a screening probe, not a gate, and has no bound. class: reject / nogate / pass / cert (colour in the figure).",
+ "floor": 0.85,
+ "runs": [
+  {
+   "n": 1,
+   "label": "Breast, in-sample",
+   "mean": 0.903,
+   "lb": 0.863,
+   "verdict": "PASS",
+   "class": "pass"
+  },
+  {
+   "n": 2,
+   "label": "Colorectal",
+   "mean": 0.86,
+   "lb": 0.812,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 3,
+   "label": "Stomach",
+   "mean": 0.828,
+   "lb": 0.785,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 4,
+   "label": "Esophagus",
+   "mean": 0.773,
+   "lb": 0.74,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 5,
+   "label": "Liver",
+   "mean": 0.864,
+   "lb": 0.804,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 6,
+   "label": "Kleister-NDA",
+   "mean": 0.867,
+   "lb": 0.79,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 7,
+   "label": "CUAD screening probe",
+   "mean": 0.842,
+   "lb": null,
+   "verdict": "NO-GO",
+   "class": "nogate"
+  },
+  {
+   "n": 8,
+   "label": "CUAD v1, 37 cat.",
+   "mean": 0.915,
+   "lb": 0.9,
+   "verdict": "GATE PASS",
+   "class": "pass"
+  },
+  {
+   "n": 9,
+   "label": "CUAD v1 strict re-run",
+   "mean": 0.177,
+   "lb": 0.136,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 10,
+   "label": "CUAD v1 strict, 41 cat.",
+   "mean": 0.134,
+   "lb": 0.109,
+   "verdict": "REJECT",
+   "class": "reject"
+  },
+  {
+   "n": 11,
+   "label": "CoNLL-2003",
+   "mean": 0.926,
+   "lb": 0.909,
+   "verdict": "CERTIFICATE",
+   "class": "cert"
+  }
+ ]
+}

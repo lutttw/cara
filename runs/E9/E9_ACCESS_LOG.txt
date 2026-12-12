@@ -1,0 +1,168 @@
+[2026-12-06T18:27:01+08:00] invoke: selftest-v18 out=_dryrun/selftest_v18_result.json
+[2026-12-06T18:27:01+08:00] selftest-v18: 112 项对表，不一致 4 → _dryrun/selftest_v18_result.json
+[2026-12-06T18:27:13+08:00] invoke: selftest-v18 out=_dryrun/selftest_v18_result.json
+[2026-12-06T18:27:13+08:00] selftest-v18: 112 项对表，不一致 0 → _dryrun/selftest_v18_result.json
+[2026-12-06T18:27:17+08:00] invoke: generate scratch=True
+[2026-12-06T18:27:17+08:00] generate--scratch: 生成器副本 <workdir>/E9_matrix_fresh/_dryrun/gen_e9.py | seed=20261208 | CPU 子进程运行（无模型）
+[2026-12-06T18:27:18+08:00] generate: 280 篇 | 精确重复 vs 已见 = 0 | 最大句级 Jaccard = 0.364 | 批 50 篇 sha=3dd327bf54a2… | near_dup_alert=False
+[2026-12-06T18:27:31+08:00] invoke: generate scratch=True
+[2026-12-06T18:27:31+08:00] generate--scratch: 生成器副本 <workdir>/E9_matrix_fresh/_dryrun/gen_e9.py | seed=20261208 | CPU 子进程运行（无模型）
+[2026-12-06T18:27:31+08:00] generate: 280 篇 | 精确重复 vs 已见 = 0 | 最大句级 Jaccard = 0.364 | 批 50 篇 sha=8fddae4fe1e0… | near_dup_alert=False
+[2026-12-06T18:27:35+08:00] invoke: dry-annotate 
+[2026-12-06T18:27:35+08:00] dry-annotate: 假标注与断点续跑记账检查完成（_dryrun，不触碰任何真实标注）
+[2026-12-06T18:27:37+08:00] invoke: evaluate step_zero_confirmed=False dry=True
+[2026-12-06T18:27:37+08:00] evaluate--dry: START | 读取金标（评分用）| 行数=7×4 模型×50 篇 | pipeline_hash_changed_since_freeze=None
+[2026-12-06T18:27:38+08:00] evaluate: 回溯锚检查失败 → 停
+[2026-12-06T18:27:55+08:00] invoke: evaluate step_zero_confirmed=False dry=True
+[2026-12-06T18:27:55+08:00] evaluate--dry: START | 读取金标（评分用）| 行数=7×4 模型×50 篇 | pipeline_hash_changed_since_freeze=None
+[2026-12-06T18:27:58+08:00] evaluate: DONE | H1=NOT-SUPPORTED (flips=['bootstrap', 'deployable']) | H2 rho=1.0 | H3 final−d0 mean=0.1152
+[2026-12-06T18:28:10+08:00] invoke: generate scratch=True
+[2026-12-06T18:28:10+08:00] generate--scratch: 生成器副本 <workdir>/E9_matrix_fresh/_dryrun/gen_e9.py | seed=20261208 | CPU 子进程运行（无模型）
+[2026-12-06T18:28:10+08:00] generate: 280 篇 | 精确重复 vs 已见 = 0 | 最大句级 Jaccard = 0.364 | 批 50 篇 sha=8fddae4fe1e0… | near_dup_alert=False
+[2026-12-06T18:28:11+08:00] invoke: freeze prereg=<workdir>/E9_matrix_fresh/E9_PREREG.md allow_unsigned=True scratch=True
+[2026-12-06T18:28:11+08:00] freeze: E9_FROZEN_SPEC.json 写入 | sha(spec)=0f203f359ac3… | prereg_sha=c4d1acc8eabf… | signed=False | WL_CIV=['提供', '支持', '具备', '实现']
+[2026-12-06T18:28:59+08:00] invoke: evaluate step_zero_confirmed=False dry=True
+[2026-12-06T18:28:59+08:00] evaluate--dry: START | 读取金标（评分用）| 行数=7×4 模型×50 篇 | pipeline_hash_changed_since_freeze=False
+[2026-12-06T18:29:03+08:00] evaluate: DONE | H1=NOT-SUPPORTED (flips=['bootstrap', 'deployable']) | H2 rho=1.0 | H3 final−d0 mean=0.1152
+[2026-12-06T18:34:33+08:00] invoke: generate scratch=True
+[2026-12-06T18:34:33+08:00] generate--scratch: 生成器副本 <workdir>/E9_matrix_fresh/_dryrun/gen_e9.py | seed=20261208 | CPU 子进程运行（无模型）
+[2026-12-06T18:34:33+08:00] generate: 280 篇 | 精确重复 vs 已见 = 0 | 最大句级 Jaccard = 0.364 | 批 50 篇 sha=8fddae4fe1e0… | near_dup_alert=False
+[2026-12-06T18:34:34+08:00] invoke: generate scratch=True
+[2026-12-06T18:34:34+08:00] generate--scratch: 生成器副本 <workdir>/E9_matrix_fresh/_dryrun/gen_e9.py | seed=20261208 | CPU 子进程运行（无模型）
+[2026-12-06T18:34:34+08:00] generate: 280 篇 | 精确重复 vs 已见 = 0 | 最大句级 Jaccard = 0.364 | 批 50 篇 sha=8fddae4fe1e0… | near_dup_alert=False
+[2026-12-06T18:34:34+08:00] invoke: freeze prereg=<workdir>/E9_matrix_fresh/E9_PREREG.md allow_unsigned=True scratch=True
+[2026-12-06T18:34:34+08:00] freeze: E9_FROZEN_SPEC.json 写入 | sha(spec)=5d10c3cb769b… | prereg_sha=786e15874463… | signed=False | WL_CIV=['提供', '支持', '具备', '实现']
+[2026-12-06T18:34:43+08:00] invoke: selftest-v18 out=_dryrun/selftest_v18_result.json
+[2026-12-06T18:34:44+08:00] selftest-v18: 112 项对表，不一致 0 → _dryrun/selftest_v18_result.json
+[2026-12-06T18:34:44+08:00] invoke: dry-annotate 
+[2026-12-06T18:34:44+08:00] dry-annotate: 假标注与断点续跑记账检查完成（_dryrun，不触碰任何真实标注）
+[2026-12-06T18:34:44+08:00] invoke: evaluate step_zero_confirmed=False dry=True
+[2026-12-06T18:34:44+08:00] evaluate--dry: START | 读取金标（评分用）| 行数=7×4 模型×50 篇 | pipeline_hash_changed_since_freeze=False
+[2026-12-06T18:34:47+08:00] evaluate: DONE | H1=NOT-SUPPORTED (flips=['bootstrap', 'deployable']) | H2 rho=1.0 | H3 final−d0 mean=0.1152
+[2026-12-06T18:35:33+08:00] invoke: selftest-v18 out=_dryrun/selftest_v18_result.json
+[2026-12-06T18:35:33+08:00] selftest-v18: 112 项对表，不一致 0 → _dryrun/selftest_v18_result.json
+[2026-12-06T18:36:29+08:00] invoke: generate scratch=False
+[2026-12-06T18:36:29+08:00] generate: 生成器副本 <workdir>/E9_matrix_fresh/gen_e9.py | seed=20261208 | CPU 子进程运行（无模型）
+[2026-12-06T18:36:30+08:00] generate: 与 _dryrun 干跑件逐字节一致 = True
+[2026-12-06T18:36:30+08:00] generate: 280 篇 | 精确重复 vs 已见 = 0 | 最大句级 Jaccard = 0.364 | 批 50 篇 sha=8fddae4fe1e0… | near_dup_alert=False
+[2026-12-06T18:36:38+08:00] invoke: freeze prereg=E9_PREREG.md allow_unsigned=False scratch=False
+[2026-12-06T18:36:38+08:00] freeze: E9_FROZEN_SPEC.json 写入 | sha(spec)=05627b9ec245… | prereg_sha=786e15874463… | signed=True | WL_CIV=['提供', '支持', '具备', '实现']
+[2026-12-06 18:37:52] 启动器修订（任何标注推理之前）：e9_launch_when_gpu_free.py 两处 nvidia-smi 子进程查询加 encoding=utf-8, errors=replace（中文 Windows 的进程名为 GBK 编码，按 UTF-8 解码报 UnicodeDecodeError，启动器会永久等待）。启动器不在冻结清单内；已冻结的管线 e9_matrix_pipeline.py 未改动（其 gpu_preflight 的同一查询在解码失败时退化为只查显存，日志会显示 compute-apps: (查询失败)；进程白名单判定由启动器承担）。修订后启动器 sha256=f73acc07df106201064b65b7f7a31e4adc1b4563beac2b58dac9e2b3df6c5ca2
+[2026-12-06 18:38:12] 启动器第二处修订（任何标注推理之前）：python 计算进程仅在报告正数显存时阻止启动——本机另有项目的两个常驻 python 进程（PID 46652、46856，逐进程显存 [N/A]，总显存占用 1516 MiB）持有近零显存的 GPU 上下文，他人的进程一律不碰；占用由总显存门（< 4000 MiB 连续 10 分钟）把关，与作者 2026-12-05 的预检规则一致。启动器 sha256=1816123837d0ea401c30ab4b199bb948adb770da4b27cb243d0483a6fc944a9d
+[2026-12-06T18:47:24+08:00] invoke: smoke step_zero_confirmed=True
+[2026-12-06T18:47:24+08:00] gpu_preflight: used=1516 MiB (阈值 <4000) | blocking-apps: 无 | compute-apps: ['(查询失败)']
+[2026-12-06T18:47:24+08:00] smoke: START used=1516MiB | 2 docs × 1 model (qwen2.5-7b) × 7 配置 = 14 次调用 | 提示词不含金标 | 输出 e9_smoke.jsonl（永不进读数）
+[2026-12-06T18:47:28+08:00] smoke/d0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T18:48:29+08:00] smoke/d0 model-end: qwen2.5-7b | elapsed=61s | rows=2 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:48:29+08:00] smoke/gold_demo model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=e9_smoke.jsonl
+[2026-12-06T18:48:38+08:00] smoke/gold_demo model-end: qwen2.5-7b | elapsed=9s | rows=0 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:48:38+08:00] smoke/handwritten model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=e9_smoke.jsonl
+[2026-12-06T18:48:46+08:00] smoke/handwritten model-end: qwen2.5-7b | elapsed=9s | rows=0 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:48:46+08:00] smoke/bootstrap model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=e9_smoke.jsonl
+[2026-12-06T18:48:55+08:00] smoke/bootstrap model-end: qwen2.5-7b | elapsed=9s | rows=0 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:48:55+08:00] smoke/mindemo model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=e9_smoke.jsonl
+[2026-12-06T18:49:04+08:00] smoke/mindemo model-end: qwen2.5-7b | elapsed=9s | rows=0 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:49:04+08:00] smoke/opro model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=e9_smoke.jsonl
+[2026-12-06T18:49:13+08:00] smoke/opro model-end: qwen2.5-7b | elapsed=9s | rows=0 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:49:13+08:00] smoke/opro_rand model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=e9_smoke.jsonl
+[2026-12-06T18:49:22+08:00] smoke/opro_rand model-end: qwen2.5-7b | elapsed=9s | rows=0 | out_sha256=54f63937745948a91b36093ebca4d25718d34e9d0c6532a46703816e6d5e3481
+[2026-12-06T18:49:22+08:00] smoke: 行数不足 2/14 → 停
+[2026-12-06 18:51:02] 勘误件 1：首次冒烟 18:49 因冻结管线 cmd_smoke 的断点记账缺配置键而行数不足 2/14 停止（首配置 2 次 parse_ok=true；无任何正式标注发生）。处置：新增外挂修正件 e9_smoke_fix1.py（sha256=d92ada538309450460d7c4008c0cf5a181cb41affd5946f4e540812f58da39b8），冻结管线一字未改；启动器冒烟步骤改经修正件运行（启动器 sha256=402e11761aebf7aac8f1eee0314ef33d331fb6605175a92df053379d85a313f3）。详见 E9_ERRATUM_1_smoke_resume_key.md。
+[2026-12-06 18:54:25] 冻结规格 scoring_release_provenance 所指的发布评分件（6 份）在仓库重建前原样留存于 scoring_release_at_freeze/（哈希见 _HASHES.txt），供公开仓库重建后审计。
+[2026-12-06T19:00:08+08:00] 勘误件 1 生效：冒烟阶段 rows_done 置空（配置键缺失缺陷）；冻结管线未改动 sha256=c142535baf8e0017；本修正件 sha256=d92ada5383094504
+[2026-12-06 19:00:35] 勘误件 1 修正件自身缺陷：第二次启动（19:00:08）冒烟未执行——修正件把子命令重复拼接（“unrecognized arguments: smoke”，rc=2），未加载任何模型、无任何标注。已改为原样透传启动器参数；修正件 sha256=92cd0efff1f4a2827103ecaea2ee86d32cedd8aa513a17b310894931f4b37590。
+[2026-12-06T19:00:44+08:00] invoke: smoke step_zero_confirmed=True
+[2026-12-06T19:09:49+08:00] 勘误件 1 生效：冒烟阶段 rows_done 置空（配置键缺失缺陷）；冻结管线未改动 sha256=c142535baf8e0017；本修正件 sha256=92cd0efff1f4a282
+[2026-12-06T19:09:49+08:00] invoke: smoke step_zero_confirmed=True
+[2026-12-06T19:09:49+08:00] gpu_preflight: used=1516 MiB (阈值 <4000) | blocking-apps: 无 | compute-apps: ['(查询失败)']
+[2026-12-06T19:09:49+08:00] smoke: START used=1516MiB | 2 docs × 1 model (qwen2.5-7b) × 7 配置 = 14 次调用 | 提示词不含金标 | 输出 e9_smoke.jsonl（永不进读数）
+[2026-12-06T19:09:53+08:00] smoke/d0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:10:24+08:00] smoke/d0 model-end: qwen2.5-7b | elapsed=32s | rows=2 | out_sha256=def06a036b00c40b4157d8dbb3cdc7de2d45f871826e07f0a3dfe97762b75ee6
+[2026-12-06T19:10:24+08:00] smoke/gold_demo model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:10:45+08:00] smoke/gold_demo model-end: qwen2.5-7b | elapsed=21s | rows=2 | out_sha256=a313c0c42950f2f83c96491c9df7b7894fcd88b10fd2f97bf866a36151d59016
+[2026-12-06T19:10:45+08:00] smoke/handwritten model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:11:20+08:00] smoke/handwritten model-end: qwen2.5-7b | elapsed=36s | rows=2 | out_sha256=b2fb47429533d2e3fcf008e9626ae1039d2a04a6b97c0fcd52ffa0934ee2eb4e
+[2026-12-06T19:11:20+08:00] smoke/bootstrap model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:11:43+08:00] smoke/bootstrap model-end: qwen2.5-7b | elapsed=22s | rows=2 | out_sha256=39b8e96403cabc1d5c59fb38e529edc7fb19954c265f509feb33f3a08f33a5e3
+[2026-12-06T19:11:43+08:00] smoke/mindemo model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:12:14+08:00] smoke/mindemo model-end: qwen2.5-7b | elapsed=31s | rows=2 | out_sha256=c069c373229d5228bc368d350b65a6936d5639ed35255f81f2fb4ae07e77fdff
+[2026-12-06T19:12:14+08:00] smoke/opro model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:12:54+08:00] smoke/opro model-end: qwen2.5-7b | elapsed=40s | rows=2 | out_sha256=78ae5df951fc88ba24fe6a018245500d73ef5385c7da81308a5a0d74147b4ce2
+[2026-12-06T19:12:54+08:00] smoke/opro_rand model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=2 out=e9_smoke.jsonl
+[2026-12-06T19:14:20+08:00] smoke/opro_rand model-end: qwen2.5-7b | elapsed=87s | rows=2 | out_sha256=d52a07894162eef27da69b512abf95533ca5d43819a260ad82c2c607fc56956f
+[2026-12-06T19:14:20+08:00] smoke: DONE elapsed=271.7s | 全部解析通过
+[2026-12-06T19:14:21+08:00] invoke: annotate config=None all=True step_zero_confirmed=True
+[2026-12-06T19:14:22+08:00] gpu_preflight: used=1516 MiB (阈值 <4000) | blocking-apps: 无 | compute-apps: ['(查询失败)']
+[2026-12-06T19:14:22+08:00] annotate: START config=d0 | guide_sha=f34a79522e87… | docs=50 out=e9_ann_d0.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-06T19:14:25+08:00] annotate/d0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_d0.jsonl
+[2026-12-06T19:27:31+08:00] annotate/d0 model-end: qwen2.5-7b | elapsed=785s | rows=50 | out_sha256=cf1a09306bc6efc13fc9efb72486ca902bd5b5178f6177b5f38d345bd3ef1ea5
+[2026-12-06T19:27:31+08:00] annotate/d0 model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_d0.jsonl
+[2026-12-06T19:43:42+08:00] annotate/d0 model-end: qwen3-8b | elapsed=971s | rows=50 | out_sha256=ad9c07bdf408b615b2da6d12471e4c927175368b6fb420b6fbc31811f17a2171
+[2026-12-06T19:43:42+08:00] annotate/d0 model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_d0.jsonl
+[2026-12-06T20:00:56+08:00] annotate/d0 model-end: llama3.1-8b | elapsed=1034s | rows=50 | out_sha256=6ffea875fd42a9d14871d53a05e0414da43d7b5893c4388357e6794199f05cf2
+[2026-12-06T20:00:56+08:00] annotate/d0 model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_d0.jsonl
+[2026-12-06T20:18:41+08:00] annotate/d0 model-end: falcon3-7b | elapsed=1065s | rows=50 | out_sha256=cd25a7d65262bc9ff30a4694f64edf783f5121dcf65248712a4ed7a83f8a2cf2
+[2026-12-06T20:18:41+08:00] annotate: DONE config=d0 elapsed=3859s | out_sha256=cd25a7d65262bc9ff30a4694f64edf783f5121dcf65248712a4ed7a83f8a2cf2
+[2026-12-06T20:18:41+08:00] annotate: START config=gold_demo | guide_sha=b42956c18da3… | docs=50 out=e9_ann_gold_demo.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-06T20:18:41+08:00] annotate/gold_demo model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_gold_demo.jsonl
+[2026-12-06T20:27:20+08:00] annotate/gold_demo model-end: qwen2.5-7b | elapsed=519s | rows=50 | out_sha256=fa35e239501ba4d5d9bce01bebddb34bf06ab381417665083d5df30ee53c3390
+[2026-12-06T20:27:20+08:00] annotate/gold_demo model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_gold_demo.jsonl
+[2026-12-06T20:47:55+08:00] annotate/gold_demo model-end: qwen3-8b | elapsed=1235s | rows=50 | out_sha256=0bdce26c189eecef01e9371be6d178b250a1d8bb02e77b84e9f5bf510287246d
+[2026-12-06T20:47:55+08:00] annotate/gold_demo model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_gold_demo.jsonl
+[2026-12-06T21:05:58+08:00] annotate/gold_demo model-end: llama3.1-8b | elapsed=1083s | rows=50 | out_sha256=c0578563c049847688bb8c17787f13c218348917a0874b7fe4887c5484673b7f
+[2026-12-06T21:05:58+08:00] annotate/gold_demo model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_gold_demo.jsonl
+[2026-12-06T21:25:04+08:00] annotate/gold_demo model-end: falcon3-7b | elapsed=1145s | rows=50 | out_sha256=1fdd96559c0ba599e7b23c7a27f195f1f373e8f1a6447ca07c592519d1219924
+[2026-12-06T21:25:04+08:00] annotate: DONE config=gold_demo elapsed=3983s | out_sha256=1fdd96559c0ba599e7b23c7a27f195f1f373e8f1a6447ca07c592519d1219924
+[2026-12-06T21:25:04+08:00] annotate: START config=handwritten | guide_sha=85a4989b1b0d… | docs=50 out=e9_ann_handwritten.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-06T21:25:04+08:00] annotate/handwritten model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_handwritten.jsonl
+[2026-12-06T21:38:20+08:00] annotate/handwritten model-end: qwen2.5-7b | elapsed=796s | rows=50 | out_sha256=2c64a2b9116ca1060dec833c5278f2ed649302000c012b82ddc3e9c2a72f7349
+[2026-12-06T21:38:20+08:00] annotate/handwritten model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_handwritten.jsonl
+[2026-12-06T21:55:35+08:00] annotate/handwritten model-end: qwen3-8b | elapsed=1035s | rows=50 | out_sha256=d3c513f15f289118915d1321c2d840847f4173feec3d4837e56a8660ad5e3afc
+[2026-12-06T21:55:35+08:00] annotate/handwritten model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_handwritten.jsonl
+[2026-12-06T22:13:08+08:00] annotate/handwritten model-end: llama3.1-8b | elapsed=1054s | rows=50 | out_sha256=171d2958467bf9c3512ecee0071b946ab4c0b8cb71c3f87cdd8eb699d8fc279b
+[2026-12-06T22:13:08+08:00] annotate/handwritten model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_handwritten.jsonl
+[2026-12-06T22:31:55+08:00] annotate/handwritten model-end: falcon3-7b | elapsed=1126s | rows=50 | out_sha256=105a9ed0892d5e5076976b3055499ace6e20e111882da1f78edfbd08a9cc2ba1
+[2026-12-06T22:31:55+08:00] annotate: DONE config=handwritten elapsed=4011s | out_sha256=105a9ed0892d5e5076976b3055499ace6e20e111882da1f78edfbd08a9cc2ba1
+[2026-12-06T22:31:55+08:00] annotate: START config=bootstrap | guide_sha=26cea417e571… | docs=50 out=e9_ann_bootstrap.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-06T22:31:55+08:00] annotate/bootstrap model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_bootstrap.jsonl
+[2026-12-06T22:42:33+08:00] annotate/bootstrap model-end: qwen2.5-7b | elapsed=639s | rows=50 | out_sha256=3603da936af62db839f2445f25f21e8d3fdf39dc95d8ccbe09c4fba70384a4bb
+[2026-12-06T22:42:33+08:00] annotate/bootstrap model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_bootstrap.jsonl
+[2026-12-06T23:03:11+08:00] annotate/bootstrap model-end: qwen3-8b | elapsed=1237s | rows=50 | out_sha256=7c279b3c941be268ff31c86e41ab550850fa7e404ebd244406e1d1f8d4c4a072
+[2026-12-06T23:03:11+08:00] annotate/bootstrap model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_bootstrap.jsonl
+[2026-12-06T23:21:59+08:00] annotate/bootstrap model-end: llama3.1-8b | elapsed=1128s | rows=50 | out_sha256=40e48540655fcc8526b9bac3dc506d7ab107fe8ce5a0200ca197c734375eafc2
+[2026-12-06T23:21:59+08:00] annotate/bootstrap model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_bootstrap.jsonl
+[2026-12-06T23:40:29+08:00] annotate/bootstrap model-end: falcon3-7b | elapsed=1110s | rows=50 | out_sha256=37a7c651d53af9666d625eb5b84ee5511fe2a5d7fa3ffe8c75404ed11ae9b236
+[2026-12-06T23:40:29+08:00] annotate: DONE config=bootstrap elapsed=4114s | out_sha256=37a7c651d53af9666d625eb5b84ee5511fe2a5d7fa3ffe8c75404ed11ae9b236
+[2026-12-06T23:40:29+08:00] annotate: START config=mindemo | guide_sha=fac1b69bd662… | docs=50 out=e9_ann_mindemo.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-06T23:40:29+08:00] annotate/mindemo model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_mindemo.jsonl
+[2026-12-06T23:52:20+08:00] annotate/mindemo model-end: qwen2.5-7b | elapsed=711s | rows=50 | out_sha256=fbeddaf1cc9993b57310bfaa7cc20fd9a842b228438c127c1f227ac21cee2e47
+[2026-12-06T23:52:20+08:00] annotate/mindemo model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_mindemo.jsonl
+[2026-12-07T00:12:25+08:00] annotate/mindemo model-end: qwen3-8b | elapsed=1205s | rows=50 | out_sha256=9229f88b6bdfaeed565d6a2132ad67f8692fcab7ded5d636afab135c07f52035
+[2026-12-07T00:12:26+08:00] annotate/mindemo model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_mindemo.jsonl
+[2026-12-07T00:32:25+08:00] annotate/mindemo model-end: llama3.1-8b | elapsed=1199s | rows=50 | out_sha256=9a85f8d90a1ae04defa3f61d14dc828a8a23f8c19920601282e78d1518b50188
+[2026-12-07T00:32:25+08:00] annotate/mindemo model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_mindemo.jsonl
+[2026-12-07T00:50:30+08:00] annotate/mindemo model-end: falcon3-7b | elapsed=1086s | rows=50 | out_sha256=b0389e78dd45475644f6566636b45977f6efc88e23bed745c5b16d653450b4ab
+[2026-12-07T00:50:30+08:00] annotate: DONE config=mindemo elapsed=4201s | out_sha256=b0389e78dd45475644f6566636b45977f6efc88e23bed745c5b16d653450b4ab
+[2026-12-07T00:50:30+08:00] annotate: START config=opro | guide_sha=ec0e85712a96… | docs=50 out=e9_ann_opro.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-07T00:50:30+08:00] annotate/opro model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_opro.jsonl
+[2026-12-07T01:04:41+08:00] annotate/opro model-end: qwen2.5-7b | elapsed=851s | rows=50 | out_sha256=9d5dddd68305dfc1feaea70d071799d554adbb1b4dd4cd4a9c9addc686f0f034
+[2026-12-07T01:04:41+08:00] annotate/opro model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_opro.jsonl
+[2026-12-07T01:31:43+08:00] annotate/opro model-end: qwen3-8b | elapsed=1622s | rows=50 | out_sha256=313f046c35c1e6c56809ba4c3cba0d65f894e0b381b77915459310497cf1af7d
+[2026-12-07T01:31:43+08:00] annotate/opro model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_opro.jsonl
+[2026-12-07T02:11:00+08:00] annotate/opro model-end: llama3.1-8b | elapsed=2357s | rows=50 | out_sha256=6e2fab90822e1ce51823757b3019bf9f8715a7b207798cfc0eb9d8408e28dcc5
+[2026-12-07T02:11:00+08:00] annotate/opro model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_opro.jsonl
+[2026-12-07T02:38:34+08:00] annotate/opro model-end: falcon3-7b | elapsed=1654s | rows=50 | out_sha256=9ab5a0dae5b9e45f88ed1d92a9a060a5b4bf6426d82323470fa1d8e79e4a61a0
+[2026-12-07T02:38:34+08:00] annotate: DONE config=opro elapsed=6484s | out_sha256=9ab5a0dae5b9e45f88ed1d92a9a060a5b4bf6426d82323470fa1d8e79e4a61a0
+[2026-12-07T02:38:34+08:00] annotate: START config=opro_rand | guide_sha=63bbccb5bed1… | docs=50 out=e9_ann_opro_rand.jsonl | GPU used=1516MiB | 提示词不含金标
+[2026-12-07T02:38:34+08:00] annotate/opro_rand model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=e9_ann_opro_rand.jsonl
+[2026-12-07T03:11:29+08:00] annotate/opro_rand model-end: qwen2.5-7b | elapsed=1975s | rows=50 | out_sha256=1219f0e51948728d405611868c5ebfdf67fd97dc4a8c4816f4125b12f450bd50
+[2026-12-07T03:11:29+08:00] annotate/opro_rand model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=e9_ann_opro_rand.jsonl
+[2026-12-07T03:54:58+08:00] annotate/opro_rand model-end: qwen3-8b | elapsed=2609s | rows=50 | out_sha256=acac7ccee39f6983f67884a4cb628e11afc43822549ef0be6c5918c67020d551
+[2026-12-07T03:54:58+08:00] annotate/opro_rand model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=e9_ann_opro_rand.jsonl
+[2026-12-07T04:34:16+08:00] annotate/opro_rand model-end: llama3.1-8b | elapsed=2358s | rows=50 | out_sha256=2d1a05001bd32d1bcbdff9ba8a7ab819cf3bb9547ab937e0dc1443b217b467e3
+[2026-12-07T04:34:16+08:00] annotate/opro_rand model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=e9_ann_opro_rand.jsonl
+[2026-12-07T05:02:54+08:00] annotate/opro_rand model-end: falcon3-7b | elapsed=1717s | rows=50 | out_sha256=7e9b9cf5f908557e8ddfaddf0fb3ff39b338f45bafe2f1cf33ae186aaa2cdd63
+[2026-12-07T05:02:54+08:00] annotate: DONE config=opro_rand elapsed=8660s | out_sha256=7e9b9cf5f908557e8ddfaddf0fb3ff39b338f45bafe2f1cf33ae186aaa2cdd63
+[2026-12-07T05:02:55+08:00] invoke: evaluate step_zero_confirmed=True dry=False
+[2026-12-07T05:02:55+08:00] evaluate: START | 读取金标（评分用）| 行数=7×4 模型×50 篇 | pipeline_hash_changed_since_freeze=False
+[2026-12-07T05:02:59+08:00] evaluate: DONE | H1=NOT-SUPPORTED (flips=['handwritten']) | H2 rho=1.0 | H3 final−d0 mean=0.3274

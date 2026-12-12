@@ -1,0 +1,65 @@
+{
+ "pinned_at": "2026-12-09T14:51:21",
+ "prereg": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "47ff17132ca9978a5e8965e8111ed2e1af3f6a61944cb534006fb0f84af55571"
+ },
+ "pipeline": {
+  "path": "nd1_pipeline.py",
+  "sha256": "c0cd2deb1c66156b286b85c8981cc60aa0dc028c052065bee08d77366854baa3",
+  "build_record_sha256": "62d06c8f2d2b6028c02fbd06301facef8ab95382a4dbdf082535bfc596384f6e"
+ },
+ "generator_copy": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "fe8cc3bf5382fa72844c4ae63df169697d783388c389d8a0dd4f72560bd73266",
+  "build_record": {
+   "source": {
+    "path": "(path omitted in the blind copy; sha256 below)",
+    "sha256": "6bc578b5c00ab3295f08f9fe5c8b1254ce3b19c129e55dcc6f61d09c850120bd"
+   },
+   "copy": {
+    "path": "(path omitted in the blind copy; sha256 below)",
+    "sha256": "fe8cc3bf5382fa72844c4ae63df169697d783388c389d8a0dd4f72560bd73266"
+   },
+   "n_substitutions": 7,
+   "diff_lines": [
+    "-LEX = json.loads((ROOT / \"generator\" / \"config\" / \"doc_lexicon_civilian.json\").read_text(encoding=\"utf-8\"))  # release: lexicon lives in generator/config/",
+    "+# ---- ND1 参数化（本行与其后 5 行是相对发布版生成器的全部改动之一；其余逐字节相同）----",
+    "+_argv = sys.argv[1:]",
+    "+assert len(_argv) == 5, \"usage: gen_nd1.py <lexicon.json> <seed> <n_per_domain> <out_dir> <id_prefix>\"",
+    "+LEX = json.loads(Path(_argv[0]).read_text(encoding=\"utf-8\"))",
+    "-SEED = 20261129",
+    "-N_PER_DOMAIN = 20",
+    "+SEED = int(_argv[1])",
+    "+N_PER_DOMAIN = int(_argv[2])",
+    "+OUT_DIR = Path(_argv[3])",
+    "+ID_PREFIX = _argv[4]",
+    "-    b = DocBuilder(f\"CIV-{dom}-{k:03d}\", dom, FAMILIES[fam_i],",
+    "+    b = DocBuilder(f\"{ID_PREFIX}-{dom}-{k:03d}\", dom, FAMILIES[fam_i],",
+    "-    outd = ROOT / \"data\" / \"synth_civilian\"",
+    "+    outd = OUT_DIR",
+    "-           f\"文档 {len(docs)} 篇（14 域 × {N_PER_DOMAIN}），全部自带完整金标（实体/关系/共指/事件）\",",
+    "+           f\"文档 {len(docs)} 篇（{len(LEX['domains'])} 域 × {N_PER_DOMAIN}），全部自带完整金标（实体/关系/共指/事件）\",",
+    "-    out = ROOT / \"out\" / \"reports\" / \"synth_gen_report.txt\"",
+    "+    out = OUT_DIR / \"synth_gen_report.txt\""
+   ],
+   "usage": "python -I gen_nd1.py <lexicon.json> <seed> <n_per_domain> <out_dir> <id_prefix>"
+  }
+ },
+ "lexicon": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "747a5408319f595f3b2fab59f00becb96e424e70b65ba92d99bc5515774e7489"
+ },
+ "lexicon_check": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "08f98e00fcf76ff9e4e02d055dde89097dd7bf58c6604039bdcd7555996a58ba"
+ },
+ "guideline_A0_text_lf": "bbd8d993cd28a3a70aeb222a330b28355502cc638f03f9e3e723903da678efe4",
+ "convention_statement_template": {
+  "sha256": "81215a053a16147f72a8d6f425e35ce508fc94f0bea68a16fd0e3075849344c3"
+ },
+ "sandbox_report": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "3ee7bd748e7e3049ae9c8845c4771e4590b6289fb6bd2a213a0fa29df436747a"
+ }
+}

@@ -1,0 +1,849 @@
+{
+ "record": "STABILITY",
+ "created": "2026-12-08 13:53:52",
+ "prereg_sha256": "4cc12b45962412c1717ef22b394f5ae974b80c7f5f3d0e3fcef7e8e1c5f7ebf6",
+ "k": 2.0,
+ "clause": "(vi) Stability. A verdict is issued only where every acceptance operand's margin to its threshold exceeds twice that operand's bootstrap standard error; within that band the verdict is recorded as sample-dependent and no certificate is issued.",
+ "note": "post hoc evaluation on released operands; the clause was added on 2026-12-08 after the readings and changes no issued certificate; original verdicts: selection set from runs/CONCORD/CIV_ACCEPTANCE.json (pass_revised), E9 from runs/E9/E9_VERDICT.json (prospective), V18 from V18_OPERANDS.json (cmp_*.all_pass, unrepaired arms by the floor), run 11 from V17_VERDICT.json",
+ "samples": {
+  "selection_set": {
+   "source": "runs/r16/A1_SELECTION_SE.json",
+   "operands_evaluated": [
+    "ii_strict"
+   ],
+   "arms": {
+    "d0": {
+     "strict": 0.616,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.234,
+     "se_ii": 0.01022,
+     "ratio_ii": 22.8963,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "rand_raw": {
+     "strict": 0.964,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.114,
+     "se_ii": 0.004955,
+     "ratio_ii": 23.0071,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "rand_rules": {
+     "strict": 0.965,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.115,
+     "se_ii": 0.004812,
+     "ratio_ii": 23.8986,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "b6_raw": {
+     "strict": 0.84,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.01,
+     "se_ii": 0.006757,
+     "ratio_ii": 1.4799,
+     "verdict_original": "reject",
+     "stability": "sample_dependent",
+     "verdict_under_vi": "reject"
+    },
+    "b6_rules": {
+     "strict": 0.845,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.005,
+     "se_ii": 0.007126,
+     "ratio_ii": 0.7017,
+     "verdict_original": "reject",
+     "stability": "sample_dependent",
+     "verdict_under_vi": "reject"
+    },
+    "boot_raw": {
+     "strict": 0.911,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.061,
+     "se_ii": 0.005947,
+     "ratio_ii": 10.2573,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "boot_rules": {
+     "strict": 0.921,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.071,
+     "se_ii": 0.005542,
+     "ratio_ii": 12.8113,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "zo_raw": {
+     "strict": 0.936,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.086,
+     "se_ii": 0.003309,
+     "ratio_ii": 25.9897,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "zo_rules": {
+     "strict": 0.94,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.09,
+     "se_ii": 0.003373,
+     "ratio_ii": 26.6825,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "opro_raw": {
+     "strict": 0.375,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.475,
+     "se_ii": 0.008017,
+     "ratio_ii": 59.2491,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "opro_rules": {
+     "strict": 0.392,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.458,
+     "se_ii": 0.008148,
+     "ratio_ii": 56.2101,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "opro_rand_raw": {
+     "strict": 0.022,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.828,
+     "se_ii": 0.006106,
+     "ratio_ii": 135.6043,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "opro_rand_rules": {
+     "strict": 0.024,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": -0.826,
+     "se_ii": 0.006463,
+     "ratio_ii": 127.8044,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "fused": {
+     "strict": 0.983,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "margin_ii": 0.133,
+     "se_ii": 0.004356,
+     "ratio_ii": 30.5326,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    }
+   }
+  },
+  "e9": {
+   "source": "runs/E9/E9_OPERANDS.json + runs/E9/E9_VERDICT.json",
+   "operands_evaluated": [
+    "i_eta",
+    "ii_strict",
+    "iv_guard"
+   ],
+   "arms": {
+    "d0": {
+     "prospective_strict": 0.6425,
+     "operands": {
+      "i_eta": {
+       "reading": 1.0,
+       "threshold": 0.5,
+       "margin": 0.5,
+       "se": 0.0,
+       "ratio": null,
+       "evaluated": false,
+       "reason": "no standard error in the record (unrepaired arm: no residual ratio)"
+      },
+      "ii_strict": {
+       "reading": 0.6425,
+       "threshold": 0.85,
+       "margin": 0.2341,
+       "se": 0.010631,
+       "ratio": 22.0205,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.1403,
+       "threshold": 0.7,
+       "margin": 0.5115,
+       "se": 0.092174,
+       "ratio": 5.5493,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 5.5493,
+     "borderline_prereg": false,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "gold_demo": {
+     "prospective_strict": 0.9683,
+     "operands": {
+      "i_eta": {
+       "reading": 0.08818541548897682,
+       "threshold": 0.5,
+       "margin": 0.405,
+       "se": 0.01087,
+       "ratio": 37.2585,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.9683,
+       "threshold": 0.85,
+       "margin": 0.1139,
+       "se": 0.004836,
+       "ratio": 23.5525,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.0158,
+       "threshold": 0.7,
+       "margin": 0.3154,
+       "se": 0.018585,
+       "ratio": 16.9707,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 16.9707,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "handwritten": {
+     "prospective_strict": 0.8659,
+     "operands": {
+      "i_eta": {
+       "reading": 0.3951384963256077,
+       "threshold": 0.5,
+       "margin": 0.0713,
+       "se": 0.019513,
+       "ratio": 3.654,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.8659,
+       "threshold": 0.85,
+       "margin": 0.0096,
+       "se": 0.006662,
+       "ratio": 1.441,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.0362,
+       "threshold": 0.7,
+       "margin": 0.3231,
+       "se": 0.050094,
+       "ratio": 6.4499,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 1.441,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "sample_dependent",
+     "verdict_under_vi": "withheld"
+    },
+    "bootstrap": {
+     "prospective_strict": 0.9164,
+     "operands": {
+      "i_eta": {
+       "reading": 0.31260599208592427,
+       "threshold": 0.5,
+       "margin": 0.1888,
+       "se": 0.018069,
+       "ratio": 10.4488,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.9164,
+       "threshold": 0.85,
+       "margin": 0.0608,
+       "se": 0.00611,
+       "ratio": 9.9509,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.0848,
+       "threshold": 0.7,
+       "margin": 0.3897,
+       "se": 0.05897,
+       "ratio": 6.6084,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 6.6084,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "mindemo": {
+     "prospective_strict": 0.9301,
+     "operands": {
+      "i_eta": {
+       "reading": 0.26568682871678917,
+       "threshold": 0.5,
+       "margin": 0.2785,
+       "se": 0.012619,
+       "ratio": 22.0699,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.9301,
+       "threshold": 0.85,
+       "margin": 0.0859,
+       "se": 0.003322,
+       "ratio": 25.8579,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.0328,
+       "threshold": 0.7,
+       "margin": 0.3308,
+       "se": 0.039259,
+       "ratio": 8.4261,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 8.4261,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "opro": {
+     "prospective_strict": 0.3593,
+     "operands": {
+      "i_eta": {
+       "reading": 1.7490107405313737,
+       "threshold": 0.5,
+       "margin": 1.1681,
+       "se": 0.048214,
+       "ratio": 24.2274,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.3593,
+       "threshold": 0.85,
+       "margin": 0.4748,
+       "se": 0.007987,
+       "ratio": 59.4466,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.7059,
+       "threshold": 0.7,
+       "margin": 0.1192,
+       "se": 0.169833,
+       "ratio": 0.7019,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 0.7019,
+     "borderline_prereg": true,
+     "verdict_original": "reject",
+     "stability": "sample_dependent",
+     "verdict_under_vi": "reject"
+    },
+    "opro_rand": {
+     "prospective_strict": 0.0233,
+     "operands": {
+      "i_eta": {
+       "reading": 2.7540983606557377,
+       "threshold": 0.5,
+       "margin": 2.2031,
+       "se": 0.063331,
+       "ratio": 34.7871,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.0233,
+       "threshold": 0.85,
+       "margin": 0.8275,
+       "se": 0.006115,
+       "ratio": 135.323,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.3959,
+       "threshold": 0.7,
+       "margin": 0.2513,
+       "se": 0.115041,
+       "ratio": 2.1844,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 2.1844,
+     "borderline_prereg": false,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "gold_demo_rule": {
+     "prospective_strict": 0.97,
+     "operands": {
+      "i_eta": {
+       "reading": 0.07970604861503675,
+       "threshold": 0.5,
+       "margin": 0.4097,
+       "se": 0.010543,
+       "ratio": 38.8599,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.97,
+       "threshold": 0.85,
+       "margin": 0.1154,
+       "se": 0.004695,
+       "ratio": 24.5793,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.9989,
+       "threshold": 0.7,
+       "margin": 0.3051,
+       "se": 0.010236,
+       "ratio": 29.8066,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 24.5793,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "handwritten_rule": {
+     "prospective_strict": 0.8714,
+     "operands": {
+      "i_eta": {
+       "reading": 0.36743923120407007,
+       "threshold": 0.5,
+       "margin": 0.0932,
+       "se": 0.020108,
+       "ratio": 4.635,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.8714,
+       "threshold": 0.85,
+       "margin": 0.0052,
+       "se": 0.00702,
+       "ratio": 0.7407,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.9808,
+       "threshold": 0.7,
+       "margin": 0.2756,
+       "se": 0.038102,
+       "ratio": 7.2332,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 0.7407,
+     "borderline_prereg": true,
+     "verdict_original": "CERTIFY",
+     "stability": "sample_dependent",
+     "verdict_under_vi": "withheld"
+    },
+    "bootstrap_rule": {
+     "prospective_strict": 0.9256,
+     "operands": {
+      "i_eta": {
+       "reading": 0.2713397399660825,
+       "threshold": 0.5,
+       "margin": 0.231,
+       "se": 0.016486,
+       "ratio": 14.0119,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.9256,
+       "threshold": 0.85,
+       "margin": 0.071,
+       "se": 0.005713,
+       "ratio": 12.4278,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.0023,
+       "threshold": 0.7,
+       "margin": 0.2987,
+       "se": 0.015452,
+       "ratio": 19.3308,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 12.4278,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "mindemo_rule": {
+     "prospective_strict": 0.9352,
+     "operands": {
+      "i_eta": {
+       "reading": 0.24081401921989826,
+       "threshold": 0.5,
+       "margin": 0.2993,
+       "se": 0.011739,
+       "ratio": 25.4962,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.9352,
+       "threshold": 0.85,
+       "margin": 0.0904,
+       "se": 0.003371,
+       "ratio": 26.817,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.983,
+       "threshold": 0.7,
+       "margin": 0.2859,
+       "se": 0.022991,
+       "ratio": 12.4353,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 12.4353,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    },
+    "opro_rule": {
+     "prospective_strict": 0.3722,
+     "operands": {
+      "i_eta": {
+       "reading": 1.6003391746749576,
+       "threshold": 0.5,
+       "margin": 0.9958,
+       "se": 0.044743,
+       "ratio": 22.256,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.3722,
+       "threshold": 0.85,
+       "margin": 0.4583,
+       "se": 0.00814,
+       "ratio": 56.3022,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.4084,
+       "threshold": 0.7,
+       "margin": 0.25,
+       "se": 0.068071,
+       "ratio": 3.6726,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 3.6726,
+     "borderline_prereg": false,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "opro_rand_rule": {
+     "prospective_strict": 0.0243,
+     "operands": {
+      "i_eta": {
+       "reading": 2.5618993781797625,
+       "threshold": 0.5,
+       "margin": 1.9988,
+       "se": 0.057979,
+       "ratio": 34.4746,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.0243,
+       "threshold": 0.85,
+       "margin": 0.8257,
+       "se": 0.00647,
+       "ratio": 127.6198,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 0.0113,
+       "threshold": 0.7,
+       "margin": 0.6923,
+       "se": 0.021685,
+       "ratio": 31.9253,
+       "evaluated": true
+      }
+     },
+     "min_ratio": 31.9253,
+     "borderline_prereg": false,
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject"
+    },
+    "deployable": {
+     "prospective_strict": 0.9853,
+     "operands": {
+      "i_eta": {
+       "reading": 0.05825242718446602,
+       "threshold": 0.5,
+       "margin": 0.4421,
+       "se": 0.0136,
+       "ratio": 32.5074,
+       "evaluated": true
+      },
+      "ii_strict": {
+       "reading": 0.9853,
+       "threshold": 0.85,
+       "margin": 0.1332,
+       "se": 0.004357,
+       "ratio": 30.5715,
+       "evaluated": true
+      },
+      "iv_guard": {
+       "reading": 1.0,
+       "threshold": 0.7,
+       "margin": 0.3,
+       "se": 0.0,
+       "ratio": null,
+       "evaluated": false,
+       "reason": "no standard error in the record (unrepaired arm: no residual ratio)"
+      }
+     },
+     "min_ratio": 30.5715,
+     "borderline_prereg": false,
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY"
+    }
+   }
+  },
+  "v18": {
+   "source": "runs/V18/V18_OPERANDS.json",
+   "operands_evaluated": [
+    "ii_strict (SE derived from the recorded 95% interval)"
+   ],
+   "arms": {
+    "A:unrevised": {
+     "strict": 0.6333,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": -0.2167,
+     "se_ii_derived": 0.009235,
+     "ratio_ii": 23.465,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject",
+     "se_ii_per_document": 0.009066,
+     "ratio_ii_per_document": 23.903
+    },
+    "A:final_configuration": {
+     "strict": 0.9787,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": 0.1287,
+     "se_ii_derived": 0.002883,
+     "ratio_ii": 44.646,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY",
+     "se_ii_per_document": 0.002965,
+     "ratio_ii_per_document": 43.404
+    },
+    "A:deployable_fused": {
+     "strict": 0.9909,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": 0.1409,
+     "se_ii_derived": 0.002602,
+     "ratio_ii": 54.149,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY",
+     "se_ii_per_document": 0.002528,
+     "ratio_ii_per_document": 55.747
+    },
+    "A:unrevised_fused": {
+     "strict": 0.7955,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": -0.0545,
+     "se_ii_derived": 0.012755,
+     "ratio_ii": 4.273,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject",
+     "se_ii_per_document": 0.012732,
+     "ratio_ii_per_document": 4.28
+    },
+    "B:unrevised": {
+     "strict": 0.6317,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": -0.2183,
+     "se_ii_derived": 0.010995,
+     "ratio_ii": 19.854,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject",
+     "se_ii_per_document": 0.010936,
+     "ratio_ii_per_document": 19.961
+    },
+    "B:final_configuration": {
+     "strict": 0.9701,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": 0.1201,
+     "se_ii_derived": 0.00449,
+     "ratio_ii": 26.749,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY",
+     "se_ii_per_document": 0.004463,
+     "ratio_ii_per_document": 26.909
+    },
+    "B:deployable_fused": {
+     "strict": 0.9897,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": 0.1397,
+     "se_ii_derived": 0.004082,
+     "ratio_ii": 34.226,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "CERTIFY",
+     "stability": "stable",
+     "verdict_under_vi": "CERTIFY",
+     "se_ii_per_document": 0.003992,
+     "ratio_ii_per_document": 34.996
+    },
+    "B:unrevised_fused": {
+     "strict": 0.799,
+     "operand": "ii_strict",
+     "threshold": 0.85,
+     "n_docs": 50,
+     "margin_ii": -0.051,
+     "se_ii_derived": 0.011582,
+     "ratio_ii": 4.403,
+     "se_source": "derived: half-width of the recorded 95% bootstrap interval over 1.96",
+     "verdict_original": "reject",
+     "stability": "stable",
+     "verdict_under_vi": "reject",
+     "se_ii_per_document": 0.011716,
+     "ratio_ii_per_document": 4.353
+    }
+   }
+  },
+  "run11_gate": {
+   "source": "runs/real_gold/screening/V17_VERDICT.json",
+   "operand": "v_gate_mean",
+   "threshold": 0.85,
+   "mean": 0.9264,
+   "sd": 0.1056,
+   "k": 100,
+   "se": 0.01056,
+   "margin": 0.0764,
+   "ratio": 7.235,
+   "verdict_original": "CERTIFY",
+   "stability": "stable",
+   "verdict_under_vi": "CERTIFY"
+  }
+ },
+ "summary": {
+  "selection_set": {
+   "n": 14,
+   "stable": 12,
+   "sample_dependent": [
+    "b6_raw",
+    "b6_rules"
+   ],
+   "not_evaluated": [],
+   "withheld": [],
+   "verdicts_changed": []
+  },
+  "e9": {
+   "n": 14,
+   "stable": 11,
+   "sample_dependent": [
+    "handwritten",
+    "handwritten_rule",
+    "opro"
+   ],
+   "not_evaluated": [],
+   "withheld": [
+    "handwritten",
+    "handwritten_rule"
+   ],
+   "verdicts_changed": [
+    "handwritten",
+    "handwritten_rule"
+   ]
+  },
+  "v18": {
+   "n": 8,
+   "stable": 8,
+   "sample_dependent": [],
+   "not_evaluated": [],
+   "withheld": [],
+   "verdicts_changed": []
+  },
+  "run11_gate": "stable",
+  "withheld_total": 2,
+  "issued_certificates": {
+   "v18_batch_A_final_configuration": 44.646,
+   "v18_batch_A_deployable_configuration": 54.149,
+   "run11_gate": 7.235
+  },
+  "issued_certificates_stable": true
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "arms": {
+  "b0": {
+   "qwen2.5-7b": {
+    "ref_strict": 0.5192293409205174,
+    "real_strict": 0.11784895525298,
+    "ref_sev": 5.35,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.8661417322834646,
+     "Method": 0.9213483146067416,
+     "Metric": 1.0,
+     "Material": 0.9393939393939394,
+     "OtherScientificTerm": 0.9523809523809523,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.5263157894736842,
+     "Method": 0.4117647058823529,
+     "Task": 0.4,
+     "Material": 0.38095238095238093,
+     "OtherScientificTerm": 0.5714285714285714
+    }
+   },
+   "qwen3-8b": {
+    "ref_strict": 0.5245146613286304,
+    "real_strict": 0.07562517865876346,
+    "ref_sev": 5.65,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.907608695652174,
+     "Method": 0.9264705882352942,
+     "Material": 0.9354838709677419,
+     "Metric": 1.0,
+     "OtherScientificTerm": 0.9791666666666666,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.35,
+     "Task": 0.3684210526315789,
+     "Method": 0.45,
+     "Material": 0.29411764705882354,
+     "OtherScientificTerm": 0.8461538461538461
+    }
+   },
+   "llama3.1-8b": {
+    "ref_strict": 0.5242151145208421,
+    "real_strict": 0.10323530120550244,
+    "ref_sev": 5.2,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.7796610169491526,
+     "Method": 0.9224137931034483,
+     "Metric": 1.0,
+     "Material": 0.9565217391304348,
+     "OtherScientificTerm": 0.9473684210526315,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Task": 0.5,
+     "Method": 0.3541666666666667,
+     "Metric": 0.5555555555555556,
+     "Material": 0.3333333333333333,
+     "OtherScientificTerm": 0.6666666666666666
+    }
+   },
+   "falcon3-7b": {
+    "ref_strict": 0.5289431401931401,
+    "real_strict": 0.1135610223110223,
+    "ref_sev": 5.15,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.8305084745762712,
+     "Method": 0.8764044943820225,
+     "Metric": 1.0,
+     "OtherScientificTerm": 0.9666666666666667,
+     "Material": 0.9354838709677419,
+     "Generic": 0.9821428571428571
+    },
+    "ref_spur_share": {
+     "Metric": 0.25,
+     "Method": 0.42105263157894735,
+     "Task": 0.38095238095238093,
+     "Material": 0.2857142857142857,
+     "OtherScientificTerm": 0.5,
+     "Generic": 1.0
+    }
+   }
+  },
+  "b6": {
+   "qwen2.5-7b": {
+    "ref_strict": 0.4814742447095389,
+    "real_strict": 0.11220768624482111,
+    "ref_sev": 5.45,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.8584905660377359,
+     "Method": 0.9090909090909091,
+     "Material": 0.9183673469387755,
+     "Metric": 1.0,
+     "OtherScientificTerm": 0.9606299212598425
+    },
+    "ref_spur_share": {
+     "Metric": 0.5555555555555556,
+     "Method": 0.45161290322580644,
+     "Task": 0.3333333333333333,
+     "Material": 0.3333333333333333,
+     "OtherScientificTerm": 0.75
+    }
+   },
+   "qwen3-8b": {
+    "ref_strict": 0.5896156303277047,
+    "real_strict": 0.06748500869456212,
+    "ref_sev": 5.1,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.8556701030927835,
+     "Method": 0.9318181818181818,
+     "Material": 1.0,
+     "OtherScientificTerm": 0.9884169884169884,
+     "Metric": 1.0,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.2631578947368421,
+     "Task": 0.3111111111111111,
+     "Method": 0.3076923076923077,
+     "Material": 0.36363636363636365,
+     "OtherScientificTerm": 0.7368421052631579
+    }
+   },
+   "llama3.1-8b": {
+    "ref_strict": 0.5824413739854917,
+    "real_strict": 0.08676447228382213,
+    "ref_sev": 4.9,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.7966101694915254,
+     "Method": 0.9523809523809523,
+     "Material": 0.9540229885057471,
+     "Metric": 1.0,
+     "OtherScientificTerm": 0.9698795180722891
+    },
+    "ref_spur_share": {
+     "Task": 0.4444444444444444,
+     "Method": 0.3,
+     "Metric": 0.2631578947368421,
+     "Material": 0.45454545454545453,
+     "OtherScientificTerm": 0.6296296296296297
+    }
+   },
+   "falcon3-7b": {
+    "ref_strict": 0.47522311022311026,
+    "real_strict": 0.11376830914445331,
+    "ref_sev": 6.15,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.6666666666666666,
+     "Method": 0.8507462686567164,
+     "OtherScientificTerm": 0.958974358974359,
+     "Metric": 1.0,
+     "Material": 0.9333333333333333,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.4444444444444444,
+     "Method": 0.5294117647058824,
+     "Task": 0.24324324324324326,
+     "Material": 0.4,
+     "OtherScientificTerm": 0.782608695652174
+    }
+   }
+  },
+  "rand": {
+   "qwen2.5-7b": {
+    "ref_strict": 0.696113581407699,
+    "real_strict": 0.15300544312928216,
+    "ref_sev": 4.0,
+    "spur": 0,
+    "type_err_share": {
+     "Method": 0.9042553191489362,
+     "Task": 0.8448275862068966,
+     "Material": 0.8823529411764706,
+     "Metric": 0.9565217391304348,
+     "OtherScientificTerm": 0.9672131147540983,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.2777777777777778,
+     "Method": 0.2,
+     "Task": 0.11428571428571428,
+     "Material": 0.2,
+     "OtherScientificTerm": 0.45
+    }
+   },
+   "qwen3-8b": {
+    "ref_strict": 0.6259721229922468,
+    "real_strict": 0.1047502233050058,
+    "ref_sev": 4.777777777777778,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.9333333333333333,
+     "Method": 0.8695652173913043,
+     "OtherScientificTerm": 0.9615384615384616,
+     "Material": 0.9333333333333333,
+     "Metric": 0.9523809523809523,
+     "Hypothesis": 1.0,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.06666666666666667,
+     "Task": 0.375,
+     "Method": 0.36363636363636365,
+     "Material": 0.125,
+     "OtherScientificTerm": 0.6363636363636364
+    }
+   },
+   "llama3.1-8b": {
+    "ref_strict": 0.6616277966768163,
+    "real_strict": 0.1418343221189521,
+    "ref_sev": 3.6666666666666665,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.8282828282828283,
+     "Method": 0.8974358974358975,
+     "Material": 0.9333333333333333,
+     "Metric": 1.0,
+     "OtherScientificTerm": 0.9375
+    },
+    "ref_spur_share": {
+     "Metric": 0.13333333333333333,
+     "Method": 0.16666666666666666,
+     "Task": 0.34210526315789475,
+     "Material": 0.125,
+     "OtherScientificTerm": 0.45454545454545453
+    }
+   },
+   "falcon3-7b": {
+    "ref_strict": 0.6643279650632592,
+    "real_strict": 0.1661211224301346,
+    "ref_sev": 4.0,
+    "spur": 0,
+    "type_err_share": {
+     "Task": 0.8189655172413793,
+     "Method": 0.8513513513513513,
+     "Material": 0.896551724137931,
+     "Metric": 1.0,
+     "OtherScientificTerm": 0.9098360655737705,
+     "Generic": 1.0
+    },
+    "ref_spur_share": {
+     "Metric": 0.07142857142857142,
+     "Task": 0.1951219512195122,
+     "Method": 0.25,
+     "Material": 0.21428571428571427,
+     "OtherScientificTerm": 0.46153846153846156
+    }
+   }
+  }
+ },
+ "prediction": {
+  "n_points": 12,
+  "pearson_ref_real": 0.5283466278175375,
+  "spearman_ref_real": 0.3216783216783217,
+  "pearson_sev_real": -0.6511146943615171,
+  "spearman_sev_real": -0.4125874125874127
+ }
+}

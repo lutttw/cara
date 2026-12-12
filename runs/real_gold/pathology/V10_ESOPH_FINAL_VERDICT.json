@@ -1,0 +1,344 @@
+{
+ "toggles": {},
+ "strict": {
+  "k": 20,
+  "mean": 0.7725,
+  "sd": 0.0843,
+  "lb95": 0.7399,
+  "pass": false,
+  "p_boot": 0.0
+ },
+ "per_doc": {
+  "tcga3_42": 0.778,
+  "tcga3_43": 0.778,
+  "tcga3_44": 0.667,
+  "tcga3_45": 0.667,
+  "tcga3_47": 0.667,
+  "tcga3_49": 0.667,
+  "tcga3_50": 0.667,
+  "tcga3_51": 0.778,
+  "tcga3_52": 0.667,
+  "tcga3_53": 0.778,
+  "tcga3_54": 0.778,
+  "tcga3_55": 0.778,
+  "tcga3_56": 0.889,
+  "tcga3_57": 0.889,
+  "tcga3_58": 0.778,
+  "tcga3_59": 0.889,
+  "tcga3_61": 0.889,
+  "tcga3_62": 0.889,
+  "tcga3_63": 0.778,
+  "tcga3_64": 0.778
+ },
+ "per_field": {
+  "procedure": 0.3,
+  "surgical_technique": 0.45,
+  "cancer_primary_site": 0.7,
+  "histology": 0.95,
+  "grade": 1.0,
+  "tumor_extent": 0.9,
+  "pt_category": 1.0,
+  "pn_category": 0.75,
+  "lymphovascular_invasion": 0.9
+ },
+ "errors": [
+  {
+   "doc": "tcga3_42",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_42",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_43",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_43",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_44",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_44",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_44",
+   "field": "cancer_primary_site",
+   "gold": "gastroesophageal_junction",
+   "pred": "lower_third",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_45",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_45",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_45",
+   "field": "cancer_primary_site",
+   "gold": "lower_third",
+   "pred": "gastroesophageal_junction",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_47",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_47",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_47",
+   "field": "histology",
+   "gold": "others",
+   "pred": "adenocarcinoma",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_49",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_49",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_49",
+   "field": "pn_category",
+   "gold": "n2",
+   "pred": "n1",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_50",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_50",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_50",
+   "field": "pn_category",
+   "gold": "n2",
+   "pred": "n1",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_51",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_51",
+   "field": "cancer_primary_site",
+   "gold": "upper_third",
+   "pred": "middle_third",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_52",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_52",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_52",
+   "field": "pn_category",
+   "gold": "n2",
+   "pred": "n1",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_53",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_53",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_54",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_54",
+   "field": "pn_category",
+   "gold": "n3",
+   "pred": "n1",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_55",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_55",
+   "field": "pn_category",
+   "gold": "n3",
+   "pred": "n1",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_56",
+   "field": "surgical_technique",
+   "gold": "open",
+   "pred": "transhiatal",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_57",
+   "field": "cancer_primary_site",
+   "gold": "lower_third",
+   "pred": "gastroesophageal_junction",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_58",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_58",
+   "field": "tumor_extent",
+   "gold": "muscularis_propria",
+   "pred": "adventitia",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_59",
+   "field": "cancer_primary_site",
+   "gold": "upper_third",
+   "pred": null,
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_61",
+   "field": "cancer_primary_site",
+   "gold": "lower_third",
+   "pred": "middle_third",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_62",
+   "field": "tumor_extent",
+   "gold": "muscularis_propria",
+   "pred": "adventitia",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_63",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_63",
+   "field": "lymphovascular_invasion",
+   "gold": "false",
+   "pred": null,
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_64",
+   "field": "procedure",
+   "gold": "esophagectomy",
+   "pred": "esophagogastrectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga3_64",
+   "field": "lymphovascular_invasion",
+   "gold": "false",
+   "pred": null,
+   "triage": "OK"
+  }
+ ],
+ "verdict_strict": "REJECT",
+ "filtered": {
+  "k": 20,
+  "mean": 0.8183,
+  "sd": 0.1849,
+  "lb95": 0.7469,
+  "pass": false,
+  "p_boot": 0.011,
+  "excluded_units": 94
+ },
+ "verdict_filtered": "REJECT"
+}

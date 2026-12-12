@@ -1,0 +1,102 @@
+{
+ "run": "E9",
+ "dry_run": false,
+ "generated_at": "2026-12-07T05:02:59+08:00",
+ "h1_matrix_replication": "NOT-SUPPORTED",
+ "h1_non_borderline_flips": [
+  "handwritten"
+ ],
+ "h2_ordering": "rho=1.0 (SUPPORTED，阈 0.85)",
+ "h3_repair_gain": "final−d0 = 0.3274 [0.3075, 0.3468] (不含零)；deployable−MV(d0) = 0.1873 [0.1642, 0.211]",
+ "per_row_agreement": {
+  "d0": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "reject",
+   "retro": "reject"
+  },
+  "gold_demo": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  },
+  "handwritten": {
+   "agree": false,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "reject"
+  },
+  "bootstrap": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  },
+  "mindemo": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  },
+  "opro": {
+   "agree": true,
+   "borderline": true,
+   "prospective": "reject",
+   "retro": "reject"
+  },
+  "opro_rand": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "reject",
+   "retro": "reject"
+  },
+  "gold_demo_rule": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  },
+  "handwritten_rule": {
+   "agree": false,
+   "borderline": true,
+   "prospective": "CERTIFY",
+   "retro": "reject"
+  },
+  "bootstrap_rule": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  },
+  "mindemo_rule": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  },
+  "opro_rule": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "reject",
+   "retro": "reject"
+  },
+  "opro_rand_rule": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "reject",
+   "retro": "reject"
+  },
+  "deployable": {
+   "agree": true,
+   "borderline": false,
+   "prospective": "CERTIFY",
+   "retro": "CERTIFY"
+  }
+ },
+ "condition_v": "合成参照上不适用（预注册 §3.4），如实记录。",
+ "disagreement_policy": "不一致行逐行并报，附完整操作数；不重跑、不换批、不改阈值、不重分 borderline；非 borderline 翻转计为对复制主张的不利证据。",
+ "pipeline_hash_changed_since_freeze": false,
+ "prereg_sha256": "786e15874463f4fabde77987c7874240fc01913bf9338e2a7e84dae23e286f0b",
+ "spec_sha256": "05627b9ec2457d535fd56c5a955d9400e230c25de9d862dc8e7cd8ce4c2ee126"
+}

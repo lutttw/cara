@@ -1,0 +1,4 @@
+2026-12-03T19:54:13 GPU pre-launch check: no compute processes, 767MiB/24GB used, 0% util — launching E4a gate
+2026-12-03T19:55:06 REFREEZE: v15_run.py fixed (device_map -> .to(cuda), dtype kw); zero predictions existed; V15_FROZEN_SPEC.json regenerated
+2026-12-03T19:59:34 REFREEZE#2: v15_run.py + sdpa_kernel(EFFICIENT,CUDNN) force; zero predictions existed; spec regenerated
+2026-12-04T15:37:11.024945 ACCESS split=gate purpose=single-final-scoring (V15_PREREG frozen)

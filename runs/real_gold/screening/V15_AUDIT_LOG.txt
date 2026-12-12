@@ -1,0 +1,6 @@
+# V15 盲结构审计（v15_audit.py，不读金标）
+# 时序披露：本审计于单次评分（2026-12-04T15:37:11）之后补跑；原因是链式驱动在 gate 阶段被作者中止后直接评分。审计仅读 jsonl 行数/解析率，不访问 gate/audit 金标。
+# run at 2026-12-04T20:59:48+08:00
+gate: lines=240 missing=0 parse-bad/tot=452/1389 (32.5%)
+audit_d0: file absent (inference not finished?)
+audit_demo: file absent (inference not finished?)

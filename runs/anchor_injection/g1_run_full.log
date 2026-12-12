@@ -1,0 +1,18 @@
+[G1] done 10 | todo 286
+[G1] 20/286 | calls ds 21 glm 21 | tokens 18941/1223 | models {'ds_calls:deepseek-flash': 21, 'glm_calls:glm-5.3-flash': 21}
+[G1] 40/286 | calls ds 43 glm 40 | tokens 36118/2550 | models {'ds_calls:deepseek-flash': 43, 'glm_calls:glm-5.3-flash': 40}
+[G1] 60/286 | calls ds 63 glm 61 | tokens 52927/3915 | models {'ds_calls:deepseek-flash': 63, 'glm_calls:glm-5.3-flash': 61}
+[G1] 80/286 | calls ds 82 glm 80 | tokens 67778/5110 | models {'ds_calls:deepseek-flash': 82, 'glm_calls:glm-5.3-flash': 80}
+[G1] 100/286 | calls ds 103 glm 102 | tokens 86061/6650 | models {'ds_calls:deepseek-flash': 103, 'glm_calls:glm-5.3-flash': 102}
+[G1] 120/286 | calls ds 122 glm 120 | tokens 101972/7714 | models {'ds_calls:deepseek-flash': 122, 'glm_calls:glm-5.3-flash': 120}
+[G1] 140/286 | calls ds 142 glm 140 | tokens 120480/8835 | models {'ds_calls:deepseek-flash': 142, 'glm_calls:glm-5.3-flash': 140}
+[G1] 160/286 | calls ds 163 glm 160 | tokens 138789/9990 | models {'ds_calls:deepseek-flash': 163, 'glm_calls:glm-5.3-flash': 160}
+[G1] 180/286 | calls ds 181 glm 181 | tokens 155679/11895 | models {'ds_calls:deepseek-flash': 181, 'glm_calls:glm-5.3-flash': 181}
+[G1] 200/286 | calls ds 202 glm 200 | tokens 171678/12898 | models {'ds_calls:deepseek-flash': 202, 'glm_calls:glm-5.3-flash': 200}
+[G1] 220/286 | calls ds 223 glm 221 | tokens 189140/14059 | models {'ds_calls:deepseek-flash': 223, 'glm_calls:glm-5.3-flash': 221}
+[G1] 240/286 | calls ds 242 glm 240 | tokens 205572/15127 | models {'ds_calls:deepseek-flash': 242, 'glm_calls:glm-5.3-flash': 240}
+[G1] 260/286 | calls ds 263 glm 260 | tokens 224024/16354 | models {'ds_calls:deepseek-flash': 263, 'glm_calls:glm-5.3-flash': 260}
+[G1] 280/286 | calls ds 283 glm 281 | tokens 241703/17905 | models {'ds_calls:deepseek-flash': 283, 'glm_calls:glm-5.3-flash': 281}
+[G1] 286/286 | calls ds 286 glm 286 | tokens 245223/18160 | models {'ds_calls:deepseek-flash': 286, 'glm_calls:glm-5.3-flash': 286}
+run end: 286 judged in 184 s | unparseable verdicts 0 | items with http errors 0 | calls ds 286 glm 286 | tokens 245223/18160 | served models {"ds_calls:deepseek-flash": 286, "glm_calls:glm-5.3-flash": 286}
+rc=0

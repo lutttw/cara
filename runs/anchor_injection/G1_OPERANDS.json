@@ -1,0 +1,129 @@
+{
+ "experiment": "G1_anchor_injection",
+ "analyzed_at": "2026-12-07 10:47:33",
+ "n_judged": 296,
+ "n_items": 296,
+ "seed": 20261209,
+ "operands": {
+  "gold": {
+   "n_items": 120,
+   "n_documents": 43,
+   "ds_counts": {
+    "yes": 111,
+    "no": 9,
+    "amb": 0,
+    "none": 0
+   },
+   "glm_counts": {
+    "yes": 101,
+    "no": 16,
+    "amb": 3,
+    "none": 0
+   },
+   "both_reject": 8,
+   "either_reject": 17,
+   "any_none": 0,
+   "both_yes": 100
+  },
+  "ctrl": {
+   "n_items": 56,
+   "n_documents": 38,
+   "ds_counts": {
+    "yes": 53,
+    "no": 3,
+    "amb": 0,
+    "none": 0
+   },
+   "glm_counts": {
+    "yes": 45,
+    "no": 11,
+    "amb": 0,
+    "none": 0
+   },
+   "both_reject": 3,
+   "either_reject": 11,
+   "any_none": 0,
+   "both_yes": 45
+  },
+  "D1": {
+   "n_items": 40,
+   "n_documents": 30,
+   "ds_counts": {
+    "yes": 0,
+    "no": 40,
+    "amb": 0,
+    "none": 0
+   },
+   "glm_counts": {
+    "yes": 0,
+    "no": 40,
+    "amb": 0,
+    "none": 0
+   },
+   "both_reject": 40,
+   "either_reject": 40,
+   "any_none": 0,
+   "both_yes": 0
+  },
+  "D2": {
+   "n_items": 40,
+   "n_documents": 28,
+   "ds_counts": {
+    "yes": 6,
+    "no": 34,
+    "amb": 0,
+    "none": 0
+   },
+   "glm_counts": {
+    "yes": 4,
+    "no": 34,
+    "amb": 2,
+    "none": 0
+   },
+   "both_reject": 33,
+   "either_reject": 35,
+   "any_none": 0,
+   "both_yes": 4
+  },
+  "D3": {
+   "n_items": 40,
+   "n_documents": 26,
+   "ds_counts": {
+    "yes": 0,
+    "no": 40,
+    "amb": 0,
+    "none": 0
+   },
+   "glm_counts": {
+    "yes": 0,
+    "no": 38,
+    "amb": 2,
+    "none": 0
+   },
+   "both_reject": 38,
+   "either_reject": 40,
+   "any_none": 0,
+   "both_yes": 0
+  },
+  "D2_extend": {
+   "n_items": 38,
+   "n_documents": 28,
+   "ds_counts": {
+    "yes": 6,
+    "no": 32,
+    "amb": 0,
+    "none": 0
+   },
+   "glm_counts": {
+    "yes": 4,
+    "no": 32,
+    "amb": 2,
+    "none": 0
+   },
+   "both_reject": 31,
+   "either_reject": 33,
+   "any_none": 0,
+   "both_yes": 4
+  }
+ }
+}

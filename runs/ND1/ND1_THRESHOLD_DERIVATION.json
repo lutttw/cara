@@ -1,0 +1,21 @@
+{
+ "rule": "gap between the lowest lower bound of the configurations that meet the other conditions and the highest of those that do not; midpoint rounded down to 0.05",
+ "satisfying": {
+  "A1": 0.9416759469725199,
+  "A2": 0.9465558352739581
+ },
+ "not_satisfying": {
+  "A0": 0.586355583972076
+ },
+ "gap": [
+  0.586355583972076,
+  0.9416759469725199
+ ],
+ "midpoint": 0.764016,
+ "rounded_down": 0.75,
+ "floor": 0.75,
+ "rule_identified": true,
+ "dev_readings_sha256": "dfc09ec3fe69c84e3ee3a57aa8ce3b52401c4637eb3ce4393edc19ec7f7a0c93",
+ "derived_at": "2026-12-09T18:02:06+08:00",
+ "dry_run": false
+}

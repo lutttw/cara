@@ -1,0 +1,31 @@
+{
+ "sources": {
+  "v18_pipeline": {
+   "path": "(path omitted in the blind copy; sha256 below)",
+   "sha256": "dc95725c0467d84b154a1391873b70c2a70425d6059a34d4e51b270fb3764d56"
+  }
+ },
+ "segments": {
+  "SEG_SCORE": {
+   "sha256": "414219a8fc8ed37be4bba341ab9446d757fda2ddadd9420b39282c21e00e9b7c",
+   "lines": 415
+  },
+  "SEG_GPU": {
+   "sha256": "42bd9eac8c79bbdef60555afa85ee7468ed16378287f1f6184bdef8e4404c8cc",
+   "lines": 84
+  },
+  "SEG_FAKE": {
+   "sha256": "9fd136e7b5b3365af5f6c3dd096d65717ad3ce1921e4e7229f7206acb394228d",
+   "lines": 27
+  }
+ },
+ "body": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "be8d684ceb801e56f5a31796af5ea2f653871ae9a49ef38ddfd86162d2b8f79d"
+ },
+ "pipeline": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "0366f9b51818c388131184f687b26daff47b53e1577cb0c06fca89f17fc66fc4",
+  "lines": 1070
+ }
+}

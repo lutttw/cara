@@ -1,0 +1,6 @@
+2026-12-02T22:24:44.383764 ACCESS split=validate toggles=[] purpose=summary-only
+2026-12-02T22:24:50.460174 ACCESS split=validate toggles=[] purpose=summary-only
+2026-12-02T22:26:50.753627 ACCESS split=validate toggles=[] purpose=summary-only
+2026-12-02T22:26:51.105362 ACCESS split=validate toggles=['REGIONAL_ONLY'] purpose=summary-only
+2026-12-02T22:26:51.483569 ACCESS split=validate toggles=['PT_EVIDENCE_FIRST'] purpose=summary-only
+2026-12-02T22:26:51.826500 ACCESS split=validate toggles=['PT_EVIDENCE_FIRST', 'REGIONAL_ONLY'] purpose=summary-only

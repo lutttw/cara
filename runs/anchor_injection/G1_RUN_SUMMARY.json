@@ -1,0 +1,38 @@
+{
+ "experiment": "G1_anchor_injection",
+ "run_date": "2026-12-07",
+ "judges_requested": {"deepseek": "deepseek-chat", "glm": "glm-4.6"},
+ "served_models_reported_by_provider": {"deepseek": "deepseek-flash", "glm": "glm-5.3-flash"},
+ "note_on_served_models": "Requested model names are those of the original anchor run (2026-11-30). The provider-reported model name was recorded per call; every one of the 592 calls reported the names above. The original run did not record the served names, so the re-judged intact-gold and control arms serve as the drift check (see G1_READINGS.json, drift_vs_original).",
+ "smoke": {
+  "definition": "first 10 items of the shuffled order (pre-registered; their output is part of the run, not discarded)",
+  "items": 10,
+  "judge_calls": {"deepseek": 10, "glm": 10},
+  "tokens": {"prompt": 8540, "completion": 739},
+  "unparseable_verdicts": 0,
+  "http_errors": 0,
+  "wall_seconds": 8,
+  "provenance": "transcribed from the console summary of the smoke run; the access log carries the run-start line"
+ },
+ "full_run": {
+  "items": 286,
+  "judge_calls": {"deepseek": 286, "glm": 286},
+  "tokens": {"prompt": 245223, "completion": 18160},
+  "unparseable_verdicts": 0,
+  "http_errors": 0,
+  "wall_seconds": 184,
+  "provenance": "g1_run_full.log and G1_ACCESS_LOG.txt"
+ },
+ "totals": {
+  "items": 296,
+  "judge_calls": 592,
+  "tokens": {"prompt": 253763, "completion": 18899},
+  "reinforcement_retries": 0,
+  "items_with_http_retries": 0,
+  "unparseable_verdicts": 0
+ },
+ "workers": 4,
+ "pause_after_each_item_seconds": 0.3,
+ "keys": "read from environment variables at run time; no key is stored in any file of this release",
+ "gpu": "not used"
+}

@@ -1,0 +1,26 @@
+{
+ "n_new": 280,
+ "n_old": 280,
+ "exact_duplicates_vs_old": 0,
+ "max_jaccard_per_new_doc": {
+  "median": 0.083,
+  "p90": 0.111,
+  "max": 0.182,
+  "n_ge_0.8": 0,
+  "n_ge_0.5": 0
+ },
+ "gold_types": {
+  "Capability": 1302,
+  "Object": 1266,
+  "Platform": 552,
+  "Metric": 1412,
+  "Condition": 367,
+  "Domain": 280
+ },
+ "per_doc_gold_entities_median": 19.0,
+ "sentences_per_doc": [
+  5,
+  19
+ ],
+ "domains": 14
+}

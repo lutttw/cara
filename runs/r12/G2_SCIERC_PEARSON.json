@@ -1,0 +1,35 @@
+{
+ "experiment": "G2_scierc_pearson",
+ "made_at": "2026-12-07 10:43:39",
+ "status": "post hoc, added in revision (2026-12-07); descriptive; no gate",
+ "source_sha256": "7e130182c9805aba8a47e3fee2512f8045e0e4849be509839b6648cd7832a92c",
+ "n_points": 12,
+ "structure": "3 guideline arms x 4 annotator models (points are not independent)",
+ "pearson_severity_vs_real_accuracy": -0.6511,
+ "bootstrap_pairs_95": [
+  -0.887,
+  0.0262
+ ],
+ "bootstrap_model_cluster_95": [
+  -0.9075,
+  -0.5744
+ ],
+ "fisher_z_95": [
+  -0.8918,
+  -0.1233
+ ],
+ "t_statistic_df10": -2.7129,
+ "spearman_severity_vs_real_accuracy_average_ranks": -0.4098,
+ "pearson_ref_reading_vs_real_accuracy": 0.5283,
+ "spearman_ref_reading_vs_real_accuracy": 0.3217,
+ "record_values": {
+  "n_points": 12,
+  "pearson_ref_real": 0.5283466278175375,
+  "spearman_ref_real": 0.3216783216783217,
+  "pearson_sev_real": -0.6511146943615171,
+  "spearman_sev_real": -0.4125874125874127
+ },
+ "seed": 20261206,
+ "resamples": 10000,
+ "note": "record spearman_sev_real -0.4126 differs from the average-rank value by tie handling; it is not a printed reading."
+}

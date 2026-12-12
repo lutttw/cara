@@ -1,0 +1,58 @@
+{
+ "note": "E1 (ND4): live condition-(v) gate on HacRED. Record-only: HacRED gold and documents are not redistributed (the ND3 stance); the probe annotation outputs are the already-released outputs/HACRED/hc_*.jsonl. gate_live.py is released with path handling only (the frozen hash in SCRIPT.sha256 refers to the authors original).",
+ "files": [
+  {
+   "file": "prereg.md",
+   "sha256_original": "e7c716315939b2c7af69ecf76468d54b2cda69d451863265e7c773f92554570f",
+   "sha256_released": "4a6ec6911ab70664943bb93a8ac73c9557ba00f8fd61c55b8815f45b0dc3a19f",
+   "rewritten": true
+  },
+  {
+   "file": "INPUTS_HASHES.txt",
+   "sha256_original": "40b5f6a3f5f67731d7d2f263c12ff337d03aacf90330fae06231d9503369461b",
+   "sha256_released": "40b5f6a3f5f67731d7d2f263c12ff337d03aacf90330fae06231d9503369461b",
+   "rewritten": false
+  },
+  {
+   "file": "SCRIPT_HASHES.txt",
+   "sha256_original": "29878841959bdf9b9455ae7d1384fe01b42797ee7bae9e76a009796f0ec9772b",
+   "sha256_released": "29878841959bdf9b9455ae7d1384fe01b42797ee7bae9e76a009796f0ec9772b",
+   "rewritten": false
+  },
+  {
+   "file": "gate_live.py",
+   "sha256_original": "9f78a20841a674ed9b82ebb1a0c8d7632b20f09f3890c285d247f67bccacecb9",
+   "sha256_released": "6d203cb63d26bd16efdf0c6b2d5aab80e55fb153c092f205884cb7c5c66b8967",
+   "rewritten": true
+  },
+  {
+   "file": "E1_GATE_RESULT.json",
+   "sha256_original": "ede2d2ac42374515032e1fb9d0d450630c4100603ee3a47fbafe52c78ad07ceb",
+   "sha256_released": "ede2d2ac42374515032e1fb9d0d450630c4100603ee3a47fbafe52c78ad07ceb",
+   "rewritten": false
+  },
+  {
+   "file": "E1_TABLE.md",
+   "sha256_original": "5d4abaf34b5c1a7367fda99a28bc4114119a63f1a8e51cf4ac3494b42ecb195e",
+   "sha256_released": "5d4abaf34b5c1a7367fda99a28bc4114119a63f1a8e51cf4ac3494b42ecb195e",
+   "rewritten": false
+  },
+  {
+   "file": "verdict.md",
+   "sha256_original": "8366dd046d613950850f1d06d55a8da653912c75a7d22dc99139eb78f6b8b1f3",
+   "sha256_released": "8366dd046d613950850f1d06d55a8da653912c75a7d22dc99139eb78f6b8b1f3",
+   "rewritten": false
+  },
+  {
+   "file": "run_console.log",
+   "sha256_original": "057333c52cfe30d39f95ebc686134e374520b194d16d09db0f2cc92cbb77ddb6",
+   "sha256_released": "057333c52cfe30d39f95ebc686134e374520b194d16d09db0f2cc92cbb77ddb6",
+   "rewritten": false
+  }
+ ],
+ "prereg_sha256": "e7c716315939b2c7af69ecf76468d54b2cda69d451863265e7c773f92554570f",
+ "inputs_not_redistributed": [
+  "HacRED documents/gold",
+  "probe outputs are in outputs/HACRED/"
+ ]
+}

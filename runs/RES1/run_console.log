@@ -1,0 +1,39 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+<path> UserWarning: expandable_segments not supported on this platform (Triggered internally at <path>)
+  _ = torch.empty(byte_count // factor, dtype=torch.float16, device=device, requires_grad=False)
+docs: 60, done pairs: 0, models: ['qwen2.5-7b', 'qwen3-8b', 'llama3.1-8b', 'falcon3-7b']
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.98s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.86s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.83s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.76s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.80s/it]
+--- [qwen2.5-7b] loaded in 8s
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[qwen2.5-7b] 10/60 docs, 24s
+[qwen2.5-7b] 20/60 docs, 38s
+[qwen2.5-7b] 30/60 docs, 53s
+[qwen2.5-7b] 40/60 docs, 67s
+[qwen2.5-7b] 50/60 docs, 81s
+[qwen2.5-7b] 60/60 docs, 96s
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.80s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:17<00:26,  8.83s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:26<00:17,  8.86s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:33<00:08,  8.18s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:36<00:00,  6.22s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:36<00:00,  7.29s/it]
+--- [qwen3-8b] loaded in 37s
+[qwen3-8b] 10/60 docs, 61s
+[qwen3-8b] 20/60 docs, 77s
+[qwen3-8b] 30/60 docs, 99s
+[qwen3-8b] 40/60 docs, 117s
+[qwen3-8b] 50/60 docs, 135s
+[qwen3-8b] 60/60 docs, 157s
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:14<00:43, 14.54s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:29<00:29, 14.71s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:44<00:14, 14.78s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:47<00:00, 10.14s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:47<00:00, 11.81s/it]
+--- [llama3.1-8b] loaded in 48s
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[llama3.1-8b] 10/60 docs, 70s
+[llama3.1-8b] 20/60 docs, 87s
+[llama3.1-8b] 30/60 docs, 110s
+[llama3.1-8b] 40/60 docs, 127s
+[llama3.1-8b] 50/60 docs, 143s
+[llama3.1-8b] 60/60 docs, 164s
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:11<00:34, 11.36s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:21<00:21, 10.90s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:30<00:10, 10.04s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:32<00:00,  6.77s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:32<00:00,  8.18s/it]
+--- [falcon3-7b] loaded in 34s
+[falcon3-7b] 10/60 docs, 58s
+[falcon3-7b] 20/60 docs, 80s
+[falcon3-7b] 30/60 docs, 108s
+[falcon3-7b] 40/60 docs, 130s
+[falcon3-7b] 50/60 docs, 152s
+[falcon3-7b] 60/60 docs, 180s
+RES1 ANNOTATION DONE

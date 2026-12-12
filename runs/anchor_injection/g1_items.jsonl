@@ -1,0 +1,296 @@
+{"item_id": "G1-GOLD-063", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电网调度-010", "text": "处理时延不超过500毫秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 0}
+{"item_id": "G1-C047", "arm": "inj", "defect": "D2", "rule": "truncate_right", "qid": "CIV-气象服务保障-004", "text": "切换时间不超过1", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-062", "order": 1}
+{"item_id": "G1-CTRL-015", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-018", "text": "气象服务保障业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 2}
+{"item_id": "G1-GOLD-106", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-013", "text": "移动通信指挥车", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 3}
+{"item_id": "G1-C005", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-气象服务保障-003", "text": "预警信号发布", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-001", "order": 4}
+{"item_id": "G1-GOLD-083", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-011", "text": "灾情通报", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 5}
+{"item_id": "G1-GOLD-095", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "应急物资", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 6}
+{"item_id": "G1-C095", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-智慧农业-012", "text": "同运行", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-021", "order": 7}
+{"item_id": "G1-GOLD-114", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-002", "text": "农机调度中心", "typ": "Platform", "orig_ds": "不应当", "orig_glm": "不应当", "order": 8}
+{"item_id": "G1-C073", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-高速公路运营-010", "text": "备路况信息发布", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-013", "order": 9}
+{"item_id": "G1-GOLD-008", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-018", "text": "检查报告审核", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 10}
+{"item_id": "G1-C096", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-环境监测预警-010", "text": "协同运行", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-032", "order": 11}
+{"item_id": "G1-CTRL-039", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-012", "text": "电信网络运维业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 12}
+{"item_id": "G1-C109", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-应急救援指挥-007", "text": "系统协同运", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-079", "order": 13}
+{"item_id": "G1-GOLD-116", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "塔台", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "歧义", "order": 14}
+{"item_id": "G1-C042", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-城市运行管理-009", "text": "于城市运行管理", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-041", "order": 15}
+{"item_id": "G1-GOLD-073", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "准确率不低于85%", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 16}
+{"item_id": "G1-CTRL-055", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-011", "text": "关联数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 17}
+{"item_id": "G1-GOLD-068", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "切换时间不超过2秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 18}
+{"item_id": "G1-GOLD-120", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "农产品溯源系统", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 19}
+{"item_id": "G1-C106", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-电网调度-018", "text": "的运行状态", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-088", "order": 20}
+{"item_id": "G1-C044", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-应急救援指挥-007", "text": "物资储备库负", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-101", "order": 21}
+{"item_id": "G1-C019", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-工业生产监控-013", "text": "工业生产监控", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-050", "order": 22}
+{"item_id": "G1-CTRL-023", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "民航航班保障业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 23}
+{"item_id": "G1-GOLD-084", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "地块台账", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 24}
+{"item_id": "G1-GOLD-004", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "救援力量调度", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 25}
+{"item_id": "G1-C089", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-工业生产监控-014", "text": "能力", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-006", "order": 26}
+{"item_id": "G1-C017", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-医院信息平台-018", "text": "切换时间不超过2秒", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-072", "order": 27}
+{"item_id": "G1-GOLD-026", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-012", "text": "网络遭受攻击", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 28}
+{"item_id": "G1-CTRL-037", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-010", "text": "环境监测预警业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 29}
+{"item_id": "G1-GOLD-023", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-006", "text": "网络遭受攻击", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 30}
+{"item_id": "G1-CTRL-013", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "政务服务审批业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 31}
+{"item_id": "G1-C025", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-高速公路运营-018", "text": "门架计费系统", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-110", "order": 32}
+{"item_id": "G1-GOLD-043", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-018", "text": "医院信息平台", "typ": "Domain", "orig_ds": "不应当", "orig_glm": "不应当", "order": 33}
+{"item_id": "G1-GOLD-091", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-006", "text": "申请件", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 34}
+{"item_id": "G1-C054", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-智慧农业-013", "text": "盖农情报告", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-089", "order": 35}
+{"item_id": "G1-C061", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-应急救援指挥-007", "text": "的处理时延不超过200毫秒", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-075", "order": 36}
+{"item_id": "G1-C082", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-银行支付清算-019", "text": "能力的运行", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-053", "order": 37}
+{"item_id": "G1-CTRL-007", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "关联数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 38}
+{"item_id": "G1-C014", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-政务服务审批-006", "text": "申请材料核验", "typ": "System", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-016", "order": 39}
+{"item_id": "G1-GOLD-071", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-017", "text": "数据更新周期不超过1秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 40}
+{"item_id": "G1-C035", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-民航航班保障-004", "text": "气象信息融合", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-010", "order": 41}
+{"item_id": "G1-GOLD-113", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "田间监测站", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 42}
+{"item_id": "G1-GOLD-112", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "审批系统", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 43}
+{"item_id": "G1-GOLD-117", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-001", "text": "机场运行指挥中心", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 44}
+{"item_id": "G1-CTRL-038", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-009", "text": "城市运行管理业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 45}
+{"item_id": "G1-GOLD-001", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-003", "text": "预警信号发布", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 46}
+{"item_id": "G1-C085", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-医院信息平台-015", "text": "力的运行状态", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-051", "order": 47}
+{"item_id": "G1-CTRL-041", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-012", "text": "智慧农业业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 48}
+{"item_id": "G1-GOLD-082", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-003", "text": "政策文件", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 49}
+{"item_id": "G1-GOLD-051", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-015", "text": "医院信息平台", "typ": "Domain", "orig_ds": "不应当", "orig_glm": "不应当", "order": 50}
+{"item_id": "G1-C021", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-智慧农业-013", "text": "田间监测站", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-113", "order": 51}
+{"item_id": "G1-GOLD-041", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-009", "text": "城市运行管理", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 52}
+{"item_id": "G1-GOLD-019", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-018", "text": "传染病上报追踪", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 53}
+{"item_id": "G1-GOLD-108", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电网调度-010", "text": "配网自动化系统", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 54}
+{"item_id": "G1-C113", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-应急救援指挥-007", "text": "一处理与管", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-095", "order": 55}
+{"item_id": "G1-C078", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-政务服务审批-018", "text": "政策精准推送功", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-020", "order": 56}
+{"item_id": "G1-C086", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-政务服务审批-018", "text": "力主", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-073", "order": 57}
+{"item_id": "G1-C115", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-轨道交通调度-014", "text": "实现对", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-054", "order": 58}
+{"item_id": "G1-CTRL-009", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "响应时间", "typ": "Metric", "orig_ds": "不应当", "orig_glm": "不应当", "order": 59}
+{"item_id": "G1-GOLD-107", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-010", "text": "环境监测站", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 60}
+{"item_id": "G1-C004", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-环境监测预警-008", "text": "偏远地区环境", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-029", "order": 61}
+{"item_id": "G1-CTRL-053", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-011", "text": "应急救援指挥业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 62}
+{"item_id": "G1-C100", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-医院信息平台-008", "text": "能力部署", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-025", "order": 63}
+{"item_id": "G1-C012", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-银行支付清算-012", "text": "处理时延不超过200毫秒", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-064", "order": 64}
+{"item_id": "G1-C001", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-智慧农业-002", "text": "农机调度中心", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-114", "order": 65}
+{"item_id": "G1-CTRL-034", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "响应时间", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 66}
+{"item_id": "G1-CTRL-010", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-003", "text": "气象服务保障业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 67}
+{"item_id": "G1-CTRL-024", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-008", "text": "日志", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 68}
+{"item_id": "G1-GOLD-013", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "路况信息发布", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 69}
+{"item_id": "G1-CTRL-033", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-011", "text": "城市运行管理业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 70}
+{"item_id": "G1-CTRL-016", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "定位误差", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 71}
+{"item_id": "G1-GOLD-064", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-012", "text": "处理时延不超过200毫秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 72}
+{"item_id": "G1-C040", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-工业生产监控-015", "text": "工业生产监控", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-057", "order": 73}
+{"item_id": "G1-C031", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-环境监测预警-013", "text": "准确率不低于95%", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-069", "order": 74}
+{"item_id": "G1-GOLD-018", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-009", "text": "告警汇聚分析", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 75}
+{"item_id": "G1-GOLD-015", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-012", "text": "清算批次编排", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 76}
+{"item_id": "G1-C046", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-应急救援指挥-013", "text": "备灾情研判", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-011", "order": 77}
+{"item_id": "G1-CTRL-005", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-006", "text": "政务服务审批业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 78}
+{"item_id": "G1-GOLD-035", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-003", "text": "无人值守", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 79}
+{"item_id": "G1-CTRL-031", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-014", "text": "政务服务审批业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 80}
+{"item_id": "G1-C027", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-银行支付清算-020", "text": "切换时间不超过5秒", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-078", "order": 81}
+{"item_id": "G1-C056", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-智慧农业-012", "text": "墒情数据的", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-093", "order": 82}
+{"item_id": "G1-C090", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-银行支付清算-020", "text": "系统应对", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-081", "order": 83}
+{"item_id": "G1-C088", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-政务服务审批-018", "text": "并接受统一监", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-112", "order": 84}
+{"item_id": "G1-CTRL-012", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-008", "text": "医院信息平台业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 85}
+{"item_id": "G1-GOLD-042", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-008", "text": "医院信息平台", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "歧义", "order": 86}
+{"item_id": "G1-GOLD-016", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-006", "text": "申请材料核验", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 87}
+{"item_id": "G1-CTRL-047", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-018", "text": "关联数据", "typ": "Object", "orig_ds": "不应当", "orig_glm": "不应当", "order": 88}
+{"item_id": "G1-C091", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-民航航班保障-001", "text": "其关联数", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-117", "order": 89}
+{"item_id": "G1-GOLD-088", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电网调度-018", "text": "运行方式", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 90}
+{"item_id": "G1-GOLD-094", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-009", "text": "割接工单", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 91}
+{"item_id": "G1-GOLD-093", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-012", "text": "墒情数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 92}
+{"item_id": "G1-C060", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-气象服务保障-004", "text": "盖预警信号", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-090", "order": 93}
+{"item_id": "G1-GOLD-056", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "民航航班保障", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 94}
+{"item_id": "G1-GOLD-050", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-013", "text": "工业生产监控", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 95}
+{"item_id": "G1-CTRL-018", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-008", "text": "应急救援指挥业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 96}
+{"item_id": "G1-CTRL-008", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "准确率", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 97}
+{"item_id": "G1-GOLD-118", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "农机调度中心", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "歧义", "order": 98}
+{"item_id": "G1-CTRL-027", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电网调度-006", "text": "电网调度业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 99}
+{"item_id": "G1-C066", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-环境监测预警-013", "text": "减排成效评估功", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-002", "order": 100}
+{"item_id": "G1-C052", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-民航航班保障-017", "text": "的数据更新周期不超过1秒", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-071", "order": 101}
+{"item_id": "G1-CTRL-001", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "准确率", "typ": "Metric", "orig_ds": "不应当", "orig_glm": "不应当", "order": 102}
+{"item_id": "G1-C024", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-医院信息平台-008", "text": "医院信息平台", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-042", "order": 103}
+{"item_id": "G1-GOLD-005", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-014", "text": "产线状态监测", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 104}
+{"item_id": "G1-GOLD-030", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-001", "text": "高并发峰值环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 105}
+{"item_id": "G1-GOLD-037", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-020", "text": "通信链路中断", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 106}
+{"item_id": "G1-GOLD-079", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "数据更新周期不超过1秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 107}
+{"item_id": "G1-CTRL-040", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "弱网离线环境条件", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 108}
+{"item_id": "G1-GOLD-022", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-009", "text": "城市高楼密集环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 109}
+{"item_id": "G1-CTRL-036", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电网调度-010", "text": "电网调度业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 110}
+{"item_id": "G1-GOLD-059", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-003", "text": "政务服务审批", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 111}
+{"item_id": "G1-CTRL-052", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "偏远地区环境条件", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 112}
+{"item_id": "G1-CTRL-003", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-008", "text": "偏远地区环境条件", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 113}
+{"item_id": "G1-CTRL-006", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "高速公路运营业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 114}
+{"item_id": "G1-GOLD-074", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电网调度-018", "text": "处理容量不低于1000条/秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 115}
+{"item_id": "G1-C087", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-智慧农业-012", "text": "该能力应", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-085", "order": 116}
+{"item_id": "G1-C105", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-城市运行管理-005", "text": "本系统需实", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-102", "order": 117}
+{"item_id": "G1-C067", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-轨道交通调度-006", "text": "网络遭受攻击时", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-023", "order": 118}
+{"item_id": "G1-GOLD-092", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "电子证照", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 119}
+{"item_id": "G1-C059", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-电信网络运维-009", "text": "在城市高楼密集环境", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-022", "order": 120}
+{"item_id": "G1-CTRL-048", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-017", "text": "民航航班保障业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 121}
+{"item_id": "G1-GOLD-024", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "高并发峰值环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 122}
+{"item_id": "G1-GOLD-075", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "处理时延不超过200毫秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 123}
+{"item_id": "G1-GOLD-115", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-013", "text": "城市运行中心", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 124}
+{"item_id": "G1-CTRL-026", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-020", "text": "银行支付清算业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 125}
+{"item_id": "G1-C011", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-政务服务审批-003", "text": "政务服务审批", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-059", "order": 126}
+{"item_id": "G1-GOLD-009", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-019", "text": "清障救援调度", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 127}
+{"item_id": "G1-CTRL-030", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "处理容量", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 128}
+{"item_id": "G1-GOLD-011", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-013", "text": "灾情研判", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 129}
+{"item_id": "G1-C007", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-民航航班保障-004", "text": "机位分配", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-012", "order": 130}
+{"item_id": "G1-C062", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-政务服务审批-006", "text": "于政务服务审批", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-046", "order": 131}
+{"item_id": "G1-GOLD-025", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-008", "text": "高并发峰值环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 132}
+{"item_id": "G1-GOLD-040", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-012", "text": "城市高楼密集环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 133}
+{"item_id": "G1-GOLD-077", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "响应时间不超过3秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 134}
+{"item_id": "G1-GOLD-032", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-010", "text": "城市高楼密集环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 135}
+{"item_id": "G1-C016", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-高速公路运营-010", "text": "连续稳定运行不少于48小时", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-066", "order": 136}
+{"item_id": "G1-CTRL-046", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-004", "text": "气象服务保障业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 137}
+{"item_id": "G1-C006", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-银行支付清算-019", "text": "切换时间不超过2秒", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-068", "order": 138}
+{"item_id": "G1-C045", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-轨道交通调度-006", "text": "车辆段完", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-109", "order": 139}
+{"item_id": "G1-CTRL-019", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "关联数据", "typ": "Object", "orig_ds": "不应当", "orig_glm": "不应当", "order": 140}
+{"item_id": "G1-GOLD-010", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "气象信息融合", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 141}
+{"item_id": "G1-GOLD-034", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-019", "text": "偏远地区环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 142}
+{"item_id": "G1-GOLD-048", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "智慧农业", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 143}
+{"item_id": "G1-GOLD-104", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-004", "text": "气象台", "typ": "Platform", "orig_ds": "不应当", "orig_glm": "不应当", "order": 144}
+{"item_id": "G1-C110", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-轨道交通调度-006", "text": "同实", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-111", "order": 145}
+{"item_id": "G1-C071", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-民航航班保障-019", "text": "向民航航班保障", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-049", "order": 146}
+{"item_id": "G1-GOLD-109", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-006", "text": "车辆段", "typ": "Platform", "orig_ds": "不应当", "orig_glm": "不应当", "order": 147}
+{"item_id": "G1-GOLD-066", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "连续稳定运行不少于48小时", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 148}
+{"item_id": "G1-GOLD-038", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-013", "text": "定位服务不可用", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 149}
+{"item_id": "G1-CTRL-032", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-012", "text": "银行支付清算业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 150}
+{"item_id": "G1-CTRL-043", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-013", "text": "应急救援指挥业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 151}
+{"item_id": "G1-C049", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-智慧农业-012", "text": "智慧农业业", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-045", "order": 152}
+{"item_id": "G1-GOLD-069", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-013", "text": "准确率不低于95%", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 153}
+{"item_id": "G1-GOLD-081", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-020", "text": "账户数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 154}
+{"item_id": "G1-C057", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-电网调度-010", "text": "的数据更新周期不超过1秒", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-061", "order": 155}
+{"item_id": "G1-GOLD-100", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-012", "text": "账户数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 156}
+{"item_id": "G1-GOLD-086", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-019", "text": "航班动态", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 157}
+{"item_id": "G1-GOLD-061", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电网调度-010", "text": "数据更新周期不超过1秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 158}
+{"item_id": "G1-GOLD-078", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-020", "text": "切换时间不超过5秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 159}
+{"item_id": "G1-C036", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-智慧农业-012", "text": "产量预测", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-003", "order": 160}
+{"item_id": "G1-C009", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-气象服务保障-004", "text": "气象台", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-104", "order": 161}
+{"item_id": "G1-C008", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-高速公路运营-010", "text": "响应时间不超过3秒", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-077", "order": 162}
+{"item_id": "G1-C055", "arm": "inj", "defect": "D2", "rule": "truncate_left", "qid": "CIV-电网调度-010", "text": "理时延不超过500毫秒", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-063", "order": 163}
+{"item_id": "G1-C023", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-民航航班保障-004", "text": "塔台", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-116", "order": 164}
+{"item_id": "G1-C092", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-轨道交通调度-006", "text": "能方", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-055", "order": 165}
+{"item_id": "G1-C107", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-医院信息平台-018", "text": "能力", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-043", "order": 166}
+{"item_id": "G1-C065", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-政务服务审批-003", "text": "应连续稳定运行不少于24小时", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-065", "order": 167}
+{"item_id": "G1-GOLD-103", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-019", "text": "地面保障车辆", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 168}
+{"item_id": "G1-GOLD-105", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "产线控制台", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "歧义", "order": 169}
+{"item_id": "G1-CTRL-021", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-011", "text": "轨道交通调度业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 170}
+{"item_id": "G1-CTRL-014", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "智慧农业业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 171}
+{"item_id": "G1-C103", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-电网调度-010", "text": "支撑", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-108", "order": 172}
+{"item_id": "G1-CTRL-035", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-015", "text": "关联数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "歧义", "order": 173}
+{"item_id": "G1-GOLD-110", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-018", "text": "门架计费系统", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 174}
+{"item_id": "G1-C033", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-民航航班保障-019", "text": "地面保障车辆", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-103", "order": 175}
+{"item_id": "G1-GOLD-012", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "机位分配", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 176}
+{"item_id": "G1-GOLD-060", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-010", "text": "环境监测预警", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 177}
+{"item_id": "G1-GOLD-085", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-012", "text": "地块台账", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 178}
+{"item_id": "G1-C037", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-城市运行管理-005", "text": "城市运行管理", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-047", "order": 179}
+{"item_id": "G1-GOLD-119", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-019", "text": "路网监控中心", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 180}
+{"item_id": "G1-C013", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-应急救援指挥-007", "text": "传感器故障", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-027", "order": 181}
+{"item_id": "G1-CTRL-049", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电网调度-018", "text": "电网调度业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 182}
+{"item_id": "G1-GOLD-070", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "支持不少于1000个并发", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 183}
+{"item_id": "G1-C051", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-环境监测预警-010", "text": "向环境监测预警", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-060", "order": 184}
+{"item_id": "G1-CTRL-002", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-012", "text": "关联数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 185}
+{"item_id": "G1-C101", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-环境监测预警-008", "text": "能力的执行", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-096", "order": 186}
+{"item_id": "G1-GOLD-067", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-019", "text": "数据更新周期不超过5秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 187}
+{"item_id": "G1-C080", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-工业生产监控-015", "text": "于产线控制台", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-105", "order": 188}
+{"item_id": "G1-C070", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-银行支付清算-012", "text": "城市高楼密集环境条", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-040", "order": 189}
+{"item_id": "G1-CTRL-011", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-011", "text": "灾情通报及预案文档", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 190}
+{"item_id": "G1-C043", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-电信网络运维-009", "text": "备告警汇聚分析", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-018", "order": 191}
+{"item_id": "G1-GOLD-044", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-011", "text": "城市运行管理", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 192}
+{"item_id": "G1-C098", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-银行支付清算-012", "text": "的执", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-100", "order": 193}
+{"item_id": "G1-C010", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-应急救援指挥-013", "text": "移动通信指挥车", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-106", "order": 194}
+{"item_id": "G1-C015", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-民航航班保障-004", "text": "准确率不低于98%", "typ": "System", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-080", "order": 195}
+{"item_id": "G1-C072", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-轨道交通调度-014", "text": "在偏远地区环境", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-028", "order": 196}
+{"item_id": "G1-GOLD-101", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "物资储备库", "typ": "Platform", "orig_ds": "不应当", "orig_glm": "不应当", "order": 197}
+{"item_id": "G1-C120", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-银行支付清算-020", "text": "理并纳入同一", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-037", "order": 198}
+{"item_id": "G1-CTRL-004", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-009", "text": "医院信息平台业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 199}
+{"item_id": "G1-GOLD-021", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-012", "text": "无人值守", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 200}
+{"item_id": "G1-GOLD-006", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-014", "text": "设备预测性维护", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 201}
+{"item_id": "G1-GOLD-046", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-006", "text": "政务服务审批", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 202}
+{"item_id": "G1-GOLD-045", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-012", "text": "智慧农业", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 203}
+{"item_id": "G1-CTRL-022", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-008", "text": "环境监测预警业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 204}
+{"item_id": "G1-CTRL-045", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-003", "text": "工业生产监控业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 205}
+{"item_id": "G1-GOLD-031", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "传感器故障", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 206}
+{"item_id": "G1-C111", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-政务服务审批-003", "text": "数据体", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-082", "order": 207}
+{"item_id": "G1-CTRL-042", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-013", "text": "工业生产监控业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 208}
+{"item_id": "G1-C114", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-民航航班保障-004", "text": "体处理工", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-070", "order": 209}
+{"item_id": "G1-C076", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-电网调度-018", "text": "足处理容量不低于1000条/秒", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-074", "order": 210}
+{"item_id": "G1-GOLD-002", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-013", "text": "减排成效评估", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 211}
+{"item_id": "G1-C002", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-城市运行管理-013", "text": "城市运行中心", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-115", "order": 212}
+{"item_id": "G1-GOLD-096", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-008", "text": "污染源清单", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 213}
+{"item_id": "G1-C119", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-电信网络运维-009", "text": "的执", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-099", "order": 214}
+{"item_id": "G1-GOLD-055", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-006", "text": "轨道交通调度", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 215}
+{"item_id": "G1-GOLD-072", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-医院信息平台-018", "text": "切换时间不超过2秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 216}
+{"item_id": "G1-CTRL-050", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-009", "text": "电信网络运维业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "歧义", "order": 217}
+{"item_id": "G1-CTRL-028", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "工业生产监控业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 218}
+{"item_id": "G1-C041", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-工业生产监控-015", "text": "现设备预测性维护", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-007", "order": 219}
+{"item_id": "G1-GOLD-017", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-018", "text": "灾害天气追踪", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 220}
+{"item_id": "G1-GOLD-003", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-012", "text": "产量预测", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 221}
+{"item_id": "G1-C069", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-工业生产监控-014", "text": "供产线状态监测", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-005", "order": 222}
+{"item_id": "G1-C039", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-气象服务保障-018", "text": "灾害天气追踪", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-017", "order": 223}
+{"item_id": "G1-GOLD-049", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-019", "text": "民航航班保障", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 224}
+{"item_id": "G1-GOLD-029", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-环境监测预警-008", "text": "偏远地区环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 225}
+{"item_id": "G1-C117", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-政务服务审批-006", "text": "同时系统应实", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-091", "order": 226}
+{"item_id": "G1-CTRL-025", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-019", "text": "电信网络运维业务场景", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 227}
+{"item_id": "G1-GOLD-052", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-011", "text": "轨道交通调度", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 228}
+{"item_id": "G1-C048", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-高速公路运营-019", "text": "现清障救援调度", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-009", "order": 229}
+{"item_id": "G1-GOLD-062", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-004", "text": "切换时间不超过1秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 230}
+{"item_id": "G1-CTRL-020", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "灾情通报与预警信息", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 231}
+{"item_id": "G1-GOLD-033", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "网络遭受攻击", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 232}
+{"item_id": "G1-GOLD-087", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-003", "text": "能耗数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 233}
+{"item_id": "G1-GOLD-054", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-014", "text": "轨道交通调度", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 234}
+{"item_id": "G1-GOLD-097", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-005", "text": "运行指标", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 235}
+{"item_id": "G1-GOLD-111", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-006", "text": "车站控制室", "typ": "Platform", "orig_ds": "不应当", "orig_glm": "不应当", "order": 236}
+{"item_id": "G1-C102", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-智慧农业-013", "text": "部署于", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-031", "order": 237}
+{"item_id": "G1-C074", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-银行支付清算-012", "text": "备清算批次编排", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-015", "order": 238}
+{"item_id": "G1-C029", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-智慧农业-013", "text": "地块台账", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-084", "order": 239}
+{"item_id": "G1-GOLD-090", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-004", "text": "预警信号", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 240}
+{"item_id": "G1-CTRL-056", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-电网调度-010", "text": "故障工单及其关联数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 241}
+{"item_id": "G1-GOLD-028", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-014", "text": "偏远地区环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 242}
+{"item_id": "G1-GOLD-036", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "偏远地区环境", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 243}
+{"item_id": "G1-GOLD-080", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-004", "text": "准确率不低于98%", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 244}
+{"item_id": "G1-CTRL-051", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "偏远地区环境条件", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 245}
+{"item_id": "G1-C063", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-环境监测预警-013", "text": "定位服务不可用时", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-038", "order": 246}
+{"item_id": "G1-C083", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-民航航班保障-004", "text": "相关系统协同", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-033", "order": 247}
+{"item_id": "G1-GOLD-007", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "设备预测性维护", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 248}
+{"item_id": "G1-GOLD-039", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "定位服务不可用", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 249}
+{"item_id": "G1-C081", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-政务服务审批-003", "text": "入同", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-035", "order": 250}
+{"item_id": "G1-C084", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-民航航班保障-004", "text": "力的执行", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-056", "order": 251}
+{"item_id": "G1-C018", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-智慧农业-013", "text": "农产品溯源系统", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-120", "order": 252}
+{"item_id": "G1-C038", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-智慧农业-002", "text": "墒情数据", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-098", "order": 253}
+{"item_id": "G1-C079", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-政务服务审批-018", "text": "电子证照的", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-092", "order": 254}
+{"item_id": "G1-C028", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-轨道交通调度-011", "text": "轨道交通调度", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-052", "order": 255}
+{"item_id": "G1-C093", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-智慧农业-013", "text": "由其", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-024", "order": 256}
+{"item_id": "G1-C003", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-城市运行管理-011", "text": "城市运行管理", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-044", "order": 257}
+{"item_id": "G1-C053", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-医院信息平台-018", "text": "持传染病上报追踪", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-019", "order": 258}
+{"item_id": "G1-C050", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-电信网络运维-012", "text": "网络遭受攻击时", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-026", "order": 259}
+{"item_id": "G1-GOLD-058", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-018", "text": "高速公路运营", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 260}
+{"item_id": "G1-GOLD-099", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-电信网络运维-009", "text": "网络告警", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 261}
+{"item_id": "G1-GOLD-098", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-002", "text": "墒情数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 262}
+{"item_id": "G1-C034", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-民航航班保障-019", "text": "数据更新周期不超过5秒", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-067", "order": 263}
+{"item_id": "G1-C077", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-高速公路运营-018", "text": "于高速公路运营", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-058", "order": 264}
+{"item_id": "G1-C020", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-气象服务保障-018", "text": "响应时间不超过5秒", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-076", "order": 265}
+{"item_id": "G1-C116", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-智慧农业-013", "text": "述能", "typ": "Domain", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-048", "order": 266}
+{"item_id": "G1-C118", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-高速公路运营-019", "text": "能力", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-119", "order": 267}
+{"item_id": "G1-C108", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-智慧农业-013", "text": "其承担具体处", "typ": "Platform", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-118", "order": 268}
+{"item_id": "G1-CTRL-017", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-高速公路运营-010", "text": "关联数据", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 269}
+{"item_id": "G1-GOLD-102", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-005", "text": "城市运行中心", "typ": "Platform", "orig_ds": "应当抽取", "orig_glm": "不应当", "order": 270}
+{"item_id": "G1-GOLD-014", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-轨道交通调度-011", "text": "供电状态监控", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 271}
+{"item_id": "G1-C068", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "CIV-医院信息平台-018", "text": "检查报告审核功", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-008", "order": 272}
+{"item_id": "G1-C058", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-应急救援指挥-011", "text": "对灾情通报", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-083", "order": 273}
+{"item_id": "G1-C026", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-环境监测预警-010", "text": "环境监测站", "typ": "Metric", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-107", "order": 274}
+{"item_id": "G1-GOLD-020", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-018", "text": "政策精准推送", "typ": "Capability", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 275}
+{"item_id": "G1-GOLD-053", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-银行支付清算-019", "text": "银行支付清算", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 276}
+{"item_id": "G1-CTRL-054", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-001", "text": "民航航班保障业务", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 277}
+{"item_id": "G1-C097", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-民航航班保障-001", "text": "的运行依", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-030", "order": 278}
+{"item_id": "G1-GOLD-076", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-气象服务保障-018", "text": "响应时间不超过5秒", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 279}
+{"item_id": "G1-C094", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-民航航班保障-019", "text": "一数据体系", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-034", "order": 280}
+{"item_id": "G1-C075", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-民航航班保障-019", "text": "对航班动态", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-086", "order": 281}
+{"item_id": "G1-GOLD-047", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-城市运行管理-005", "text": "城市运行管理", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 282}
+{"item_id": "G1-C099", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-电信网络运维-009", "text": "一数据体", "typ": "Object", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-094", "order": 283}
+{"item_id": "G1-C032", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-城市运行管理-005", "text": "运行指标", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-097", "order": 284}
+{"item_id": "G1-C112", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-工业生产监控-015", "text": "与相关系统", "typ": "Condition", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-036", "order": 285}
+{"item_id": "G1-C104", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "CIV-应急救援指挥-007", "text": "应支持", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-004", "order": 286}
+{"item_id": "G1-C030", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-工业生产监控-003", "text": "能耗数据", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-087", "order": 287}
+{"item_id": "G1-GOLD-057", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "工业生产监控", "typ": "Domain", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 288}
+{"item_id": "G1-CTRL-044", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-工业生产监控-015", "text": "准确率", "typ": "Metric", "orig_ds": "不应当", "orig_glm": "不应当", "order": 289}
+{"item_id": "G1-C064", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "CIV-轨道交通调度-011", "text": "供供电状态监控", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-014", "order": 290}
+{"item_id": "G1-GOLD-027", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-应急救援指挥-007", "text": "传感器故障", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 291}
+{"item_id": "G1-GOLD-065", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-政务服务审批-003", "text": "连续稳定运行不少于24小时", "typ": "Metric", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 292}
+{"item_id": "G1-GOLD-089", "arm": "gold", "defect": null, "rule": "intact", "qid": "CIV-智慧农业-013", "text": "农情报告", "typ": "Object", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 293}
+{"item_id": "G1-CTRL-029", "arm": "ctrl", "defect": null, "rule": "intact", "qid": "CIV-民航航班保障-019", "text": "偏远地区环境条件", "typ": "Condition", "orig_ds": "应当抽取", "orig_glm": "应当抽取", "order": 294}
+{"item_id": "G1-C022", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "CIV-政务服务审批-018", "text": "定位服务不可用", "typ": "Capability", "orig_ds": null, "orig_glm": null, "base_item": "G1-GOLD-039", "order": 295}

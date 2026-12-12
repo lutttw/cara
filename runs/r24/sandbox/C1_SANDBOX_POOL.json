@@ -1,0 +1,131 @@
+{
+ "record": "C1_CLUSTER_SE",
+ "created": "2026-12-09 12:07:10",
+ "sample": "replication pool (sandbox)",
+ "n_docs": 180,
+ "n_domains": 14,
+ "domain_sizes": {
+  "医院信息平台": 12,
+  "城市运行管理": 12,
+  "工业生产监控": 12,
+  "应急救援指挥": 12,
+  "政务服务审批": 12,
+  "智慧农业": 12,
+  "民航航班保障": 12,
+  "气象服务保障": 12,
+  "环境监测预警": 14,
+  "电信网络运维": 14,
+  "电网调度": 14,
+  "轨道交通调度": 14,
+  "银行支付清算": 14,
+  "高速公路运营": 14
+ },
+ "A1_seed": 20261208,
+ "A1_B": 2000,
+ "C1_seed": 20261210,
+ "C1_B": 2000,
+ "floor": 0.85,
+ "statistic": "entity-level strict set-F1, document-level mean over the four annotators (same functions as verify_readings.py and runs/r16/a1_selection_se.py); fused = mv_fused(rand_raw, tau=0.3)",
+ "cluster_variable": "the document's domain (data/CONCORD: field 'domain')",
+ "cr1": "SE^2 = G/(G-1) * sum_g (sum_{i in g} (x_i - xbar))^2 / n^2 (mean-only model, k = 1)",
+ "cluster_bootstrap": "resample the 14 domains with replacement (2000 draws), whole documents of every drawn domain enter with multiplicity; mean = sum of drawn scores / number of drawn documents",
+ "leave_one_domain_out": "mean recomputed without each domain in turn; min and max deviation from the full-sample mean",
+ "status_rule": "below_floor if margin <= 0; sample_dependent if margin <= 2 * SE; else stable (margin = printed strict - 0.85)",
+ "release_root_sha": {
+  "verify_readings.py": "8f2127d28a017c7f49c1b11ba5169d15ddec7ca3501c03c082fb93dadf0421b7",
+  "scoring/label_models.py": "d8d0a8aa6a2219ca0e8af4da3184fdc9965cc8937d39b14e6096de234b1e180a",
+  "scoring/eval_v2.py": "bcfa830d679d625e4893e16a42e66e977bdbe93cc6693e792a4329ae098f0cbe",
+  "scoring/r4_common.py": "434a763d5160f74cbd24b315bf56a8063d3626589b4ed39bb07cb8faea566ff8",
+  "runs/CONCORD/CIV_ACCEPTANCE.json": "870f5b43daf8fb32c89d9c93e6892ae48eaf4cc5ad4100a5fba0e67bc4586661",
+  "data/CONCORD/civ_pool.jsonl": "506ad1820761ac7565e995cbe717a70f0b898030e7056b9cc65e7853c6db3c4c"
+ },
+ "script_sha256": "8f12048f0741fc6956f7bfb7763348f9cc176880cad36d699ad9684be3c8b73e",
+ "arms": {
+  "d0": {
+   "printed_strict": 0.616,
+   "mean": 0.627246,
+   "margin_to_floor_085": -0.234,
+   "se_classical": 0.005386,
+   "se_boot_doc": 0.005225,
+   "se_cr1": 0.005585,
+   "se_cluster_boot": 0.005485,
+   "ci95_cluster_boot": [
+    0.615722,
+    0.637315
+   ],
+   "loo_max_abs_change": 0.003136,
+   "loo_domain_of_max": "医院信息平台",
+   "deff_cr1": 1.0751,
+   "icc_anova": 0.0072,
+   "margin_over_se_doc": -44.785,
+   "margin_over_se_cr1": -41.9014,
+   "status_doc_se": "below_floor",
+   "status_cr1": "below_floor"
+  },
+  "rand_raw": {
+   "printed_strict": 0.964,
+   "mean": 0.969083,
+   "margin_to_floor_085": 0.114,
+   "se_classical": 0.002137,
+   "se_boot_doc": 0.002101,
+   "se_cr1": 0.003349,
+   "se_cluster_boot": 0.003272,
+   "ci95_cluster_boot": [
+    0.962618,
+    0.975408
+   ],
+   "loo_max_abs_change": 0.001654,
+   "loo_domain_of_max": "电信网络运维",
+   "deff_cr1": 2.4561,
+   "icc_anova": 0.1133,
+   "margin_over_se_doc": 54.2698,
+   "margin_over_se_cr1": 34.0443,
+   "status_doc_se": "stable",
+   "status_cr1": "stable"
+  },
+  "rand_rules": {
+   "printed_strict": 0.965,
+   "mean": 0.970342,
+   "margin_to_floor_085": 0.115,
+   "se_classical": 0.002128,
+   "se_boot_doc": 0.002086,
+   "se_cr1": 0.003316,
+   "se_cluster_boot": 0.003243,
+   "ci95_cluster_boot": [
+    0.96387,
+    0.976628
+   ],
+   "loo_max_abs_change": 0.001641,
+   "loo_domain_of_max": "银行支付清算",
+   "deff_cr1": 2.4276,
+   "icc_anova": 0.111,
+   "margin_over_se_doc": 55.1218,
+   "margin_over_se_cr1": 34.6826,
+   "status_doc_se": "stable",
+   "status_cr1": "stable"
+  },
+  "fused": {
+   "printed_strict": 0.983,
+   "mean": 0.983627,
+   "margin_to_floor_085": 0.133,
+   "se_classical": 0.002219,
+   "se_boot_doc": 0.002141,
+   "se_cr1": 0.003806,
+   "se_cluster_boot": 0.003723,
+   "ci95_cluster_boot": [
+    0.976235,
+    0.990595
+   ],
+   "loo_max_abs_change": 0.002103,
+   "loo_domain_of_max": "银行支付清算",
+   "deff_cr1": 2.9424,
+   "icc_anova": 0.1499,
+   "margin_over_se_doc": 62.1173,
+   "margin_over_se_cr1": 34.9473,
+   "status_doc_se": "stable",
+   "status_cr1": "stable"
+  }
+ },
+ "status_changes_under_cr1": [],
+ "max_deff_cr1": 2.9424
+}

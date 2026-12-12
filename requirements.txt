@@ -1,0 +1,33 @@
+# CARA release - Python requirements
+# Versions are the ones actually present in the environment the readings were recomputed with
+# (Windows, the authors' local Python 3.13 environment "pytorch"; read via
+# importlib.metadata on 2026-12-06).
+#
+# CPU scoring (scoring/final_eval_civ.py, scoring/compute_acceptance_matrix.py,
+# scoring/apply_validation_rule.py, verify_readings.py) needs:
+numpy==2.4.3
+scipy==1.17.1
+scikit-learn==1.8.0
+#
+# The scoring pipeline does NOT need cleanlab. `scoring/cl_baseline.py` imports it only inside
+# its `main()` demo entry, wrapped in try/except ImportError (it then prints "cleanlab 未安装"
+# and skips the native-cleanlab comparison). The `cl` baseline arm of FINAL_CIV.json uses
+# cl_baseline.oof_probs (TF-IDF + logistic regression, scikit-learn only) and is fully
+# recomputable without cleanlab. cleanlab was NOT installed in the reference environment
+# (importlib.metadata: PackageNotFoundError); the manuscript's confident-learning reading
+# is the oof_probs arm, not the optional native-cleanlab variant.
+#
+# Python: 3.13.13 (any >=3.10 with the versions above is expected to work; only 3.13 was tested)
+#
+# GPU annotation (scoring/run_variants.py / scoring/run_repair.py) additionally needs - not
+# exercised by the CPU reproduction, listed for completeness:
+torch==2.11.0+cu128
+transformers==4.57.6
+#
+# GPU adaptation runs (runs/r15/x2_run.py and the runs/r16 E1/E2 runners) additionally need -
+# not exercised by the CPU reproduction, listed for completeness:
+peft==0.22.0
+#
+# figures/ scripts additionally need matplotlib (figures scripts are not part of the scoring
+# reproduction):
+matplotlib==3.10.9

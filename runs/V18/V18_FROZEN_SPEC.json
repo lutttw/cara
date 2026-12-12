@@ -1,0 +1,216 @@
+{
+ "run": "V18",
+ "frozen_at": "2026-12-06T10:14:39+08:00",
+ "prereg": {
+  "path": "<workdir>/E3_v18_fresh/V18_PREREG.md",
+  "sha256": "67a79d651dc914b7592a7d15c0e78fced27954e50e1fbad0966b28f5fa61ef26"
+ },
+ "statement": {
+  "path": "<workdir>/E3_v18_fresh/V18_CONVENTION_STATEMENT.md",
+  "sha256": "acc226e4d4e796516def29942e6603e2a809a6a15e30a5481536f9d06629e05e"
+ },
+ "generator": {
+  "source": {
+   "path": "<source-workdir>/src/gen_documents_civilian.py",
+   "sha256": "625d9d9eb77b9fe49946b75f1c9153457f6aa71f9e194b7bc3ca531a8b57dd33"
+  },
+  "copy_used": {
+   "path": "<workdir>/E3_v18_fresh/gen_v18.py",
+   "sha256": "68ddf68191289bbbe9b1099c4f01ea156d9beaa6f4f2dc14fa56f6fe59c554f5"
+  },
+  "seed": 20261207,
+  "note": "逐字副本，仅改种子与两处输出路径（gen_v18_fresh.py 断言 4 行差异）"
+ },
+ "reference": {
+  "docs_all": {
+   "path": "<workdir>/E3_v18_fresh/v18_docs_all.jsonl",
+   "sha256": "9637734a1f0d636532f38baf170e23f397e47a83ae6a9efb9593d31bfdd8bf79"
+  },
+  "dedupe_report": {
+   "path": "<workdir>/E3_v18_fresh/v18_dedupe_report.json",
+   "sha256": "a1f26a5b9b43b0ad5868d06176d6e9681f0dc4e116a4a7ed8a5bd6847439584c"
+  },
+  "documents": {
+   "path": "<workdir>/E3_v18_fresh/synth_v18/documents.jsonl",
+   "sha256": "334a6fac5561c66191a24a47bfb37d6846935f85bfc95a335e0c3d9a943f48cf"
+  },
+  "gold": {
+   "path": "<workdir>/E3_v18_fresh/synth_v18/gold.jsonl",
+   "sha256": "94c101aab463fa2e8ee26148406200e6951f6bcb022b91ba6fed1cb69b1ce11e"
+  },
+  "lexicon": {
+   "path": "<source-config>/doc_lexicon_civilian.json",
+   "sha256": "75c5af56132d91b456cc44620746618352be4a510fe29a8e4045b8233bde89b2"
+  }
+ },
+ "pipeline_script": {
+  "path": "<workdir>/E3_v18_fresh/v18_pipeline.py",
+  "sha256": "dc95725c0467d84b154a1391873b70c2a70425d6059a34d4e51b270fb3764d56"
+ },
+ "batches": {
+  "A": {
+   "path": "<workdir>/E3_v18_fresh/v18_A.jsonl",
+   "sha256": "6f2c9cf80e1879ebe8eb1e032e862850007cb6e0fd2c79a6d64b5b4035c9f1ff"
+  },
+  "B": {
+   "path": "<workdir>/E3_v18_fresh/v18_B.jsonl",
+   "sha256": "8e602b3de0a0cc2fd1f2c9f8c9087fe0e91e86cf8c31971b5bcc27b0f201ce28"
+  },
+  "dev": {
+   "path": "<workdir>/E3_v18_fresh/v18_dev.jsonl",
+   "sha256": "412a1bf7ef011efc26871c39d7b2228060656374b5b77eb83be1dfb2041866e8"
+  }
+ },
+ "guidelines": {
+  "U_definitions_only": {
+   "path": "<source-src>/g_b0.md",
+   "sha256": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654"
+  },
+  "R_final": {
+   "path": "<source-src>/g_civ_rand.md",
+   "sha256": "b42956c18da3809acb3231b07bb9f5543004c1bbfcc0318e4ea07bb474e1e295"
+  }
+ },
+ "vcap": {
+  "rule_source": {
+   "path": "<source-src>/s2_rule_matrix.py",
+   "sha256": "a835a413295bda3e3b40d75d19c4171632bbeaeee48795d683517675c1f029a3"
+  },
+  "WL_CIV_as_loaded": [
+   "提供",
+   "支持",
+   "具备",
+   "实现"
+  ],
+  "applied_at": "scoring（对 R 臂输出过滤 Capability；U 臂不加规则）"
+ },
+ "models": [
+  {
+   "repo": "Qwen/Qwen2.5-7B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--Qwen--Qwen2.5-7B-Instruct",
+   "snapshots": [
+    "a09a35458c702b33eeacc393d103063234e8bc28"
+   ],
+   "present": true
+  },
+  {
+   "repo": "Qwen/Qwen3-8B",
+   "cache_dir": "<cache>/hf_cache/hub/models--Qwen--Qwen3-8B",
+   "snapshots": [
+    "b968826d9c46dd6066d109eabc6255188de91218"
+   ],
+   "present": true
+  },
+  {
+   "repo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct",
+   "snapshots": [
+    "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+   ],
+   "present": true
+  },
+  {
+   "repo": "tiiuae/Falcon3-7B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--tiiuae--Falcon3-7B-Instruct",
+   "snapshots": [
+    "1e57a0ecd176c7c139f289c60a74e57f887c3dfb"
+   ],
+   "present": true
+  }
+ ],
+ "provenance": {
+  "U_arm_D0": {
+   "guideline": "src/g_b0.md",
+   "format": "compact",
+   "max_new": 900,
+   "runner": "src/run_variants.py annotate（经 src/vc_queue10.py 调度：--format compact，--guideline g_b0.md --out civ_heldout_d0.jsonl / civ_pool_d0.jsonl；默认 max-new 900，贪心）",
+   "evidence": [
+    "vc_queue10.py JOBS 行（civ-heldout-d0 / civ-pool-d0 均为 g_b0.md）",
+    "存档行含字段 k（run_repair.py 不写 k，run_variants.py 写 k=0）→ runner=run_variants.py",
+    "raw_tail 为 E|/R| 行式 → format=compact",
+    "rand 臂首行 n_out=900=上限 → max_new=900"
+   ],
+   "chain_script": {
+    "path": "<source-src>/vc_queue10.py",
+    "sha256": "7aa80d38ebb13cc5740f66d82b7ef0ed8081e02be7fbabae994e4c387bce0047"
+   },
+   "runner_script": {
+    "path": "<source-src>/run_variants.py",
+    "sha256": "2402d2a1f3c9e5336b3e9b5d2eb66edc370dd7f50281b393e25ae1d340dac08c"
+   },
+   "shared_runner_module": {
+    "path": "<source-src>/run_repair.py",
+    "sha256": "886ac51a6dc9ee64b9cf23e1e2b410679b3c20aafaf7663ee8341216043a386f"
+   }
+  },
+  "R_arm": {
+   "guideline": "src/g_civ_rand.md",
+   "format": "compact",
+   "max_new": 900,
+   "runner": "src/run_variants.py annotate（同一队列；vcap 为评分期规则，来源 s2_rule_matrix.WL_CIV）",
+   "chain_script": {
+    "path": "<source-src>/vc_queue10.py",
+    "sha256": "7aa80d38ebb13cc5740f66d82b7ef0ed8081e02be7fbabae994e4c387bce0047"
+   },
+   "runner_script": {
+    "path": "<source-src>/run_variants.py",
+    "sha256": "2402d2a1f3c9e5336b3e9b5d2eb66edc370dd7f50281b393e25ae1d340dac08c"
+   }
+  }
+ },
+ "decoding": {
+  "greedy": true,
+  "do_sample": false,
+  "per_doc_seed": 0,
+  "precision": "bf16",
+  "attn": "sdpa",
+  "device_map": "cuda",
+  "max_length_input": 4096,
+  "max_new_tokens": 900,
+  "chat_template": "apply_chat_template(add_generation_prompt=True)；Qwen3-8B enable_thinking=False",
+  "padding": "left；pad_token=eos（若缺）",
+  "row_schema": [
+   "qid",
+   "model",
+   "k",
+   "n_out",
+   "latency",
+   "raw_tail",
+   "entities",
+   "relations",
+   "parse_ok"
+  ]
+ },
+ "fusion": {
+  "method": "majority vote (mv_fused)",
+  "tau": 0.3,
+  "tau_fixed": true,
+  "note": "τ=0.3 为原运行扫描选中的值；本次不扫描。F_u=U 原始输出融合，F_r=R 臂原始输出融合（与论文 CIV_ACCEPTANCE deployable 同构，见 G2）。另记 F_r_vcap_first（先 vcap 后融合）作为披露项。"
+ },
+ "stored_targets": {
+  "FINAL_CIV": {
+   "path": "<source-results>/FINAL_CIV.json",
+   "sha256": "a4c627ca21fb3b407672132df489f58b7e2c103d22ffbd5441b86b6aacf7e56e"
+  },
+  "CIV_ACCEPTANCE": {
+   "path": "<source-results>/CIV_ACCEPTANCE.json",
+   "sha256": "870f5b43daf8fb32c89d9c93e6892ae48eaf4cc5ad4100a5fba0e67bc4586661"
+  },
+  "CIV_POOL_CONFIRM": {
+   "path": "<source-results>/CIV_POOL_CONFIRM.json",
+   "sha256": "70a7fb84af4d0e8407a00c3b8310dd4f14c5e0c8c11e168e959230d5df3337be"
+  }
+ },
+ "hypotheses": {
+  "H1": "A 批上 R 与 F_r 各自满足 (i) η≤0.5 (ii) strict≥0.85 (iii′) 单调 (iv) guard≥0.7 → 证书；任一不过 → 拒绝附操作数",
+  "H2": "R−U>0 且 F_r−F_u>0，文档级配对 bootstrap 95% 区间不含零（10,000 次，种子 20261206）",
+  "H3": "A 批 R 读数与 0.9654（选择集）、0.9703（复制池）之差各在 ±0.03 内（90% 区间判断）"
+ },
+ "seeds": {
+  "boot_arm_ci": [
+   1000,
+   2026
+  ],
+  "boot_h2_h3": 20261206
+ }
+}

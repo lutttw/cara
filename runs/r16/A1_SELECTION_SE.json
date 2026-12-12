@@ -1,0 +1,154 @@
+{
+ "record": "A1_SELECTION_SE",
+ "created": "2026-12-08 09:50:06",
+ "release_root_sha_verify_readings": "a08d540cf0b363f70db7e4db4cb67624b73958413721022b700521b36395dbb8",
+ "corpus": "selection set (data/CONCORD/civ_heldout.jsonl, 50 documents)",
+ "n_docs": 50,
+ "B": 2000,
+ "seed": 20261208,
+ "statistic": "entity-level strict set-F1, document-level mean over the four annotators (same functions as verify_readings.py); fused = mv_fused(rand_raw, tau=0.3)",
+ "bootstrap": "paired: one resample of document ids per draw, applied to all fourteen arms",
+ "arms": {
+  "d0": {
+   "printed_strict": 0.616,
+   "mean": 0.615948,
+   "se": 0.01022,
+   "lo95": 0.596041,
+   "hi95": 0.63591,
+   "margin_to_floor_085": -0.234,
+   "margin_over_se": -22.8962
+  },
+  "rand_raw": {
+   "printed_strict": 0.964,
+   "mean": 0.96387,
+   "se": 0.004955,
+   "lo95": 0.953962,
+   "hi95": 0.97314,
+   "margin_to_floor_085": 0.114,
+   "margin_over_se": 23.0059
+  },
+  "rand_rules": {
+   "printed_strict": 0.965,
+   "mean": 0.965338,
+   "se": 0.004812,
+   "lo95": 0.955786,
+   "hi95": 0.974393,
+   "margin_to_floor_085": 0.115,
+   "margin_over_se": 23.8989
+  },
+  "b6_raw": {
+   "printed_strict": 0.84,
+   "mean": 0.840669,
+   "se": 0.006757,
+   "lo95": 0.826721,
+   "hi95": 0.853696,
+   "margin_to_floor_085": -0.01,
+   "margin_over_se": -1.4799
+  },
+  "b6_rules": {
+   "printed_strict": 0.845,
+   "mean": 0.845001,
+   "se": 0.007126,
+   "lo95": 0.830276,
+   "hi95": 0.858833,
+   "margin_to_floor_085": -0.005,
+   "margin_over_se": -0.7017
+  },
+  "boot_raw": {
+   "printed_strict": 0.911,
+   "mean": 0.910884,
+   "se": 0.005947,
+   "lo95": 0.899058,
+   "hi95": 0.921966,
+   "margin_to_floor_085": 0.061,
+   "margin_over_se": 10.2581
+  },
+  "boot_rules": {
+   "printed_strict": 0.921,
+   "mean": 0.921087,
+   "se": 0.005542,
+   "lo95": 0.909857,
+   "hi95": 0.931288,
+   "margin_to_floor_085": 0.071,
+   "margin_over_se": 12.8124
+  },
+  "zo_raw": {
+   "printed_strict": 0.936,
+   "mean": 0.93594,
+   "se": 0.003309,
+   "lo95": 0.929626,
+   "hi95": 0.942343,
+   "margin_to_floor_085": 0.086,
+   "margin_over_se": 25.9908
+  },
+  "zo_rules": {
+   "printed_strict": 0.94,
+   "mean": 0.940402,
+   "se": 0.003373,
+   "lo95": 0.933902,
+   "hi95": 0.94704,
+   "margin_to_floor_085": 0.09,
+   "margin_over_se": 26.6788
+  },
+  "opro_raw": {
+   "printed_strict": 0.375,
+   "mean": 0.375255,
+   "se": 0.008017,
+   "lo95": 0.358819,
+   "hi95": 0.390196,
+   "margin_to_floor_085": -0.475,
+   "margin_over_se": -59.2521
+  },
+  "opro_rules": {
+   "printed_strict": 0.392,
+   "mean": 0.391674,
+   "se": 0.008148,
+   "lo95": 0.374849,
+   "hi95": 0.406223,
+   "margin_to_floor_085": -0.458,
+   "margin_over_se": -56.2114
+  },
+  "opro_rand_raw": {
+   "printed_strict": 0.022,
+   "mean": 0.022617,
+   "se": 0.006106,
+   "lo95": 0.011735,
+   "hi95": 0.035288,
+   "margin_to_floor_085": -0.828,
+   "margin_over_se": -135.5998
+  },
+  "opro_rand_rules": {
+   "printed_strict": 0.024,
+   "mean": 0.024334,
+   "se": 0.006463,
+   "lo95": 0.012793,
+   "hi95": 0.037485,
+   "margin_to_floor_085": -0.826,
+   "margin_over_se": -127.7968
+  },
+  "fused": {
+   "printed_strict": 0.983,
+   "mean": 0.983164,
+   "se": 0.004356,
+   "lo95": 0.974593,
+   "hi95": 0.991221,
+   "margin_to_floor_085": 0.133,
+   "margin_over_se": 30.5292
+  }
+ },
+ "selfcheck_all_reproduced": true,
+ "selfcheck_rule": "per arm: round(point-estimate mean, 4) == round(acceptance-record ii, 4); the arms[].mean field is the mean of the bootstrap distribution and deviates from the point estimate by ~SE/sqrt(B)",
+ "printed_digit_notes": [
+  {
+   "arm": "opro_rand_raw",
+   "computed_mean": 0.022535,
+   "record_ii": 0.0225,
+   "printed": 0.022,
+   "direct_rounding": 0.023,
+   "cause": "printed value equals round(record 4-decimal operand, 3) (double rounding); direct rounding of the unrounded mean differs by one in the last digit"
+  }
+ ],
+ "errata": [
+  "2026-12-09: the \"corpus\" label said \"240 documents\"; the bootstrap resamples the 50 selection-set documents (n_docs = 50). Label corrected in the release copy, together with the same label in a1_selection_se.py; no reading changed."
+ ]
+}

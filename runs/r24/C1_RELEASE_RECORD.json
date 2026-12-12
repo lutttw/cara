@@ -1,0 +1,11 @@
+{
+ "record": "C1_RELEASE_RECORD",
+ "file": "C1_PREREG.md",
+ "frozen_sha256": "568d372225beb149a544ab310a6e4244ac4ddc16f2b64e5a4b417fa924cea286",
+ "released_sha256": "4cb97832738fa9535dce444d249f687c090a52887565d78c1a94745321fe7773",
+ "substitution": "the interpreter path at the start of the formal-run command in Section 6 (a local user path) is replaced by `python` in the released copy; the frozen file is unchanged and its hash is the pre-registration pin",
+ "released_line": "python -I runs/r24/c1_cluster_se.py --sample heldout --out <实验目录>\\C1_CLUSTER_SE.json",
+ "pin_file": "C1_PREREG.sha256.frozen.txt",
+ "pin_note": "the pin file carries the hash of the frozen pre-registration and keeps the convention of runs/r16/E1_PREREG.sha256.frozen.txt; the released C1_PREREG.md is a copy with the one substitution above, so a plain .sha256 pin would not match it",
+ "script_c1_cluster_se.py": "released byte-identical to the frozen script (the record C1_CLUSTER_SE.json carries its hash)"
+}

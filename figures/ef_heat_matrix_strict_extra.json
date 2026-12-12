@@ -1,0 +1,33 @@
+{
+ "note": "Additional heat-map rows on the strict-match wrongness rule (2026-12-06): confident learning under a precision floor of 0.6 (CLF), the GLM-4.6 judge with the gold demonstrations at its precision-floor point (P19J), the gold-supervised classifier (GL, not label-free) and verbalised confidence (VC). Sources: R8-010/detector_181.json and R8-010/conf_detector_181.json. Per-vote stratum recall is not computed for these rows.",
+ "matrix": {
+  "CLF": {
+   "P": 0.6297,
+   "R": 0.8376,
+   "F1": 0.7189,
+   "shared": 0.4144,
+   "idio": 0.9181
+  },
+  "P19J": {
+   "P": 0.791,
+   "R": 0.8888,
+   "F1": 0.8371,
+   "shared": 0.6354,
+   "idio": 0.937
+  },
+  "GL": {
+   "P": 0.991,
+   "R": 0.9753,
+   "F1": 0.9831,
+   "shared": 1.0,
+   "idio": 0.9706
+  },
+  "VC": {
+   "P": 0.4231,
+   "R": 0.1553,
+   "F1": 0.2272,
+   "shared": 0.0552,
+   "idio": 0.1744
+  }
+ }
+}

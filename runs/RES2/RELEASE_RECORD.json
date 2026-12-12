@@ -1,0 +1,86 @@
+{
+ "note": "RES2: supervised (LoRA) live gate on the ChineseResume test split. The 324 MB adapter is not redistributed; res2_train.py reproduces it from data/resume_dev.jsonl (3 epochs, 87 steps). Scripts are released with path handling only (the frozen hashes in the authors INPUTS.sha256 refer to the originals; that hash file is not shipped here).",
+ "files": [
+  {
+   "file": "prereg.md",
+   "sha256_original": "99130c1a83ae7d02e8fcc44023594803edfd7623e02d8855e0fe3ceb6eaca2f0",
+   "sha256_released": "99130c1a83ae7d02e8fcc44023594803edfd7623e02d8855e0fe3ceb6eaca2f0",
+   "rewritten": false
+  },
+  {
+   "file": "prep_test.py",
+   "sha256_original": "60cf15e26cf52f17a986bdccf6521538899b232d5a7f2cc31feba208ebbb422b",
+   "sha256_released": "231988b5d29637c724770ad5655b89780cbd351264c598bcbad01bc9c57740dd",
+   "rewritten": true
+  },
+  {
+   "file": "res2_train.py",
+   "sha256_original": "3f2bc97657c4edadd043114727f5a0c059dec8b80f514558472cd74176687c31",
+   "sha256_released": "af68d81bfbad972a622d0dd013df78cbca405d5d0ec1a36cb6a8104b90262681",
+   "rewritten": true
+  },
+  {
+   "file": "res2_infer.py",
+   "sha256_original": "14cbc1ff0d4c1aeac30d9df2a50759be659d5196a76666b2eb08699b896d5479",
+   "sha256_released": "14cbc1ff0d4c1aeac30d9df2a50759be659d5196a76666b2eb08699b896d5479",
+   "rewritten": false
+  },
+  {
+   "file": "score_gate.py",
+   "sha256_original": "37deece58ecd29d0ae2df762f966585aaa1889a47222a26bfd961772551c5d1b",
+   "sha256_released": "37deece58ecd29d0ae2df762f966585aaa1889a47222a26bfd961772551c5d1b",
+   "rewritten": false
+  },
+  {
+   "file": "gate_selection.json",
+   "sha256_original": "304eeb38e474ad79ac4d4272d9dedd2f6156a92830e17fa22d2ae8aadac42a04",
+   "sha256_released": "304eeb38e474ad79ac4d4272d9dedd2f6156a92830e17fa22d2ae8aadac42a04",
+   "rewritten": false
+  },
+  {
+   "file": "test_docs.jsonl",
+   "sha256_original": "775bcd8f37fce2a1ba4640f9252b818da912ca7bfe9e93110cccfb876cd0f672",
+   "sha256_released": "775bcd8f37fce2a1ba4640f9252b818da912ca7bfe9e93110cccfb876cd0f672",
+   "rewritten": false
+  },
+  {
+   "file": "test_gold.jsonl",
+   "sha256_original": "db8d7bfdbb2011d6bd5be7a6f4b7c4f6141b39835ec8ef83fd9dbaab809168f3",
+   "sha256_released": "db8d7bfdbb2011d6bd5be7a6f4b7c4f6141b39835ec8ef83fd9dbaab809168f3",
+   "rewritten": false
+  },
+  {
+   "file": "test_annotations.jsonl",
+   "sha256_original": "a11b812c300f746dc2de8caeabc69be7f78d062ba076fd09ecf10aa49b71b7bf",
+   "sha256_released": "a11b812c300f746dc2de8caeabc69be7f78d062ba076fd09ecf10aa49b71b7bf",
+   "rewritten": false
+  },
+  {
+   "file": "RES2_TRAIN_LOG.json",
+   "sha256_original": "6f0ebb5182c2b39363dee271eb3cbb8bb5fa0d3ee0e8048a335f06d440c4c6be",
+   "sha256_released": "6f0ebb5182c2b39363dee271eb3cbb8bb5fa0d3ee0e8048a335f06d440c4c6be",
+   "rewritten": false
+  },
+  {
+   "file": "RES2_GATE_RESULT.json",
+   "sha256_original": "0d3906f743042873b448eea7d36f30f51e83b7be2bb1d167bba74deae8012847",
+   "sha256_released": "0d3906f743042873b448eea7d36f30f51e83b7be2bb1d167bba74deae8012847",
+   "rewritten": false
+  },
+  {
+   "file": "verdict.md",
+   "sha256_original": "d929699ba7aaf786aeca8666ad590333a397c43922668bf1d028568cd0f11b8f",
+   "sha256_released": "e47ed3317d31918b2f6272cb0d4ca7ec8a1c95c8609b2500d4aecb6dcb8b98ac",
+   "rewritten": true
+  },
+  {
+   "file": "train_console.log",
+   "sha256_original": "825a8a00fc97602b832f0971d279b976de6cbec932b4c2f35ebb441a6493e522",
+   "sha256_released": "993bb4875dec98129cb935fe48a8bdab61e1ea65a881b619f7266335027d3bc6",
+   "rewritten": true
+  }
+ ],
+ "prereg_sha256": "99130c1a83ae7d02e8fcc44023594803edfd7623e02d8855e0fe3ceb6eaca2f0",
+ "adapter_not_redistributed": "res2_ckpt/ (r=32 LoRA, 80.7 M trainable parameters)",
+ "data": "data/resume_dev.jsonl (463 dev documents); test_docs.jsonl/test_gold.jsonl are the gate sample"
+}

@@ -1,0 +1,16 @@
+CARA Acceptance Protocol — Frozen Conditions (2026-12-03, v2)
+================================================================
+Version: 2026-12-03 (corrected reissue; supersedes the 2026-12-01 final text, SHA-256 f925f4db6b79d33721f92bff9a9aaa5a6fc1df2850d3b0a8fa4765a3039a129d, whose condition (i) was a descriptive profile with acceptance authority left in by error and whose condition (iv) carried a superseded threshold)
+
+Condition (i): Residual ratio — total deviations after repair over before (the total-deviation ratio) <= 0.5
+Condition (ii): Accuracy floor — strict F1 on the audit references, per certified level >= 0.85
+Condition (iii'): Monotone repair — spurious and omitted Capability items do not increase from unrevised to revised
+Condition (iv): Degeneracy guard — Capability items output over gold Capability items >= 0.7
+Condition (v): Calibration gate — lower 95% bound (t distribution, k-1 degrees of freedom) of accuracy on a real-gold calibration sample of at least 20 documents >= 0.85
+
+The descriptive spurious-consensus profile (largest pairwise agreement, layer gap, direction share) has no acceptance authority.
+All five conditions must pass for a certificate to be issued.
+
+
+SHA-256: 7ae21c80f0b8e1e05f5f6bcec9d543a79692002191703a3c6a16f717a4279560
+Frozen: 2026-12-03

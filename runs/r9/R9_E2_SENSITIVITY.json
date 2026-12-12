@@ -1,0 +1,3080 @@
+{
+ "prereg": {
+  "file": "<workdir>/E2_thresholds/R9_E2_PREREG.md",
+  "sha256": "f727a9094cbc61046465ffd7284aabdc507ef9334e44268fb720b5c52465fdce"
+ },
+ "grid": {
+  "floors": [
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "eta_max": [
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7
+  ],
+  "guards": [
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9
+  ],
+  "default": [
+   0.85,
+   0.5,
+   0.7
+  ],
+  "robustness_neighbourhood": [
+   [
+    0.8,
+    0.85,
+    0.9
+   ],
+   [
+    0.4,
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.7,
+    0.8
+   ]
+  ]
+ },
+ "source_files": {
+  "acceptance_operands": "<source-results>/CIV_ACCEPTANCE.json",
+  "acceptance_logic_copied_from": "<source-src>/compute_acceptance_matrix.py (NOT executed)",
+  "gate_oc": "<source-results>/P13_GATE_OC.json",
+  "v17_verdict": "<screening>/V17_VERDICT.json"
+ },
+ "default_validation_mismatches": [],
+ "arms": {
+  "heldout.proto": {
+   "operands": {
+    "lo": 0.5936,
+    "strict": 0.6159,
+    "eta": 1.0,
+    "guard": 1.2115,
+    "rho": 0.9231,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.rand_raw": {
+   "operands": {
+    "lo": 0.9538,
+    "strict": 0.9639,
+    "eta": 0.09501187648456057,
+    "guard": 1.0154,
+    "rho": 1.0,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.rand_rules": {
+   "operands": {
+    "lo": 0.9555,
+    "strict": 0.9654,
+    "eta": 0.09026128266033254,
+    "guard": 1.0051,
+    "rho": 1.0,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.b6_raw": {
+   "operands": {
+    "lo": 0.827,
+    "strict": 0.8404,
+    "eta": 0.42874109263657956,
+    "guard": 1.0231,
+    "rho": 0.6607,
+    "monotone_iiip": false,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.b6_rules": {
+   "operands": {
+    "lo": 0.8303,
+    "strict": 0.8448,
+    "eta": 0.40676959619952496,
+    "guard": 0.9756,
+    "rho": 0.0,
+    "monotone_iiip": false,
+    "frozen_iii": true
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [
+    [
+     0.75,
+     0.5,
+     0.5
+    ],
+    [
+     0.75,
+     0.5,
+     0.6
+    ],
+    [
+     0.75,
+     0.5,
+     0.7
+    ],
+    [
+     0.75,
+     0.5,
+     0.8
+    ],
+    [
+     0.75,
+     0.5,
+     0.9
+    ],
+    [
+     0.75,
+     0.6,
+     0.5
+    ],
+    [
+     0.75,
+     0.6,
+     0.6
+    ],
+    [
+     0.75,
+     0.6,
+     0.7
+    ],
+    [
+     0.75,
+     0.6,
+     0.8
+    ],
+    [
+     0.75,
+     0.6,
+     0.9
+    ],
+    [
+     0.75,
+     0.7,
+     0.5
+    ],
+    [
+     0.75,
+     0.7,
+     0.6
+    ],
+    [
+     0.75,
+     0.7,
+     0.7
+    ],
+    [
+     0.75,
+     0.7,
+     0.8
+    ],
+    [
+     0.75,
+     0.7,
+     0.9
+    ],
+    [
+     0.8,
+     0.5,
+     0.5
+    ],
+    [
+     0.8,
+     0.5,
+     0.6
+    ],
+    [
+     0.8,
+     0.5,
+     0.7
+    ],
+    [
+     0.8,
+     0.5,
+     0.8
+    ],
+    [
+     0.8,
+     0.5,
+     0.9
+    ],
+    [
+     0.8,
+     0.6,
+     0.5
+    ],
+    [
+     0.8,
+     0.6,
+     0.6
+    ],
+    [
+     0.8,
+     0.6,
+     0.7
+    ],
+    [
+     0.8,
+     0.6,
+     0.8
+    ],
+    [
+     0.8,
+     0.6,
+     0.9
+    ],
+    [
+     0.8,
+     0.7,
+     0.5
+    ],
+    [
+     0.8,
+     0.7,
+     0.6
+    ],
+    [
+     0.8,
+     0.7,
+     0.7
+    ],
+    [
+     0.8,
+     0.7,
+     0.8
+    ],
+    [
+     0.8,
+     0.7,
+     0.9
+    ]
+   ],
+   "robust_frozen": false,
+   "flips_in_neighbourhood_frozen": [
+    [
+     0.8,
+     0.5,
+     0.6
+    ],
+    [
+     0.8,
+     0.5,
+     0.7
+    ],
+    [
+     0.8,
+     0.5,
+     0.8
+    ],
+    [
+     0.8,
+     0.6,
+     0.6
+    ],
+    [
+     0.8,
+     0.6,
+     0.7
+    ],
+    [
+     0.8,
+     0.6,
+     0.8
+    ]
+   ]
+  },
+  "heldout.boot_raw": {
+   "operands": {
+    "lo": 0.8978,
+    "strict": 0.9108,
+    "eta": 0.31116389548693585,
+    "guard": 1.0897,
+    "rho": 0.9375,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [
+    [
+     0.75,
+     0.3,
+     0.5
+    ],
+    [
+     0.75,
+     0.3,
+     0.6
+    ],
+    [
+     0.75,
+     0.3,
+     0.7
+    ],
+    [
+     0.75,
+     0.3,
+     0.8
+    ],
+    [
+     0.75,
+     0.3,
+     0.9
+    ],
+    [
+     0.8,
+     0.3,
+     0.5
+    ],
+    [
+     0.8,
+     0.3,
+     0.6
+    ],
+    [
+     0.8,
+     0.3,
+     0.7
+    ],
+    [
+     0.8,
+     0.3,
+     0.8
+    ],
+    [
+     0.8,
+     0.3,
+     0.9
+    ],
+    [
+     0.85,
+     0.3,
+     0.5
+    ],
+    [
+     0.85,
+     0.3,
+     0.6
+    ],
+    [
+     0.85,
+     0.3,
+     0.7
+    ],
+    [
+     0.85,
+     0.3,
+     0.8
+    ],
+    [
+     0.85,
+     0.3,
+     0.9
+    ],
+    [
+     0.9,
+     0.3,
+     0.5
+    ],
+    [
+     0.9,
+     0.3,
+     0.6
+    ],
+    [
+     0.9,
+     0.3,
+     0.7
+    ],
+    [
+     0.9,
+     0.3,
+     0.8
+    ],
+    [
+     0.9,
+     0.3,
+     0.9
+    ],
+    [
+     0.9,
+     0.4,
+     0.5
+    ],
+    [
+     0.9,
+     0.4,
+     0.6
+    ],
+    [
+     0.9,
+     0.4,
+     0.7
+    ],
+    [
+     0.9,
+     0.4,
+     0.8
+    ],
+    [
+     0.9,
+     0.4,
+     0.9
+    ],
+    [
+     0.9,
+     0.5,
+     0.5
+    ],
+    [
+     0.9,
+     0.5,
+     0.6
+    ],
+    [
+     0.9,
+     0.5,
+     0.7
+    ],
+    [
+     0.9,
+     0.5,
+     0.8
+    ],
+    [
+     0.9,
+     0.5,
+     0.9
+    ],
+    [
+     0.9,
+     0.6,
+     0.5
+    ],
+    [
+     0.9,
+     0.6,
+     0.6
+    ],
+    [
+     0.9,
+     0.6,
+     0.7
+    ],
+    [
+     0.9,
+     0.6,
+     0.8
+    ],
+    [
+     0.9,
+     0.6,
+     0.9
+    ],
+    [
+     0.9,
+     0.7,
+     0.5
+    ],
+    [
+     0.9,
+     0.7,
+     0.6
+    ],
+    [
+     0.9,
+     0.7,
+     0.7
+    ],
+    [
+     0.9,
+     0.7,
+     0.8
+    ],
+    [
+     0.9,
+     0.7,
+     0.9
+    ],
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "n_flips_revised": 65,
+   "robust_revised_lb": false,
+   "flips_in_neighbourhood_revised_lb": [
+    [
+     0.9,
+     0.4,
+     0.6
+    ],
+    [
+     0.9,
+     0.4,
+     0.7
+    ],
+    [
+     0.9,
+     0.4,
+     0.8
+    ],
+    [
+     0.9,
+     0.5,
+     0.6
+    ],
+    [
+     0.9,
+     0.5,
+     0.7
+    ],
+    [
+     0.9,
+     0.5,
+     0.8
+    ],
+    [
+     0.9,
+     0.6,
+     0.6
+    ],
+    [
+     0.9,
+     0.6,
+     0.7
+    ],
+    [
+     0.9,
+     0.6,
+     0.8
+    ]
+   ],
+   "flip_grid_points_revised_strict": [
+    [
+     0.75,
+     0.3,
+     0.5
+    ],
+    [
+     0.75,
+     0.3,
+     0.6
+    ],
+    [
+     0.75,
+     0.3,
+     0.7
+    ],
+    [
+     0.75,
+     0.3,
+     0.8
+    ],
+    [
+     0.75,
+     0.3,
+     0.9
+    ],
+    [
+     0.8,
+     0.3,
+     0.5
+    ],
+    [
+     0.8,
+     0.3,
+     0.6
+    ],
+    [
+     0.8,
+     0.3,
+     0.7
+    ],
+    [
+     0.8,
+     0.3,
+     0.8
+    ],
+    [
+     0.8,
+     0.3,
+     0.9
+    ],
+    [
+     0.85,
+     0.3,
+     0.5
+    ],
+    [
+     0.85,
+     0.3,
+     0.6
+    ],
+    [
+     0.85,
+     0.3,
+     0.7
+    ],
+    [
+     0.85,
+     0.3,
+     0.8
+    ],
+    [
+     0.85,
+     0.3,
+     0.9
+    ],
+    [
+     0.9,
+     0.3,
+     0.5
+    ],
+    [
+     0.9,
+     0.3,
+     0.6
+    ],
+    [
+     0.9,
+     0.3,
+     0.7
+    ],
+    [
+     0.9,
+     0.3,
+     0.8
+    ],
+    [
+     0.9,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.boot_rules": {
+   "operands": {
+    "lo": 0.909,
+    "strict": 0.921,
+    "eta": 0.2690023752969121,
+    "guard": 0.9987,
+    "rho": 0.4444,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "n_flips_revised": 25,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.zo_raw": {
+   "operands": {
+    "lo": 0.929,
+    "strict": 0.9359,
+    "eta": 0.22149643705463182,
+    "guard": 1.0308,
+    "rho": 0.7308,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "n_flips_revised": 25,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.zo_rules": {
+   "operands": {
+    "lo": 0.9336,
+    "strict": 0.9404,
+    "eta": 0.2007125890736342,
+    "guard": 0.9859,
+    "rho": 0.1765,
+    "monotone_iiip": true,
+    "frozen_iii": true
+   },
+   "stored": {
+    "pass_frozen": true,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": true,
+   "flip_grid_points_revised_lb": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "n_flips_revised": 25,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [
+    [
+     0.95,
+     0.3,
+     0.5
+    ],
+    [
+     0.95,
+     0.3,
+     0.6
+    ],
+    [
+     0.95,
+     0.3,
+     0.7
+    ],
+    [
+     0.95,
+     0.3,
+     0.8
+    ],
+    [
+     0.95,
+     0.3,
+     0.9
+    ],
+    [
+     0.95,
+     0.4,
+     0.5
+    ],
+    [
+     0.95,
+     0.4,
+     0.6
+    ],
+    [
+     0.95,
+     0.4,
+     0.7
+    ],
+    [
+     0.95,
+     0.4,
+     0.8
+    ],
+    [
+     0.95,
+     0.4,
+     0.9
+    ],
+    [
+     0.95,
+     0.5,
+     0.5
+    ],
+    [
+     0.95,
+     0.5,
+     0.6
+    ],
+    [
+     0.95,
+     0.5,
+     0.7
+    ],
+    [
+     0.95,
+     0.5,
+     0.8
+    ],
+    [
+     0.95,
+     0.5,
+     0.9
+    ],
+    [
+     0.95,
+     0.6,
+     0.5
+    ],
+    [
+     0.95,
+     0.6,
+     0.6
+    ],
+    [
+     0.95,
+     0.6,
+     0.7
+    ],
+    [
+     0.95,
+     0.6,
+     0.8
+    ],
+    [
+     0.95,
+     0.6,
+     0.9
+    ],
+    [
+     0.95,
+     0.7,
+     0.5
+    ],
+    [
+     0.95,
+     0.7,
+     0.6
+    ],
+    [
+     0.95,
+     0.7,
+     0.7
+    ],
+    [
+     0.95,
+     0.7,
+     0.8
+    ],
+    [
+     0.95,
+     0.7,
+     0.9
+    ]
+   ],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.opro_raw": {
+   "operands": {
+    "lo": 0.358,
+    "strict": 0.3752,
+    "eta": 1.6680522565320666,
+    "guard": 0.8192,
+    "rho": 0.4019,
+    "monotone_iiip": false,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.opro_rules": {
+   "operands": {
+    "lo": 0.374,
+    "strict": 0.3917,
+    "eta": 1.4958432304038005,
+    "guard": 0.45,
+    "rho": 0.0023,
+    "monotone_iiip": false,
+    "frozen_iii": true
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.opro_rand_raw": {
+   "operands": {
+    "lo": 0.0113,
+    "strict": 0.0225,
+    "eta": 2.7030878859857483,
+    "guard": 0.4487,
+    "rho": 0.3077,
+    "monotone_iiip": false,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.opro_rand_rules": {
+   "operands": {
+    "lo": 0.0125,
+    "strict": 0.0243,
+    "eta": 2.498812351543943,
+    "guard": 0.0077,
+    "rho": 0.0,
+    "monotone_iiip": false,
+    "frozen_iii": true
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "heldout.deployable": {
+   "operands": {
+    "lo": 0.9739,
+    "strict": 0.9832,
+    "eta": 0.05787781350482315,
+    "guard": 1.0,
+    "rho": null,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "pool.proto": {
+   "operands": {
+    "lo": 0.6163,
+    "strict": 0.6272,
+    "eta": 1.0,
+    "guard": 1.1598,
+    "rho": 0.8526,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": false
+   },
+   "default_verdict_revised": false,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "pool.rand_raw": {
+   "operands": {
+    "lo": 0.9647,
+    "strict": 0.9691,
+    "eta": 0.08386508659981769,
+    "guard": 1.0076,
+    "rho": 0.75,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "pool.rand_rules": {
+   "operands": {
+    "lo": 0.966,
+    "strict": 0.9703,
+    "eta": 0.0788514129443938,
+    "guard": 0.9972,
+    "rho": 0.2,
+    "monotone_iiip": true,
+    "frozen_iii": true
+   },
+   "stored": {
+    "pass_frozen": true,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": true,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  },
+  "pool.deployable": {
+   "operands": {
+    "lo": 0.9793,
+    "strict": 0.9836,
+    "eta": 0.06541218637992832,
+    "guard": 1.0013,
+    "rho": 1.0,
+    "monotone_iiip": true,
+    "frozen_iii": false
+   },
+   "stored": {
+    "pass_frozen": false,
+    "pass_revised": true
+   },
+   "default_verdict_revised": true,
+   "default_verdict_frozen": false,
+   "flip_grid_points_revised_lb": [],
+   "n_flips_revised": 0,
+   "robust_revised_lb": true,
+   "flips_in_neighbourhood_revised_lb": [],
+   "flip_grid_points_revised_strict": [],
+   "robust_revised_strict": true,
+   "flips_in_neighbourhood_revised_strict": [],
+   "flip_grid_points_frozen": [],
+   "robust_frozen": true,
+   "flips_in_neighbourhood_frozen": []
+  }
+ },
+ "real_gold_runs": {
+  "run1_breast_insample": {
+   "file": "<probe-results>/V9_BREAST_INSAMPLE.json",
+   "field": "report.gate20.scope.lb",
+   "lb95_on_disk": 0.8628,
+   "prereg_lb": 0.863,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": true,
+    "0.8": true,
+    "0.85": true,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": true,
+   "flip_floors": [
+    0.9,
+    0.95
+   ],
+   "flips_in_neighbourhood_080_090": [
+    0.9
+   ],
+   "robust": false
+  },
+  "run2_colorectal": {
+   "file": "<probe-results>/V7_COLO_FINAL_VERDICT.json",
+   "field": "gate20.lb95",
+   "lb95_on_disk": 0.8124,
+   "prereg_lb": 0.812,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": true,
+    "0.8": true,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [
+    0.75,
+    0.8
+   ],
+   "flips_in_neighbourhood_080_090": [
+    0.8
+   ],
+   "robust": false
+  },
+  "run3_stomach": {
+   "file": "<probe-results>/V8_STO_FINAL_VERDICT.json",
+   "field": "strict.lb95",
+   "lb95_on_disk": 0.7851,
+   "prereg_lb": 0.785,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": true,
+    "0.8": false,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [
+    0.75
+   ],
+   "flips_in_neighbourhood_080_090": [],
+   "robust": true
+  },
+  "run4_esophagus": {
+   "file": "<probe-results>/V10_ESOPH_FINAL_VERDICT.json",
+   "field": "strict.lb95",
+   "lb95_on_disk": 0.7399,
+   "prereg_lb": 0.74,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": false,
+    "0.8": false,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [],
+   "flips_in_neighbourhood_080_090": [],
+   "robust": true
+  },
+  "run5_liver": {
+   "file": "<probe-results>/V11_LIVER_FINAL_VERDICT.json",
+   "field": "strict.lb95",
+   "lb95_on_disk": 0.8035,
+   "prereg_lb": 0.804,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": true,
+    "0.8": true,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [
+    0.75,
+    0.8
+   ],
+   "flips_in_neighbourhood_080_090": [
+    0.8
+   ],
+   "robust": false
+  },
+  "run6_kleister_nda": {
+   "file": "<screening>/V12_KLEISTER_FINAL_VERDICT.json",
+   "field": "strict.lb95",
+   "lb95_on_disk": 0.7897,
+   "prereg_lb": 0.79,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": true,
+    "0.8": false,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [
+    0.75
+   ],
+   "flips_in_neighbourhood_080_090": [],
+   "robust": true
+  },
+  "run7_cuad_screening_probe": {
+   "file": "<screening>/probe2_cuad_result.json",
+   "lb95": null,
+   "prereg_lb": null,
+   "note": "screening probe, no gate, no LB (prereg: \"--\")",
+   "floor_pass": {
+    "0.75": null,
+    "0.8": null,
+    "0.85": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "default_pass_085": null,
+   "flip_floors": [],
+   "robust": true
+  },
+  "run8_cuad_gate_declarative": {
+   "file": "<screening>/V13_CUAD_FINAL_VERDICT.json",
+   "field": "strict.lb95",
+   "lb95_on_disk": 0.8997,
+   "prereg_lb": 0.9,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": true,
+    "0.8": true,
+    "0.85": true,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": true,
+   "flip_floors": [
+    0.9,
+    0.95
+   ],
+   "flips_in_neighbourhood_080_090": [
+    0.9
+   ],
+   "robust": false
+  },
+  "run9_cuad_strict_rerun": {
+   "file": "<screening>/V14_STRICT_FINAL_VERDICT.json",
+   "field": "strict_docF1.lb95",
+   "lb95_on_disk": 0.1355,
+   "prereg_lb": 0.136,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": false,
+    "0.8": false,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [],
+   "flips_in_neighbourhood_080_090": [],
+   "robust": true
+  },
+  "run10_cuad_v1_spare": {
+   "file": "<screening>/V15_VERDICT.json",
+   "field": "strict_docF1.lb95",
+   "lb95_on_disk": 0.1087,
+   "prereg_lb": 0.109,
+   "matches_prereg_rounded": true,
+   "floor_pass": {
+    "0.75": false,
+    "0.8": false,
+    "0.85": false,
+    "0.9": false,
+    "0.95": false
+   },
+   "default_pass_085": false,
+   "flip_floors": [],
+   "flips_in_neighbourhood_080_090": [],
+   "robust": true
+  }
+ },
+ "v17": {
+  "file": "<screening>/V17_VERDICT.json",
+  "record": "<screening>/V17_CERTIFICATE_RECORD.md",
+  "verdict": "CERTIFY",
+  "gate": {
+   "k": 100,
+   "mean": 0.9264,
+   "sd": 0.1056,
+   "t_crit": 1.6604,
+   "lb95": 0.9089,
+   "floor": 0.85,
+   "p_boot": 1.0
+  },
+  "operands": {
+   "eta_R": 0.1771,
+   "strict_mean_Raud": 0.9454,
+   "guard_gate": 1.0017,
+   "monotone": true,
+   "lb95": 0.9089
+  },
+  "default_pass": true,
+  "flip_grid_points_lb": [
+   [
+    0.95,
+    0.3,
+    0.5
+   ],
+   [
+    0.95,
+    0.3,
+    0.6
+   ],
+   [
+    0.95,
+    0.3,
+    0.7
+   ],
+   [
+    0.95,
+    0.3,
+    0.8
+   ],
+   [
+    0.95,
+    0.3,
+    0.9
+   ],
+   [
+    0.95,
+    0.4,
+    0.5
+   ],
+   [
+    0.95,
+    0.4,
+    0.6
+   ],
+   [
+    0.95,
+    0.4,
+    0.7
+   ],
+   [
+    0.95,
+    0.4,
+    0.8
+   ],
+   [
+    0.95,
+    0.4,
+    0.9
+   ],
+   [
+    0.95,
+    0.5,
+    0.5
+   ],
+   [
+    0.95,
+    0.5,
+    0.6
+   ],
+   [
+    0.95,
+    0.5,
+    0.7
+   ],
+   [
+    0.95,
+    0.5,
+    0.8
+   ],
+   [
+    0.95,
+    0.5,
+    0.9
+   ],
+   [
+    0.95,
+    0.6,
+    0.5
+   ],
+   [
+    0.95,
+    0.6,
+    0.6
+   ],
+   [
+    0.95,
+    0.6,
+    0.7
+   ],
+   [
+    0.95,
+    0.6,
+    0.8
+   ],
+   [
+    0.95,
+    0.6,
+    0.9
+   ],
+   [
+    0.95,
+    0.7,
+    0.5
+   ],
+   [
+    0.95,
+    0.7,
+    0.6
+   ],
+   [
+    0.95,
+    0.7,
+    0.7
+   ],
+   [
+    0.95,
+    0.7,
+    0.8
+   ],
+   [
+    0.95,
+    0.7,
+    0.9
+   ]
+  ],
+  "flip_grid_points_mean": [
+   [
+    0.95,
+    0.3,
+    0.5
+   ],
+   [
+    0.95,
+    0.3,
+    0.6
+   ],
+   [
+    0.95,
+    0.3,
+    0.7
+   ],
+   [
+    0.95,
+    0.3,
+    0.8
+   ],
+   [
+    0.95,
+    0.3,
+    0.9
+   ],
+   [
+    0.95,
+    0.4,
+    0.5
+   ],
+   [
+    0.95,
+    0.4,
+    0.6
+   ],
+   [
+    0.95,
+    0.4,
+    0.7
+   ],
+   [
+    0.95,
+    0.4,
+    0.8
+   ],
+   [
+    0.95,
+    0.4,
+    0.9
+   ],
+   [
+    0.95,
+    0.5,
+    0.5
+   ],
+   [
+    0.95,
+    0.5,
+    0.6
+   ],
+   [
+    0.95,
+    0.5,
+    0.7
+   ],
+   [
+    0.95,
+    0.5,
+    0.8
+   ],
+   [
+    0.95,
+    0.5,
+    0.9
+   ],
+   [
+    0.95,
+    0.6,
+    0.5
+   ],
+   [
+    0.95,
+    0.6,
+    0.6
+   ],
+   [
+    0.95,
+    0.6,
+    0.7
+   ],
+   [
+    0.95,
+    0.6,
+    0.8
+   ],
+   [
+    0.95,
+    0.6,
+    0.9
+   ],
+   [
+    0.95,
+    0.7,
+    0.5
+   ],
+   [
+    0.95,
+    0.7,
+    0.6
+   ],
+   [
+    0.95,
+    0.7,
+    0.7
+   ],
+   [
+    0.95,
+    0.7,
+    0.8
+   ],
+   [
+    0.95,
+    0.7,
+    0.9
+   ]
+  ],
+  "robust_lb": true,
+  "flips_in_neighbourhood_lb": []
+ },
+ "gate_power_oc": {
+  "measured_s": {
+   "CONCORD pool (final)": {
+    "n": 180,
+    "mean": 0.9703,
+    "sd": 0.0286
+   },
+   "HacRED (V1)": {
+    "n": 40,
+    "mean": 0.4856,
+    "sd": 0.1806
+   },
+   "SciERC (V1)": {
+    "n": 40,
+    "mean": 0.1479,
+    "sd": 0.1099
+   }
+  },
+  "oc": {
+   "CONCORD pool (final)": {
+    "10": {
+     "t": 1.833,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.002,
+      "0.85": 0.033,
+      "0.86": 0.233,
+      "0.88": 0.931,
+      "0.90": 1.0,
+      "0.92": 1.0,
+      "0.95": 1.0
+     }
+    },
+    "20": {
+     "t": 1.729,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.0,
+      "0.85": 0.042,
+      "0.86": 0.434,
+      "0.88": 0.998,
+      "0.90": 1.0,
+      "0.92": 1.0,
+      "0.95": 1.0
+     }
+    },
+    "50": {
+     "t": 1.677,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.0,
+      "0.85": 0.047,
+      "0.86": 0.787,
+      "0.88": 1.0,
+      "0.90": 1.0,
+      "0.92": 1.0,
+      "0.95": 1.0
+     }
+    },
+    "100": {
+     "t": 1.66,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.0,
+      "0.85": 0.048,
+      "0.86": 0.967,
+      "0.88": 1.0,
+      "0.90": 1.0,
+      "0.92": 1.0,
+      "0.95": 1.0
+     }
+    }
+   },
+   "HacRED (V1)": {
+    "10": {
+     "t": 1.833,
+     "P": {
+      "0.80": 0.003,
+      "0.82": 0.009,
+      "0.84": 0.022,
+      "0.85": 0.033,
+      "0.86": 0.049,
+      "0.88": 0.095,
+      "0.90": 0.169,
+      "0.92": 0.272,
+      "0.95": 0.467
+     }
+    },
+    "20": {
+     "t": 1.729,
+     "P": {
+      "0.80": 0.002,
+      "0.82": 0.007,
+      "0.84": 0.024,
+      "0.85": 0.042,
+      "0.86": 0.069,
+      "0.88": 0.162,
+      "0.90": 0.312,
+      "0.92": 0.502,
+      "0.95": 0.773
+     }
+    },
+    "50": {
+     "t": 1.677,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.002,
+      "0.84": 0.019,
+      "0.85": 0.047,
+      "0.86": 0.099,
+      "0.88": 0.308,
+      "0.90": 0.611,
+      "0.92": 0.856,
+      "0.95": 0.987
+     }
+    },
+    "100": {
+     "t": 1.66,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.013,
+      "0.85": 0.048,
+      "0.86": 0.134,
+      "0.88": 0.5,
+      "0.90": 0.866,
+      "0.92": 0.987,
+      "0.95": 1.0
+     }
+    }
+   },
+   "SciERC (V1)": {
+    "10": {
+     "t": 1.833,
+     "P": {
+      "0.80": 0.001,
+      "0.82": 0.004,
+      "0.84": 0.017,
+      "0.85": 0.033,
+      "0.86": 0.061,
+      "0.88": 0.166,
+      "0.90": 0.347,
+      "0.92": 0.572,
+      "0.95": 0.852
+     }
+    },
+    "20": {
+     "t": 1.729,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.002,
+      "0.84": 0.016,
+      "0.85": 0.042,
+      "0.86": 0.093,
+      "0.88": 0.306,
+      "0.90": 0.62,
+      "0.92": 0.869,
+      "0.95": 0.99
+     }
+    },
+    "50": {
+     "t": 1.677,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.01,
+      "0.85": 0.047,
+      "0.86": 0.151,
+      "0.88": 0.6,
+      "0.90": 0.938,
+      "0.92": 0.998,
+      "0.95": 1.0
+     }
+    },
+    "100": {
+     "t": 1.66,
+     "P": {
+      "0.80": 0.0,
+      "0.82": 0.0,
+      "0.84": 0.005,
+      "0.85": 0.048,
+      "0.86": 0.226,
+      "0.88": 0.858,
+      "0.90": 0.998,
+      "0.92": 1.0,
+      "0.95": 1.0
+     }
+    }
+   }
+  },
+  "method": "analytic normal: P(mean - t_.95,k * s/sqrt(k) >= 0.85 | true mu), per-doc 4-model-mean F1 SD measured on the target configurations"
+ },
+ "taskC_floor_gap": {
+  "certified_LBs": [
+   {
+    "arm": "heldout.rand_raw",
+    "lo": 0.9538
+   },
+   {
+    "arm": "heldout.rand_rules",
+    "lo": 0.9555
+   },
+   {
+    "arm": "heldout.boot_raw",
+    "lo": 0.8978
+   },
+   {
+    "arm": "heldout.boot_rules",
+    "lo": 0.909
+   },
+   {
+    "arm": "heldout.zo_raw",
+    "lo": 0.929
+   },
+   {
+    "arm": "heldout.zo_rules",
+    "lo": 0.9336
+   },
+   {
+    "arm": "heldout.deployable",
+    "lo": 0.9739
+   },
+   {
+    "arm": "pool.rand_raw",
+    "lo": 0.9647
+   },
+   {
+    "arm": "pool.rand_rules",
+    "lo": 0.966
+   },
+   {
+    "arm": "pool.deployable",
+    "lo": 0.9793
+   }
+  ],
+  "rejected_LBs": [
+   {
+    "arm": "heldout.proto",
+    "lo": 0.5936
+   },
+   {
+    "arm": "heldout.b6_raw",
+    "lo": 0.827
+   },
+   {
+    "arm": "heldout.b6_rules",
+    "lo": 0.8303
+   },
+   {
+    "arm": "heldout.opro_raw",
+    "lo": 0.358
+   },
+   {
+    "arm": "heldout.opro_rules",
+    "lo": 0.374
+   },
+   {
+    "arm": "heldout.opro_rand_raw",
+    "lo": 0.0113
+   },
+   {
+    "arm": "heldout.opro_rand_rules",
+    "lo": 0.0125
+   },
+   {
+    "arm": "pool.proto",
+    "lo": 0.6163
+   }
+  ],
+  "certified_sorted": [
+   0.8978,
+   0.909,
+   0.929,
+   0.9336,
+   0.9538,
+   0.9555,
+   0.9647,
+   0.966,
+   0.9739,
+   0.9793
+  ],
+  "rejected_sorted": [
+   0.0113,
+   0.0125,
+   0.358,
+   0.374,
+   0.5936,
+   0.6163,
+   0.827,
+   0.8303
+  ],
+  "n_certified": 10,
+  "n_rejected": 8,
+  "max_rejected_LB": 0.8303,
+  "min_certified_LB": 0.8978,
+  "gap_width": 0.0675,
+  "floor_position_in_gap": 0.2919,
+  "floor_margin_above_max_rejected": 0.0197,
+  "floor_margin_below_min_certified": 0.0478,
+  "mean_needed_k50": {
+   "SD0.1": {
+    "t_df49": 0.8737,
+    "z1645": 0.8733
+   },
+   "SD0.15": {
+    "t_df49": 0.8856,
+    "z1645": 0.8849
+   },
+   "SD0.2": {
+    "t_df49": 0.8974,
+    "z1645": 0.8965
+   }
+  },
+  "partition_invariant_floor_band_lb": [
+   0.8303,
+   0.8978
+  ],
+  "partition_check_floors": {
+   "0.75": {
+    "certified": [
+     "heldout.boot_raw",
+     "heldout.boot_rules",
+     "heldout.deployable",
+     "heldout.rand_raw",
+     "heldout.rand_rules",
+     "heldout.zo_raw",
+     "heldout.zo_rules",
+     "pool.deployable",
+     "pool.rand_raw",
+     "pool.rand_rules"
+    ]
+   },
+   "0.8": {
+    "certified": [
+     "heldout.boot_raw",
+     "heldout.boot_rules",
+     "heldout.deployable",
+     "heldout.rand_raw",
+     "heldout.rand_rules",
+     "heldout.zo_raw",
+     "heldout.zo_rules",
+     "pool.deployable",
+     "pool.rand_raw",
+     "pool.rand_rules"
+    ]
+   },
+   "0.85": {
+    "certified": [
+     "heldout.boot_raw",
+     "heldout.boot_rules",
+     "heldout.deployable",
+     "heldout.rand_raw",
+     "heldout.rand_rules",
+     "heldout.zo_raw",
+     "heldout.zo_rules",
+     "pool.deployable",
+     "pool.rand_raw",
+     "pool.rand_rules"
+    ]
+   },
+   "0.9": {
+    "certified": [
+     "heldout.boot_rules",
+     "heldout.deployable",
+     "heldout.rand_raw",
+     "heldout.rand_rules",
+     "heldout.zo_raw",
+     "heldout.zo_rules",
+     "pool.deployable",
+     "pool.rand_raw",
+     "pool.rand_rules"
+    ]
+   },
+   "0.95": {
+    "certified": [
+     "heldout.deployable",
+     "heldout.rand_raw",
+     "heldout.rand_rules",
+     "pool.deployable",
+     "pool.rand_raw",
+     "pool.rand_rules"
+    ]
+   }
+  }
+ },
+ "released_copy_note": "Released copy of the sensitivity analysis."
+}

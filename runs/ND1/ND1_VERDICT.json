@@ -1,0 +1,11 @@
+{
+ "run": "ND1",
+ "generated_at": "2026-12-09T21:34:09+08:00",
+ "dry_run": false,
+ "verdict": "CERTIFY",
+ "certificate_issued": true,
+ "selected_arm": "A2",
+ "floor": 0.75,
+ "why": "选定臂六条件全过",
+ "pipeline_hash_changed_since_freeze": true
+}

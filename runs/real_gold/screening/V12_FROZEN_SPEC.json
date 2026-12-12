@@ -1,0 +1,66 @@
+{
+ "frozen_at": "2026-12-02T23:02:05.013515",
+ "dataset": "kleister-nda train split",
+ "prereg": "V12_KLEISTER_PREREG.md",
+ "split": "v12_split.json",
+ "gate_rows": [
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253
+ ],
+ "toggle": "BASE (DATE_SIG_FALLBACK rejected: MINE no gain 0.56->0.56)",
+ "scope_fields": [
+  "jurisdiction",
+  "party",
+  "term"
+ ],
+ "scope_decision": {
+  "effective_date": "OUT (MINE 0.56 & VALIDATE 0.71, both <0.8: owner month-error train[15], unfindable train[9], signature-vs-prose train[3]/[16])",
+  "jurisdiction": "IN (1.00 & 1.00)",
+  "party": "IN (0.78 & 1.00 — not both <0.8)",
+  "term": "IN (0.89 & 0.60 — not both <0.8)"
+ },
+ "reference": {
+  "mine_mean": 0.8056,
+  "mine_per_field": {
+   "effective_date": 0.56,
+   "jurisdiction": 1.0,
+   "party": 0.78,
+   "term": 0.89
+  },
+  "validate_mean": 0.8889,
+  "validate_per_field": {
+   "effective_date": 0.71,
+   "jurisdiction": 1.0,
+   "party": 1.0,
+   "term": 0.6
+  }
+ },
+ "deviations": [
+  "canon_norm mechanical additions after MINE, before VALIDATE: \"&\"->AND, trailing title strip (M.D./Ph.D./Esq./Jr./Sr.) — MINE-derived, held on VALIDATE (party 1.00)",
+  "screening-phase full-train party-suffix histogram contact disclosed in PREREG §0; final map core targets DEV-22-derived"
+ ],
+ "sha256": {
+  "v12_rules.py": "3cf0a725499c0fbd4d6160de1489cdccce2b335b472927db9cb575cabde74ec3",
+  "v12_run.py": "eb4c2b0e8910f6bb1df0751acda76cc9d83890be7cb571d3dfe7646b6dae770a",
+  "v12_score.py": "068313301e6e5a758c1f16eed481a3002ebcf2510589bfcc8fa63dfce3d9d485",
+  "v12_split.json": "57223b605b5ddc2bd699db84268c28aa7000c82c506ae035a88b7e86a35f7a17"
+ }
+}

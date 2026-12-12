@@ -1,0 +1,5 @@
+2026-12-05T15:35:40 STRUCTURAL ACCESS split=testb purpose=seal (texts + sealed gold written; no human or model read any gold; integrity violations=0)
+2026-12-05T15:47:11 ACCESS split=gate purpose=blind-audit-gold (two judges of other lineages; predictions frozen; no scoring)
+2026-12-05T15:48:34 ACCESS split=gate purpose=blind-audit-gold (two judges of other lineages; predictions frozen; no scoring)
+2026-12-05T16:00:41 ACCESS split=gate purpose=FINAL SCORING (single access) final=['v16_ckpt_r32e6_ep5_gate.jsonl'] d0star=d0_JSON_gate.jsonl
+2026-12-06T10:33:50 ACCESS split=gate purpose=verification of released run-11 predictions against Table 9; no new gate (release prep E5: gold read = v17_gate_gold_SEALED.json via verify_run11.py --gold_json, single read, sha256 e0cc83b5... verified; released predictions v17_gate_predictions.jsonl scored; result: certified 0.9264 / SD 0.1056 / LB95 0.9089, unrepaired 0.5343, demonstration-only 0.4489 -> TABLE 9 REPRODUCED; no gate statistic issued from this access)

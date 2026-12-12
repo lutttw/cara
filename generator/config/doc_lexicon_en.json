@@ -1,0 +1,105 @@
+{
+  "_comment": "English lexicon for S-C v2.0 corpus (ESWA line). Independent artifact from the Chinese doc_lexicon.json: new seed, civilian domains, 14 domains x 100 docs, NOTA distractor design. Same 5-relation schema so the RAPL/episode pipeline carries over.",
+  "value_pools": {
+    "v_ms": [200, 300, 500, 800, 1000],
+    "v_s": [1, 2, 3, 5],
+    "v_s2": [2, 5, 10, 15],
+    "v_p": [85, 90, 92, 95, 98],
+    "v_m": [5, 10, 20, 50],
+    "v_n": [50, 100, 200, 500],
+    "v_n2": [500, 1000, 2000, 5000],
+    "v_h": [24, 72, 168, 240]
+  },
+  "env_conditions": [
+    "degraded network connectivity", "sustained peak load", "loss of primary power",
+    "adverse weather", "limited bandwidth", "reduced staffing", "partial sensor coverage",
+    "high data volume", "aging infrastructure", "extended operation hours"
+  ],
+  "event_conditions": [
+    "a primary system failure", "a sensor outage", "a network interruption",
+    "a sudden demand surge", "a security alert", "a communication link loss",
+    "an emergency call overflow", "a utility fluctuation"
+  ],
+  "domains": {
+    "emergency_response": {
+      "caps": ["multi-agency incident synchronization", "emergency call triage", "resource dispatch coordination", "casualty information management", "on-scene status tracking", "responder task assignment", "shelter capacity assessment", "alert escalation management", "incident timeline reconstruction", "mutual-aid request handling"],
+      "objs": ["incident reports", "caller records", "unit availability data", "scene imagery", "casualty manifests", "dispatch orders", "resource inventories", "weather advisories"],
+      "plats": ["the regional command console", "mobile incident units", "the dispatch center workstation", "field liaison terminals", "the backup coordination node"]
+    },
+    "fleet_management": {
+      "caps": ["vehicle route optimization", "fuel consumption monitoring", "driver assignment management", "maintenance schedule coordination", "real-time position tracking", "delivery window verification", "load compatibility checking", "route deviation alerting", "mileage audit management", "driver hours accounting"],
+      "objs": ["vehicle telemetry", "delivery manifests", "route plans", "fuel records", "driver rosters", "maintenance logs", "traffic feeds", "customer orders"],
+      "plats": ["the fleet operations console", "onboard telematics units", "the depot scheduling server", "driver mobile terminals", "the logistics data hub"]
+    },
+    "power_grid_monitoring": {
+      "caps": ["feeder load balancing", "outage detection and localization", "voltage stability supervision", "switching order management", "demand forecast reconciliation", "meter anomaly screening", "reserve capacity assessment", "restoration sequencing", "condition-based maintenance planning", "interconnection compliance checking"],
+      "objs": ["feeder measurements", "switching orders", "outage tickets", "meter readings", "weather alerts", "load forecasts", "asset records", "protection settings"],
+      "plats": ["the grid control center console", "substation remote terminals", "the field crew dispatch tablet", "the historian server", "regional operations mirrors"]
+    },
+    "telemedicine_support": {
+      "caps": ["patient queue prioritization", "remote consultation routing", "vital sign trend monitoring", "consultation record management", "medication interaction screening", "referral pathway coordination", "device readiness verification", "consultation quality auditing", "symptom intake structuring", "follow-up scheduling"],
+      "objs": ["patient vitals", "consultation records", "referral requests", "device status feeds", "medication lists", "triage questionnaires", "lab results", "appointment calendars"],
+      "plats": ["the telemedicine coordination console", "clinic gateway terminals", "patient home devices", "the regional health data hub", "on-call physician tablets"]
+    },
+    "network_operations": {
+      "caps": ["link failure rerouting", "bandwidth allocation management", "intrusion alert triage", "configuration drift detection", "capacity planning support", "service level verification", "change window coordination", "device firmware accounting", "traffic anomaly screening", "backup path validation"],
+      "objs": ["link utilization data", "device configurations", "intrusion alerts", "change tickets", "traffic captures", "service catalogs", "firmware inventories", "topology maps"],
+      "plats": ["the network operations console", "regional aggregation routers", "the configuration archive server", "field engineer tablets", "the out-of-band management node"]
+    },
+    "traffic_management": {
+      "caps": ["signal timing coordination", "congestion pattern detection", "incident response routing", "transit priority management", "parking guidance coordination", "workzone impact assessment", "pedestrian flow monitoring", "adaptive corridor control", "event traffic planning", "violation record processing"],
+      "objs": ["signal phase data", "detector counts", "incident reports", "transit schedules", "camera feeds", "roadwork permits", "event calendars", "violation records"],
+      "plats": ["the traffic management center console", "roadside controller cabinets", "the transit priority server", "field technician terminals", "the regional data exchange node"]
+    },
+    "environmental_monitoring": {
+      "caps": ["air quality index tracking", "pollution source attribution", "sensor calibration scheduling", "exceedance alert management", "station coverage assessment", "time series reconciliation", "sampling route planning", "report generation coordination", "multi-sensor data fusion", "regulatory submission checking"],
+      "objs": ["sensor readings", "calibration certificates", "exceedance alerts", "station metadata", "meteorological feeds", "sampling schedules", "lab analyses", "regulatory forms"],
+      "plats": ["the environmental ops console", "field sensor gateways", "the mobile lab unit", "analyst workstations", "the archive and reporting server"]
+    },
+    "supply_chain_coordination": {
+      "caps": ["order promising coordination", "supplier risk screening", "inventory rebalancing", "shipment exception handling", "lead time monitoring", "demand signal reconciliation", "supplier certification tracking", "container routing management", "shortage escalation management", "audit trail maintenance"],
+      "objs": ["purchase orders", "shipment manifests", "inventory snapshots", "supplier scorecards", "demand forecasts", "customs documents", "risk notices", "contract terms"],
+      "plats": ["the supply chain console", "warehouse handheld terminals", "the supplier portal gateway", "logistics partner nodes", "the planning server"]
+    },
+    "public_safety_comms": {
+      "caps": ["talkgroup assignment management", "radio coverage assessment", "priority call handling", "mutual aid channel coordination", "encryption key accounting", "dispatch recording management", "coverage gap detection", "roaming configuration checking", "emergency activation coordination", "interoperability testing support"],
+      "objs": ["talkgroup plans", "radio registrations", "priority call logs", "coverage surveys", "key rotation schedules", "dispatch recordings", "interop test reports", "site inventories"],
+      "plats": ["the communications center console", "portable field radios", "the key management facility", "tower site controllers", "the interoperability gateway"]
+    },
+    "remote_sensing_analysis": {
+      "caps": ["change detection screening", "target signature matching", "tasking plan coordination", "imagery quality screening", "annotation record management", "multi-sensor registration", "mosaic assembly management", "ground truth reconciliation", "alert validation workflow", "product delivery tracking"],
+      "objs": ["satellite imagery", "tasking requests", "annotation records", "quality reports", "reference maps", "alert notices", "product orders", "sensor calendars"],
+      "plats": ["the analysis center console", "receiving station feeds", "the annotation workstation", "field validation kits", "the product delivery server"]
+    },
+    "facility_management": {
+      "caps": ["work order dispatching", "energy consumption monitoring", "access control administration", "space utilization tracking", "preventive maintenance planning", "contractor certification checking", "incident report handling", "asset lifecycle accounting", "comfort setpoint management", "evacuation drill coordination"],
+      "objs": ["work orders", "meter readings", "access logs", "floor plans", "maintenance contracts", "incident reports", "asset registries", "inspection checklists"],
+      "plats": ["the facility operations console", "building automation controllers", "guard tour handhelds", "the contractor portal gateway", "the energy management server"]
+    },
+    "water_resource_control": {
+      "caps": ["reservoir release scheduling", "flood warning coordination", "pump station supervision", "water quality screening", "irrigation quota management", "leak detection support", "drought response planning", "sensor network accounting", "allocation compliance checking", "maintenance window coordination"],
+      "objs": ["gauge readings", "release schedules", "quality samples", "rain forecasts", "pump status feeds", "allocation permits", "leak reports", "maintenance logs"],
+      "plats": ["the basin control console", "remote pump station controllers", "field sampling kits", "the forecasting server", "duty operator terminals"]
+    },
+    "railway_operations": {
+      "caps": ["train path allocation", "rolling stock rotation planning", "track access coordination", "delay attribution management", "crew schedule checking", "signal asset monitoring", "platform assignment management", "maintenance possession planning", "passenger information coordination", "incident log processing"],
+      "objs": ["timetables", "train position feeds", "track access requests", "crew rosters", "signal asset logs", "delay records", "possession notices", "passenger counts"],
+      "plats": ["the traffic control console", "depot planning terminals", "trackside monitoring units", "crew room displays", "the asset management server"]
+    },
+    "airport_ground_ops": {
+      "caps": ["stand allocation management", "turnaround progress tracking", "ground vehicle routing", "baggage flow coordination", "delay cause accounting", "deicing resource scheduling", "gate change coordination", "ramp safety monitoring", "crew transport planning", "slot compliance checking"],
+      "objs": ["flight schedules", "stand assignments", "turnaround checklists", "vehicle position feeds", "delay records", "weather advisories", "baggage scans", "slot allocations"],
+      "plats": ["the apron control console", "ramp supervisor tablets", "ground vehicle trackers", "the gate assignment server", "deicing dispatch terminals"]
+    }
+  },
+  "distractor_templates": [
+    "The {x} shall comply with the applicable procurement framework.",
+    "Documentation related to {x} shall be maintained for audit purposes.",
+    "A maintenance log associated with the {x} shall be retained for at least 36 months.",
+    "Reference materials concerning {x} are available from the program office upon request.",
+    "The interface style guide applies to all consoles associated with the {x}.",
+    "Periodic reviews of {x} shall follow the standing quality assurance procedure.",
+    "Training curricula for personnel assigned to the {x} shall follow the standard syllabus.",
+    "The labeling convention for {x} shall remain consistent across releases."
+  ]
+}

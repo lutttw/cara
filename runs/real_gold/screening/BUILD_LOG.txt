@@ -1,0 +1,12 @@
+r10_run11_release build 2026-12-06
+OK  arm=certified file=v17_pred\v16_ckpt_r32e6_ep5_gate.jsonl sha256=616150ae6eaa8a8655189e6ec7d233c9998b31b5d7e182f02c4ef656786dcdf6 protocol=E
+OK  arm=unrepaired_d0_star file=v17_pred\d0_JSON_gate.jsonl sha256=9ac0175bfb171ddfe4ff44abdd6bdc31f0e01fad2d71174ddc8efb8f875ba372 protocol=JSON
+OK  arm=demo_repair_r1 file=v17_pred\r1_gate.jsonl sha256=4fb5db3e8f0a86ae652162befb48a9b7cdd8d6f42bc32d6ede56f1a97307dc73 protocol=E
+OK  gate texts file V17_gate_texts.jsonl sha256=03ff25231e49bbcde725d222a8081a61b433af1b34cd441ccf8538426a2e0232
+OK  split source V17_gate_split.json sha256=c5d5eeb592352811ffe1326f79c3b11df9f05e20389c989b5910c26281f9c1bb rule=eng.testb articles sorted by sha256(text), first 100 = gate
+    raw_testb_sha256=0632f32c090ef31c223135b7fee3187a7cf8e65c4015c7866bb7783428cdd9a6
+PARSED arm=certified: docs=100 entities=1754 parse_bad=1 length_capped=0 max_entity_chars=48 max_entity_words=6
+PARSED arm=unrepaired_d0_star: docs=100 entities=1643 parse_bad=3 length_capped=3 max_entity_chars=47 max_entity_words=7
+PARSED arm=demo_repair_r1: docs=100 entities=1468 parse_bad=1 length_capped=2 max_entity_chars=48 max_entity_words=7
+WROTE v17_gate_predictions.jsonl records=300 sha256=69caff52c3cec89c93ecc9bbde8d44f10b349e4c11a2f2796e3d97aebafec9af
+WROTE V17_GATE_SPLIT_RELEASE.json sha256=69651755d7eb94db7a38843f580cf7b4c7bc5a65ecfc91c160288b385629320e

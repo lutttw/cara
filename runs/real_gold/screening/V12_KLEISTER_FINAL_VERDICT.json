@@ -1,0 +1,259 @@
+{
+ "toggle": "BASE",
+ "scope": [
+  "jurisdiction",
+  "party",
+  "term"
+ ],
+ "strict": {
+  "k": 20,
+  "mean": 0.8668,
+  "sd": 0.1994,
+  "lb95": 0.7897,
+  "pass": false,
+  "p_boot": 0.14
+ },
+ "per_doc_scope": {
+  "234": 1,
+  "235": 0.667,
+  "236": 0.667,
+  "237": 0.667,
+  "238": 1,
+  "239": 1,
+  "240": 1,
+  "241": 0.667,
+  "242": 1,
+  "243": 1,
+  "244": 1,
+  "245": 1,
+  "246": 0.667,
+  "247": 1,
+  "248": 0.333,
+  "249": 0.667,
+  "250": 1,
+  "251": 1,
+  "252": 1,
+  "253": 1
+ },
+ "per_doc_full": {
+  "234": 1,
+  "235": 0.75,
+  "236": 0.75,
+  "237": 0.75,
+  "238": 1,
+  "239": 1,
+  "240": 1,
+  "241": 0.75,
+  "242": 0.75,
+  "243": 1,
+  "244": 1,
+  "245": 0.75,
+  "246": 0.75,
+  "247": 1,
+  "248": 0.5,
+  "249": 0.75,
+  "250": 1,
+  "251": 1,
+  "252": 1,
+  "253": 0.75
+ },
+ "per_field": {
+  "effective_date": 0.85,
+  "jurisdiction": 0.9,
+  "party": 0.8,
+  "term": 0.9
+ },
+ "errors": [
+  {
+   "row": 235,
+   "key": "term",
+   "gold": [
+    "5_YEARS"
+   ],
+   "pred": []
+  },
+  {
+   "row": 236,
+   "key": "party",
+   "gold": [
+    "INTERCLICK_INC.",
+    "YAHOO!"
+   ],
+   "pred": [
+    "INTERCLICK_INC.",
+    "YAHOO!_INC."
+   ]
+  },
+  {
+   "row": 237,
+   "key": "jurisdiction",
+   "gold": [
+    "CALIFORNIA"
+   ],
+   "pred": []
+  },
+  {
+   "row": 241,
+   "key": "party",
+   "gold": [
+    "ARC_COMMUNICATION_INC.",
+    "BELCAN_CORPORATION"
+   ],
+   "pred": [
+    "ARC_COMMUNICATIONS_INC.",
+    "BELCAN_CORPORATION"
+   ]
+  },
+  {
+   "row": 242,
+   "key": "effective_date",
+   "gold": [],
+   "pred": [
+    "2011-03-21"
+   ]
+  },
+  {
+   "row": 245,
+   "key": "effective_date",
+   "gold": [
+    "2007-06-29"
+   ],
+   "pred": [
+    "2007-07-02"
+   ]
+  },
+  {
+   "row": 246,
+   "key": "jurisdiction",
+   "gold": [
+    "NEW_YORK"
+   ],
+   "pred": [
+    "NEW_YORK_USA"
+   ]
+  },
+  {
+   "row": 248,
+   "key": "party",
+   "gold": [
+    "GILEAD_SCIENCES_INC.",
+    "MYOGEN"
+   ],
+   "pred": [
+    "GILEAD_SCIENCES_INC.",
+    "MYOGEN_INC."
+   ]
+  },
+  {
+   "row": 248,
+   "key": "term",
+   "gold": [
+    "5_YEARS"
+   ],
+   "pred": []
+  },
+  {
+   "row": 249,
+   "key": "party",
+   "gold": [
+    "CLIFTON_E._TUFTS",
+    "COMMUNITY_BANK_CORPORATION_OF_AMERICA"
+   ],
+   "pred": [
+    "CLIFTON_E._TUFTS",
+    "FIRST_COMMUNITY_BANK_CORPORATION_OF_AMERICA",
+    "FIRST_COMMUNITY_BANK_OF_AMERICA"
+   ]
+  },
+  {
+   "row": 253,
+   "key": "effective_date",
+   "gold": [],
+   "pred": [
+    "2007-01-10"
+   ]
+  }
+ ],
+ "verdict_strict": "REJECT",
+ "filtered": {
+  "k": 20,
+  "mean": 0.8917,
+  "sd": 0.2043,
+  "lb95": 0.8127,
+  "pass": false,
+  "p_boot": 0.279,
+  "excluded_units": 5
+ },
+ "verdict_filtered": "REJECT",
+ "error_ledger": {
+  "rule": "post-verdict classification of 9 in-scope errors (8 units + 1 out-of-scope note); owner = gold not derivable from printed evidence or same-doc-two-conventions; model = reading/vote/convention gap",
+  "owner_side": {
+   "gold_not_in_text_lucky_model_inference_match": [
+    [
+     "row237",
+     "jurisdiction California nowhere in text; model empty (evidence-correct) — audit CONTRA"
+    ],
+    [
+     "row240",
+     "jurisdiction Florida nowhere in text; model FLORIDA x3 samples by world-knowledge inference MATCHING gold"
+    ],
+    [
+     "row249",
+     "jurisdiction Florida nowhere in text; model FLORIDA x3 samples MATCHING gold"
+    ],
+    [
+     "row243",
+     "term 2_years with zero durations printed; model 2_YEARS x3 samples MATCHING gold"
+    ]
+   ],
+   "same_doc_two_canonical_conventions": [
+    [
+     "row236",
+     "gold YAHOO! bare but INTERCLICK_INC. keeps suffix; printed Yahoo! Inc."
+    ],
+    [
+     "row248",
+     "gold MYOGEN bare but GILEAD_SCIENCES_INC. keeps suffix"
+    ],
+    [
+     "row249",
+     "gold drops leading First: COMMUNITY_BANK_CORPORATION_OF_AMERICA vs printed First Community Bank Corporation of America"
+    ],
+    [
+     "row241",
+     "gold Arc_Communication singular vs printed ARC COMMUNICATIONS, INC. (audit-flagged)"
+    ]
+   ],
+   "n": 7
+  },
+  "model_side": {
+   "rule_conflict": [
+    [
+     "row235",
+     "gold 5_YEARS = post-termination exercisability period; RULES correctly exclude post-termination periods; gold convention differs"
+    ]
+   ],
+   "convention_gap": [
+    [
+     "row246",
+     "pred NEW_YORK_USA vs gold NEW_YORK; text \"laws of New York, US\" — trailing country token not stripped (rule not in MINE)"
+    ]
+   ],
+   "vote_loss": [
+    [
+     "row248",
+     "s2 found \"expire five (5) years\"; s0/s1 empty; majority vote kept empty"
+    ]
+   ],
+   "n": 3
+  },
+  "out_of_scope_note": "date errors row242/253 (decoy overfill, gold empty) outside certified scope — contracted field",
+  "counterfactual_post_hoc": {
+   "owner_7_fixed": "approx mean 0.95, LB approx 0.90 (WOULD PASS — but 4 of 7 are model-lottery-WINS that would also flip back; true owner-bound is ~LB 0.87-0.90)",
+   "model_3_fixed": "approx mean 0.917, LB approx 0.85 borderline",
+   "note": "post-hoc, NOT a certificate"
+  },
+  "headline": "SIXTH pre-registered rejection on real gold; highest gate mean of all six (0.8668) but highest SD (0.199) from 2-3-key granularity; failure mode shifted from owner noise (pathology) to canonicalization lottery inside certified scope + granularity variance + vote losses; phenomenon documented: GLM world-knowledge inference reproduced owner-inferred gold on 4 units (Florida x2, 2_years) — model priors align with annotator priors."
+ },
+ "headline": "REJECT. Certified scope {jurisdiction, party, term}, k=20: mean 0.8668 SD 0.1994 LB95 0.7897; filtered (5 audit units) 0.8917 / LB 0.8127. Sixth pre-registered rejection; cleanest dataset, most converged recipe, closest approach."
+}

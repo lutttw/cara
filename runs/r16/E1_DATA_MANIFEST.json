@@ -1,0 +1,24 @@
+{
+ "created": "2026-12-08 09:41:49",
+ "inputs_sha256": {
+  "train.json": "04970819bd215fce8c60b3a64fccca15388b49eab2010bdc5f6d322b463568c3",
+  "dev.json": "61f21b224129e580a654b036ee6fffeeb1a0311f1009a38ea931c13612db040e",
+  "test.json": "7424da64e6214a90e39b09e47a74b3ded57dde86b4a7f848b3625d2c8ecdfbe1",
+  "docs_scierc_mixed.jsonl": "854d9f55c5984e1156e0f35665fd7749e3cb9aba35dc47aa101cb3b6cdf81a9c",
+  "g_scierc_b0.md": "9229a6f2fdf52a856f87289264b09f81f8b3e23ad5cd134da53d6167569197da"
+ },
+ "outputs_sha256": {
+  "e1_train.jsonl": "917ed34dc5da9a1a78ea3b0261deeeb7ec7f942d0f20d1c1c21c3811b472f108",
+  "e1_gate_split.json": "f9b3ebba41941cfb6ebc60ba02083f8313bebd534ab1d25e24ed4a93b6309125",
+  "e1_refs.jsonl": "40e733028c6e74e42f43f7b39f27d7f7b17b3cee1763509292368aea8519b1f7",
+  "guideline_b0.md": "9229a6f2fdf52a856f87289264b09f81f8b3e23ad5cd134da53d6167569197da"
+ },
+ "counts": {
+  "train": 350,
+  "dev": 50,
+  "test": 100,
+  "train_gold_entity_lines": 1341,
+  "refs": 20,
+  "gate": 20
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "files": {
+  "control": "<source-results>/civ_heldout_d0.jsonl",
+  "control_sha256": "55bdc133a446c143344fba321b39046194f348ef78ba9b01c685e0a3c4bf25b8",
+  "arm": "<source-results>/civ_heldout_d0_t1800.jsonl",
+  "arm_sha256": "5189c29422b68eecd763cae01cd8a73beda8bc9440bf66f70df57e952fc175b6",
+  "arm_rows": 200,
+  "arm_cap": 1800,
+  "control_cap": 900
+ },
+ "strict": {
+  "control": 0.6158959484837748,
+  "arm": 0.6158548893250686,
+  "delta": -4.1059158706224785e-05,
+  "per_annotator_control": {
+   "falcon3-7b": 0.4972119925000461,
+   "llama3.1-8b": 0.5956906926404468,
+   "qwen2.5-7b": 0.5809138446247726,
+   "qwen3-8b": 0.7897672641698337
+  },
+  "per_annotator_arm": {
+   "falcon3-7b": 0.49743991272796634,
+   "llama3.1-8b": 0.5952985357777018,
+   "qwen2.5-7b": 0.5809138446247726,
+   "qwen3-8b": 0.7897672641698337
+  }
+ },
+ "truncated": {
+  "control": 19,
+  "arm": 13,
+  "per_annotator_control": {
+   "qwen2.5-7b": 1,
+   "falcon3-7b": 10,
+   "llama3.1-8b": 7,
+   "qwen3-8b": 1
+  },
+  "per_annotator_arm": {
+   "qwen2.5-7b": 1,
+   "falcon3-7b": 6,
+   "llama3.1-8b": 5,
+   "qwen3-8b": 1
+  },
+  "formerly_truncated_now_finished": 6,
+  "formerly_truncated_still_cut": [
+   [
+    "qwen2.5-7b",
+    "CIV-应急救援指挥-007"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-应急救援指挥-007"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-013"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-电信网络运维-012"
+   ],
+   [
+    "qwen3-8b",
+    "CIV-轨道交通调度-006"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-轨道交通调度-006"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-014"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-017"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-013"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-高速公路运营-010"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-民航航班保障-004"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-轨道交通调度-011"
+   ]
+  ],
+  "new_arm_truncated": [
+   [
+    "qwen2.5-7b",
+    "CIV-应急救援指挥-007"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-应急救援指挥-007"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-013"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-电信网络运维-012"
+   ],
+   [
+    "qwen3-8b",
+    "CIV-轨道交通调度-006"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-轨道交通调度-006"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-014"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-017"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-013"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-高速公路运营-010"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-民航航班保障-004"
+   ],
+   [
+    "falcon3-7b",
+    "CIV-轨道交通调度-011"
+   ]
+  ]
+ },
+ "deviations": {
+  "control": {
+   "spur": 410,
+   "bd": 737,
+   "miss": 537
+  },
+  "arm": {
+   "spur": 411,
+   "bd": 736,
+   "miss": 538
+  },
+  "on_truncated_control": {
+   "spur": 47,
+   "bd": 104,
+   "miss": 81
+  },
+  "on_truncated_arm": {
+   "spur": 37,
+   "bd": 64,
+   "miss": 64
+  },
+  "omissions_on_the_19_control": 81,
+  "omissions_on_the_19_arm": 82
+ },
+ "parse_ok": {
+  "control": 200,
+  "arm": 200
+ },
+ "n_out": {
+  "control_mean": 524.81,
+  "arm_mean": 587.02,
+  "control_max": 900,
+  "arm_max": 1800
+ },
+ "reproduction": {
+  "untruncated_identical": 181,
+  "untruncated_differ": 0,
+  "differ_keys": []
+ },
+ "paired_descriptive": {
+  "doc_mean_control": 0.6158959484837748,
+  "doc_mean_arm": 0.6158548893250686,
+  "lo": -0.0002941176470588225,
+  "hi": 0.00017094017094016812,
+  "mean": -4.1059158706218124e-05,
+  "changed_docs": 2
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "generated_note": "V15 frozen spec (review-7 E4a/E4b). Predictions may start only after this file exists.",
+ "files": {
+  "V15_PREREG.md": "94eddfbe5f24ebc91ee740001f52f9d5d322cb6f3feed00b6b1cc2293480de0c",
+  "v15_split.json": "1a8649f84f3e33e2e59ebba0446568529225fb4090d7e94743596199d6fc222c",
+  "v15_run.py": "65b5db080d8ab4804470befcf063b6b3aa7f6fcbeee817a70a3615f4f9c3a3a8",
+  "v15_score.py": "5381dd1283da56343910220b95457cbb31b32d6004bb5eb60c14ae1609e3d175",
+  "v15_audit.py": "fa758aec9ab7a523ef8b10c3543edbcda171820a18aeb0681746cde1bb6b706b",
+  "v15_watchdog.sh": "870d1883023ef781f22d5afafd2e3e4b2e3b9569aa0b1ba6eefd36e6b054a259",
+  "v15_chain.sh": "14dde60b9ada6143cdd536573a222f4a29dd15f4e451e7213c526e7717ac5c37"
+ }
+}

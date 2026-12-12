@@ -1,0 +1,72 @@
+{
+ "experiment": "G1_anchor_injection",
+ "built_at": "2026-12-07 10:40:31",
+ "seed": 20261209,
+ "n_items": 296,
+ "arms": {
+  "A_intact_gold": 120,
+  "B_control": 56,
+  "C_injected": {
+   "D1": 40,
+   "D2": 40,
+   "D3": 40
+  }
+ },
+ "rules_by_defect": {
+  "D1/type_swap": 40,
+  "D2/extend_left": 26,
+  "D2/extend_right": 12,
+  "D2/truncate_left": 1,
+  "D2/truncate_right": 1,
+  "D3/spurious_span": 40
+ },
+ "D1_swaps": {
+  "Platform->Capability": 4,
+  "Platform->Metric": 6,
+  "Domain->Metric": 5,
+  "Condition->Capability": 2,
+  "Capability->Object": 1,
+  "Metric->Domain": 3,
+  "Capability->Condition": 1,
+  "Condition->Metric": 1,
+  "Capability->System": 1,
+  "Metric->System": 1,
+  "Metric->Platform": 2,
+  "Metric->Condition": 1,
+  "Metric->Object": 3,
+  "Domain->Capability": 2,
+  "Object->Capability": 4,
+  "Capability->Platform": 2,
+  "Capability->Domain": 1
+ },
+ "D2_shift_chars": {
+  "extend_left": 26,
+  "extend_right": 12,
+  "truncate_left": 1,
+  "truncate_right": 1
+ },
+ "D3_lengths": {
+  "2": 12,
+  "5": 8,
+  "6": 6,
+  "4": 9,
+  "3": 5
+ },
+ "documents": {
+  "A": 43,
+  "B": 38,
+  "C": 43
+ },
+ "prompt_sha256": {
+  "SYS_TMPL": "864a9250886b0f2a4300c37794752d572dc7bab6c2a04342544915952b093602"
+ },
+ "source_sha256": {
+  "civ_validity_anchor.jsonl": "5eb9a53137730e5a5697b8a1cb9db0dfab2dd89cf126ec2bdaaf698a58e4fe8c",
+  "civ_heldout.jsonl": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2"
+ },
+ "script_sha256": {
+  "g1_build_items.py": "2fa33d0c92e4162fefcb2b694480ea43e91633cc3670a701afa44520db3036be",
+  "g1_prompts.py": "03776352fe21bca530e76f1bbcb8be680c64ebeeb82d8607eb156c5072eaa46b"
+ },
+ "notes": "D1/D2/D3 各由 40 条金标条目派生（120 条金标按种子置换后均分）；未解析出的条目不计入分母（见 rules_by_defect 的 unresolved）。"
+}

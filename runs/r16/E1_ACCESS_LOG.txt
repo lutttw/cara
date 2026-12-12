@@ -1,0 +1,32 @@
+2026-12-08 09:08:55 | prep | read train/dev/test text+ner | split sizes {'train': 350, 'dev': 50, 'test': 100}
+2026-12-08 09:09:10 | train | start | pilot=True
+2026-12-08 09:09:59 | train | start | pilot=True
+2026-12-08 09:10:34 | train | done | pilot=True steps=2 out=<workdir>/E1_scierc_gate/_pilot/ckpt
+2026-12-08 09:11:06 | train | start | pilot=False
+2026-12-08 09:24:04 | train | done | pilot=False steps=66 out=<workdir>/E1_scierc_gate/e1_ckpt
+2026-12-08 09:24:43 | infer | start | arm=d0 split=pilot prereg_ok=True
+2026-12-08 09:24:43 | infer | read dev text (pilot) | 3 docs
+2026-12-08 09:25:10 | infer | done | arm=d0 split=pilot rows=3 out=<workdir>/E1_scierc_gate/outputs/e1_d0_pilot.jsonl
+2026-12-08 09:25:16 | infer | start | arm=adapted split=pilot prereg_ok=True
+2026-12-08 09:25:16 | infer | read dev text (pilot) | 3 docs
+2026-12-08 09:25:34 | infer | adapter loaded | e1_ckpt
+2026-12-08 09:25:42 | infer | done | arm=adapted split=pilot rows=3 out=<workdir>/E1_scierc_gate/outputs/e1_adapted_pilot.jsonl
+2026-12-08 09:25:56 | infer | start | arm=d0 split=refs prereg_ok=True
+2026-12-08 09:25:56 | infer | read refs (constructive gold in file; not shown to the model) | 20 docs
+2026-12-08 09:27:04 | infer | done | arm=d0 split=refs rows=20 out=<workdir>/E1_scierc_gate/outputs/e1_d0_refs.jsonl
+2026-12-08 09:27:11 | infer | start | arm=adapted split=refs prereg_ok=True
+2026-12-08 09:27:11 | infer | read refs (constructive gold in file; not shown to the model) | 20 docs
+2026-12-08 09:27:30 | infer | adapter loaded | e1_ckpt
+2026-12-08 09:28:15 | infer | done | arm=adapted split=refs rows=20 out=<workdir>/E1_scierc_gate/outputs/e1_adapted_refs.jsonl
+2026-12-08 09:28:29 | infer | start | arm=d0 split=gate prereg_ok=True
+2026-12-08 09:28:29 | infer | read test text (formal gate inference; gold NOT read) | 20 docs
+2026-12-08 09:30:07 | infer | done | arm=d0 split=gate rows=20 out=<workdir>/E1_scierc_gate/outputs/e1_d0_gate.jsonl
+2026-12-08 09:30:13 | infer | start | arm=adapted split=gate prereg_ok=True
+2026-12-08 09:30:13 | infer | read test text (formal gate inference; gold NOT read) | 20 docs
+2026-12-08 09:30:31 | infer | adapter loaded | e1_ckpt
+2026-12-08 09:31:25 | infer | done | arm=adapted split=gate rows=20 out=<workdir>/E1_scierc_gate/outputs/e1_adapted_gate.jsonl
+2026-12-08 09:31:34 | score | read test GOLD (formal scoring) | 20 gate docs
+2026-12-08 09:31:34 | score | scored | formal=True verdict=reject failed=['i_eta', 'ii_strict_refs', 'iii_not_above_d0', 'iv_degeneracy', 'v_gate']
+2026-12-08 09:32:20 | score | read test GOLD (formal scoring) | 20 gate docs
+2026-12-08 09:32:20 | score | scored | formal=True verdict=reject failed=['i_eta', 'ii_strict_refs', 'iii_not_above_d0', 'iv_degeneracy', 'v_gate']
+2026-12-08 09:41:49 | prep | read train/dev/test text+ner | split sizes {'train': 350, 'dev': 50, 'test': 100}

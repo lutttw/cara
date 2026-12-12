@@ -1,0 +1,175 @@
+{
+ "record": "MONOTONE_BOOTSTRAP",
+ "prereg_sha256": "352b37c26079fa3aded55b7642ad3dd6b9c5ff0045e231cf66ea4f6b1344e3f6",
+ "B": 2000,
+ "seed": 20261219,
+ "level": 0.95,
+ "reading": "percentile interval of the per-document count difference (final - unrevised); entirely below zero = the no-increase verdict has a bootstrap margin",
+ "environment": {
+  "numpy": "2.4.3",
+  "python": "3.13.13"
+ },
+ "sites": {
+  "V18_A_R_vs_U": {
+   "spurious": {
+    "final": 24,
+    "unrevised": 442,
+    "diff": -418,
+    "lo": -479.0,
+    "hi": -355.97500000000014
+   },
+   "boundary": {
+    "final": 38,
+    "unrevised": 804,
+    "diff": -766,
+    "lo": -857.0,
+    "hi": -687.9750000000001
+   },
+   "omission": {
+    "final": 55,
+    "unrevised": 613,
+    "diff": -558,
+    "lo": -650.025,
+    "hi": -467.97500000000014
+   }
+  },
+  "V18_A_F_r_vs_F_u": {
+   "spurious": {
+    "final": 5,
+    "unrevised": 103,
+    "diff": -98,
+    "lo": -121.0,
+    "hi": -76.0
+   },
+   "boundary": {
+    "final": 5,
+    "unrevised": 113,
+    "diff": -108,
+    "lo": -130.025,
+    "hi": -86.0
+   },
+   "omission": {
+    "final": 3,
+    "unrevised": 111,
+    "diff": -108,
+    "lo": -134.0,
+    "hi": -85.0
+   }
+  },
+  "V18_B_R_vs_U": {
+   "spurious": {
+    "final": 35,
+    "unrevised": 424,
+    "diff": -389,
+    "lo": -438.0,
+    "hi": -339.0
+   },
+   "boundary": {
+    "final": 41,
+    "unrevised": 741,
+    "diff": -700,
+    "lo": -782.0,
+    "hi": -629.0
+   },
+   "omission": {
+    "final": 85,
+    "unrevised": 625,
+    "diff": -540,
+    "lo": -629.025,
+    "hi": -458.0
+   }
+  },
+  "V18_B_F_r_vs_F_u": {
+   "spurious": {
+    "final": 7,
+    "unrevised": 87,
+    "diff": -80,
+    "lo": -105.0,
+    "hi": -58.0
+   },
+   "boundary": {
+    "final": 6,
+    "unrevised": 104,
+    "diff": -98,
+    "lo": -123.0,
+    "hi": -76.0
+   },
+   "omission": {
+    "final": 1,
+    "unrevised": 105,
+    "diff": -104,
+    "lo": -131.0,
+    "hi": -79.0
+   }
+  },
+  "E9_gold_demo_rule_vs_d0": {
+   "spurious": {
+    "final": 27,
+    "unrevised": 408,
+    "diff": -381,
+    "lo": -438.0,
+    "hi": -324.0
+   },
+   "boundary": {
+    "final": 52,
+    "unrevised": 758,
+    "diff": -706,
+    "lo": -784.025,
+    "hi": -629.0
+   },
+   "omission": {
+    "final": 62,
+    "unrevised": 603,
+    "diff": -541,
+    "lo": -628.0,
+    "hi": -455.97500000000014
+   }
+  },
+  "ND1_cert_A1_vs_A0": {
+   "spurious": {
+    "final": 81,
+    "unrevised": 473,
+    "diff": -392,
+    "lo": -450.0,
+    "hi": -332.97500000000014
+   },
+   "boundary": {
+    "final": 79,
+    "unrevised": 778,
+    "diff": -699,
+    "lo": -771.025,
+    "hi": -629.0
+   },
+   "omission": {
+    "final": 68,
+    "unrevised": 594,
+    "diff": -526,
+    "lo": -591.0,
+    "hi": -463.0
+   }
+  },
+  "ND1_cert_A2_vs_A0": {
+   "spurious": {
+    "final": 53,
+    "unrevised": 473,
+    "diff": -420,
+    "lo": -479.025,
+    "hi": -360.0
+   },
+   "boundary": {
+    "final": 79,
+    "unrevised": 778,
+    "diff": -699,
+    "lo": -771.025,
+    "hi": -629.0
+   },
+   "omission": {
+    "final": 68,
+    "unrevised": 594,
+    "diff": -526,
+    "lo": -591.0,
+    "hi": -463.0
+   }
+  }
+ }
+}

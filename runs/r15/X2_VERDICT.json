@@ -1,0 +1,25 @@
+{
+ "rule": "per model s = share_alt of X2b span stratum, pooled over both orders; both models >= 0.60 -> supported; both <= 0.40 -> not_supported; otherwise undetermined; an order on the other side of 0.50 makes that model undetermined; more than 10% invalid judgements make a model unusable",
+ "per_model": {
+  "yi": {
+   "share_alt_pooled": 0.5521,
+   "share_alt_alt_first": 0.1458,
+   "share_alt_decl_first": 0.9583,
+   "n_valid": 96,
+   "n_expected": 112,
+   "complete": true,
+   "state": "undetermined"
+  },
+  "minicpm": {
+   "share_alt_pooled": 0.5104,
+   "share_alt_alt_first": 0.8125,
+   "share_alt_decl_first": 0.2083,
+   "n_valid": 96,
+   "n_expected": 112,
+   "complete": true,
+   "state": "undetermined"
+  }
+ },
+ "outcome": "undetermined",
+ "consequence": "equal standing kept; the split is reported"
+}

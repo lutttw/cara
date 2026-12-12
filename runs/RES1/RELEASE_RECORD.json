@@ -1,0 +1,97 @@
+{
+ "note": "RES1: gold-free live gate on the ChineseResume dev split (two gold demonstrations, four-model team, fused). prep_data.py is released with path handling only and reads data/resume_dev.jsonl. The dev documents are the public ResumeNER benchmark.",
+ "files": [
+  {
+   "file": "prereg.md",
+   "sha256_original": "21646c0ec4f5695f7ba460eccac9ba6cd78b7614b8f5f22e2ba2580d1b147370",
+   "sha256_released": "21646c0ec4f5695f7ba460eccac9ba6cd78b7614b8f5f22e2ba2580d1b147370",
+   "rewritten": false
+  },
+  {
+   "file": "INPUTS_HASHES.txt",
+   "sha256_original": "9a6c832f08ea9147d6a8bd3135754e702180c062f67bbaab4b72d9db0df0594d",
+   "sha256_released": "9a6c832f08ea9147d6a8bd3135754e702180c062f67bbaab4b72d9db0df0594d",
+   "rewritten": false
+  },
+  {
+   "file": "g_resume.md",
+   "sha256_original": "7b32fc295e24bf1cf6cc78a0b4f44dbb528c288c6828de3e7934a0f38d711925",
+   "sha256_released": "7b32fc295e24bf1cf6cc78a0b4f44dbb528c288c6828de3e7934a0f38d711925",
+   "rewritten": false
+  },
+  {
+   "file": "demos.json",
+   "sha256_original": "77620d594d4b6e47581ce9568db09ccecaaf639f6f376f6c42d077dd54a47eb2",
+   "sha256_released": "77620d594d4b6e47581ce9568db09ccecaaf639f6f376f6c42d077dd54a47eb2",
+   "rewritten": false
+  },
+  {
+   "file": "prep_data.py",
+   "sha256_original": "c05ba00284503ba667603ff1950cbc37bde74eda9bc50a4b7144504194148bc8",
+   "sha256_released": "a17ced635776e02dcf0155a78e752cd256f9893810ab70c00d809d1a6fdae21e",
+   "rewritten": true
+  },
+  {
+   "file": "run_resume.py",
+   "sha256_original": "7b601b9af26cf39c1f43a00e8e61e4ed474bd05fc8f0ce39102a51e6cc051c43",
+   "sha256_released": "9ecfd4360ceb6f6918598b53eeb6a3a72b9d429e1e74b0c38d45e85ade9e7098",
+   "rewritten": true
+  },
+  {
+   "file": "score_gate.py",
+   "sha256_original": "8b9b4987d484cc394001b6b5abc5e8bb16628a1e137e08ff68b1c8f2a4cbfa5f",
+   "sha256_released": "8b9b4987d484cc394001b6b5abc5e8bb16628a1e137e08ff68b1c8f2a4cbfa5f",
+   "rewritten": false
+  },
+  {
+   "file": "resume_docs.jsonl",
+   "sha256_original": "dd0694ec51f53a00974a7f547cb8d8b40975d7dc9ab4747122deb6ec13084d8d",
+   "sha256_released": "dd0694ec51f53a00974a7f547cb8d8b40975d7dc9ab4747122deb6ec13084d8d",
+   "rewritten": false
+  },
+  {
+   "file": "resume_gold.jsonl",
+   "sha256_original": "f1f32d60d3b966c424471b9bf15e2af8187c9c893d3131896f3c960af45f723d",
+   "sha256_released": "f1f32d60d3b966c424471b9bf15e2af8187c9c893d3131896f3c960af45f723d",
+   "rewritten": false
+  },
+  {
+   "file": "resume_annotations.jsonl",
+   "sha256_original": "99e8b27cc51443f73c4dd169f269eabb457412412c3d9ede5f2efe82f03b2472",
+   "sha256_released": "99e8b27cc51443f73c4dd169f269eabb457412412c3d9ede5f2efe82f03b2472",
+   "rewritten": false
+  },
+  {
+   "file": "RES1_GATE_RESULT.json",
+   "sha256_original": "02ebbf6bf72eaffcad0c03d1b0bcc92106b22c6d87e1aeefd362e5a1c999e19a",
+   "sha256_released": "02ebbf6bf72eaffcad0c03d1b0bcc92106b22c6d87e1aeefd362e5a1c999e19a",
+   "rewritten": false
+  },
+  {
+   "file": "RES1_TABLE.md",
+   "sha256_original": "ad60cbb43b6b63da82fc8b014eceeae040bcb8e443a5e93b8f3472459561dc95",
+   "sha256_released": "ad60cbb43b6b63da82fc8b014eceeae040bcb8e443a5e93b8f3472459561dc95",
+   "rewritten": false
+  },
+  {
+   "file": "run_console.log",
+   "sha256_original": "cfdf608bb544b3a1a73b0dfabf91edf6bc2617202f3d252c17292f6a1ad20398",
+   "sha256_released": "66c7d2ee512c572ebced8f1b5ef9f3560e4292e3213b4c8b75259df404bf64bf",
+   "rewritten": true
+  },
+  {
+   "file": "smoke_docs.jsonl",
+   "sha256_original": "5bf50a6327c40ad38815faa4bd7c60e521e46810446c9b5ab234f6cb0908f0e4",
+   "sha256_released": "5bf50a6327c40ad38815faa4bd7c60e521e46810446c9b5ab234f6cb0908f0e4",
+   "rewritten": false
+  },
+  {
+   "file": "smoke_out.jsonl",
+   "sha256_original": "70c161922c9a025987fa5f81ec4b5dee062eb86830a78a1ecb584f0facf20dea",
+   "sha256_released": "70c161922c9a025987fa5f81ec4b5dee062eb86830a78a1ecb584f0facf20dea",
+   "rewritten": false
+  }
+ ],
+ "prereg_sha256": "21646c0ec4f5695f7ba460eccac9ba6cd78b7614b8f5f22e2ba2580d1b147370",
+ "data": "data/resume_dev.jsonl (463 dev documents with spans)"
+}

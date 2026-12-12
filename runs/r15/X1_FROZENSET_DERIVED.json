@@ -1,0 +1,515 @@
+{
+ "run": "X1",
+ "generated_at": "2026-12-08 00:02:36",
+ "purpose": "Verdicts of the 2026-11-29 analysis-plan condition set (direction-share condition iii) on fresh references, derived from released operands; no new annotation.",
+ "predicate": {
+  "i": "residual ratio <= 0.5",
+  "ii": "strict set-F1 >= 0.85",
+  "iii": "direction share rho = cap_spur/(cap_spur+cap_miss) <= 0.3 and not above the unrevised configuration on the same sample; when rho is undefined (zero denominator, None in the released scorer) the condition is not satisfied, as in the released acceptance record (deployable arm: ok.iii = False)",
+  "iv": "guard >= 0.7",
+  "v": "not applicable on synthetic references"
+ },
+ "inputs_sha256": {
+  "runs/CONCORD/CIV_ACCEPTANCE.json": "870f5b43daf8fb32c89d9c93e6892ae48eaf4cc5ad4100a5fba0e67bc4586661",
+  "runs/E9/E9_OPERANDS.json": "8465979c38ab8b1a59b4538549b45ad9b3a996e599c09aab46810c5c411b51f1",
+  "runs/V18/V18_OPERANDS.json": "5d1fbc73d7c8d927ca6e89d97892705a7c3575ae3e43c0b5cfa0088d7f3f0c29"
+ },
+ "self_check_selection_frozen_reproduced": {
+  "ok": 14,
+  "of": 14,
+  "mismatches": []
+ },
+ "rows": [
+  {
+   "config": "Unrevised (D0)",
+   "e9_key": "d0",
+   "acc_key": "proto",
+   "selection": {
+    "rho": 0.9230769230769231,
+    "rho_before": null,
+    "cap_spur": 180,
+    "cap_miss": 15,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.8690476190476191,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 146,
+    "cap_miss": 22,
+    "frozen": "reject",
+    "conditions": {
+     "i": false,
+     "ii": false,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Gold demos",
+   "e9_key": "gold_demo",
+   "acc_key": "rand_raw",
+   "selection": {
+    "rho": 1.0,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 12,
+    "cap_miss": 0,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.9375,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 15,
+    "cap_miss": 1,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Gold demos + rule (final)",
+   "e9_key": "gold_demo_rule",
+   "acc_key": "rand_rules",
+   "selection": {
+    "rho": 1.0,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 4,
+    "cap_miss": 0,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.0,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 0,
+    "cap_miss": 1,
+    "frozen": "CERTIFY",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": true,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Hand-written examples",
+   "e9_key": "handwritten",
+   "acc_key": "b6_raw",
+   "selection": {
+    "rho": 0.6607142857142857,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 37,
+    "cap_miss": 19,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.7352941176470589,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 50,
+    "cap_miss": 18,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Hand-written examples + rule",
+   "e9_key": "handwritten_rule",
+   "acc_key": "b6_rules",
+   "selection": {
+    "rho": 0.0,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 0,
+    "cap_miss": 19,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.05263157894736842,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 1,
+    "cap_miss": 18,
+    "frozen": "CERTIFY",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": true,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Bootstrap outputs",
+   "e9_key": "bootstrap",
+   "acc_key": "boot_raw",
+   "selection": {
+    "rho": 0.9375,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 75,
+    "cap_miss": 5,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.9629629629629629,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 78,
+    "cap_miss": 3,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Bootstrap outputs + rule",
+   "e9_key": "bootstrap_rule",
+   "acc_key": "boot_rules",
+   "selection": {
+    "rho": 0.4444444444444444,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 4,
+    "cap_miss": 5,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.625,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 5,
+    "cap_miss": 3,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Min-overlap demos",
+   "e9_key": "mindemo",
+   "acc_key": "zo_raw",
+   "selection": {
+    "rho": 0.7307692307692307,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 38,
+    "cap_miss": 14,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.7101449275362319,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 49,
+    "cap_miss": 20,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Min-overlap demos + rule",
+   "e9_key": "mindemo_rule",
+   "acc_key": "zo_rules",
+   "selection": {
+    "rho": 0.17647058823529413,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 3,
+    "cap_miss": 14,
+    "frozen": "CERTIFY",
+    "printed_frozen": "CERTIFY"
+   },
+   "e9_prospective": {
+    "rho": 0.2,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 5,
+    "cap_miss": 20,
+    "frozen": "CERTIFY",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": true,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "CERTIFY"
+  },
+  {
+   "config": "Iterated spec.",
+   "e9_key": "opro",
+   "acc_key": "opro_raw",
+   "selection": {
+    "rho": 0.4019471488178025,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 289,
+    "cap_miss": 430,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.3350253807106599,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 264,
+    "cap_miss": 524,
+    "frozen": "reject",
+    "conditions": {
+     "i": false,
+     "ii": false,
+     "iii": false,
+     "iv": true
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Iterated spec. + rule",
+   "e9_key": "opro_rule",
+   "acc_key": "opro_rules",
+   "selection": {
+    "rho": 0.002320185614849188,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 1,
+    "cap_miss": 430,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.0019047619047619048,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 1,
+    "cap_miss": 524,
+    "frozen": "reject",
+    "conditions": {
+     "i": false,
+     "ii": false,
+     "iii": true,
+     "iv": false
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Spec. + demos",
+   "e9_key": "opro_rand",
+   "acc_key": "opro_rand_raw",
+   "selection": {
+    "rho": 0.3076923076923077,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 344,
+    "cap_miss": 774,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.2800658978583196,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 340,
+    "cap_miss": 874,
+    "frozen": "reject",
+    "conditions": {
+     "i": false,
+     "ii": false,
+     "iii": true,
+     "iv": false
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  },
+  {
+   "config": "Spec. + demos + rule",
+   "e9_key": "opro_rand_rule",
+   "acc_key": "opro_rand_rules",
+   "selection": {
+    "rho": 0.0,
+    "rho_before": 0.9230769230769231,
+    "cap_spur": 0,
+    "cap_miss": 774,
+    "frozen": "reject",
+    "printed_frozen": "reject"
+   },
+   "e9_prospective": {
+    "rho": 0.0,
+    "rho_before": 0.8690476190476191,
+    "cap_spur": 0,
+    "cap_miss": 874,
+    "frozen": "reject",
+    "conditions": {
+     "i": false,
+     "ii": false,
+     "iii": true,
+     "iv": false
+    },
+    "revised_verdict_as_released": null
+   },
+   "e9_retro_recheck": "reject"
+  }
+ ],
+ "deployable_selection": {
+  "rho": null,
+  "rho_undefined": true,
+  "cap_spur": 0,
+  "cap_miss": 0,
+  "frozen": "reject",
+  "printed_frozen": "reject"
+ },
+ "v18": [
+  {
+   "batch": "A",
+   "final": {
+    "rho": 0.3333333333333333,
+    "rho_before": 0.868421052631579,
+    "cap_spur": 1,
+    "cap_miss": 2,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    }
+   },
+   "deployable_fused": {
+    "rho": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": null,
+     "iv": true
+    }
+   }
+  },
+  {
+   "batch": "B",
+   "final": {
+    "rho": 0.75,
+    "rho_before": 0.8644859813084113,
+    "cap_spur": 6,
+    "cap_miss": 2,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": false,
+     "iv": true
+    }
+   },
+   "deployable_fused": {
+    "rho": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": null,
+     "iv": true
+    }
+   }
+  }
+ ],
+ "summary": {
+  "n_configurations": 13,
+  "frozen_certified_selection_set": 1,
+  "frozen_certified_selection_set_names": [
+   "Min-overlap demos + rule"
+  ],
+  "frozen_certified_e9_fresh": 3,
+  "frozen_certified_e9_names": [
+   "Gold demos + rule (final)",
+   "Hand-written examples + rule",
+   "Min-overlap demos + rule"
+  ],
+  "verdict_changes_selection_to_e9": [
+   {
+    "config": "Gold demos + rule (final)",
+    "selection": "reject",
+    "e9": "CERTIFY"
+   },
+   {
+    "config": "Hand-written examples + rule",
+    "selection": "reject",
+    "e9": "CERTIFY"
+   }
+  ],
+  "final_configuration": {
+   "rho_selection": 1.0,
+   "frozen_selection": "reject",
+   "rho_v18_A": 0.3333333333333333,
+   "frozen_v18_A": "reject",
+   "rho_v18_B": 0.75,
+   "frozen_v18_B": "reject",
+   "rho_e9": 0.0,
+   "frozen_e9": "CERTIFY"
+  },
+  "deployable_fused_v18": [
+   {
+    "rho": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": null,
+     "iv": true
+    }
+   },
+   {
+    "rho": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "frozen": "reject",
+    "conditions": {
+     "i": true,
+     "ii": true,
+     "iii": null,
+     "iv": true
+    }
+   }
+  ]
+ }
+}

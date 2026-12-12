@@ -1,0 +1,55 @@
+{
+ "run": "ND1",
+ "stage": "step_zero",
+ "n_items": 294,
+ "n_gold": 120,
+ "n_ctrl": 54,
+ "n_inj": 120,
+ "gold_endorsement": {
+  "ds": 0.9583,
+  "glm": 0.8833
+ },
+ "ctrl_reject": {
+  "ds": 0.0556,
+  "glm": 0.2037,
+  "joint": 0.0556
+ },
+ "gold_joint_reject": 0.0417,
+ "separation": {
+  "ds": 0.0139,
+  "glm": 0.087
+ },
+ "kappa": {
+  "gold": 0.4953,
+  "ctrl": 0.3739,
+  "all": 0.8292
+ },
+ "injection": {
+  "D1": {
+   "n": 40,
+   "joint_reject": 0.975,
+   "ds_reject": 0.975,
+   "glm_reject": 1.0
+  },
+  "D2": {
+   "n": 40,
+   "joint_reject": 0.725,
+   "ds_reject": 0.825,
+   "glm_reject": 0.8
+  },
+  "D3": {
+   "n": 40,
+   "joint_reject": 1.0,
+   "ds_reject": 1.0,
+   "glm_reject": 1.0
+  }
+ },
+ "injection_precondition": {
+  "rule": "两裁判共同拒收的类型替换与虚构跨度条目各不低于 0.90",
+  "met": true
+ },
+ "unparseable": 0,
+ "items_sha256": "16aa088da32ee803da1b4514ec51ef168a49a9f976573a76c4d76556c8c84887",
+ "judge_sha256": "e8824d299bca07e2df5f972b77f48b843e7c3f1d526f5a4049733ed3e803db42",
+ "read_at": "2026-12-09T16:24:22+08:00"
+}

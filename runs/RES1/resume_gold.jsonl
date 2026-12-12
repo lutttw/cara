@@ -1,0 +1,62 @@
+{"id": "dev-319", "spans": [{"type": "ORG", "text": "北京大学生物系"}]}
+{"id": "dev-29", "spans": [{"type": "NAME", "text": "李海鹰"}, {"type": "EDU", "text": "本科学历"}, {"type": "TITLE", "text": "工程师"}]}
+{"id": "dev-428", "spans": [{"type": "TITLE", "text": "中共党员"}, {"type": "EDU", "text": "本科学历"}, {"type": "TITLE", "text": "经济师"}]}
+{"id": "dev-4", "spans": [{"type": "NAME", "text": "谢卫东"}, {"type": "RACE", "text": "汉族"}, {"type": "EDU", "text": "硕士研究生"}, {"type": "TITLE", "text": "高级工程师"}, {"type": "TITLE", "text": "国家注册造价工程师"}]}
+{"id": "dev-189", "spans": [{"type": "EDU", "text": "硕士"}, {"type": "TITLE", "text": "研究员"}]}
+{"id": "dev-294", "spans": [{"type": "EDU", "text": "大专学历"}, {"type": "TITLE", "text": "工程师"}, {"type": "TITLE", "text": "中共党员"}]}
+{"id": "dev-108", "spans": [{"type": "CONT", "text": "中国国籍"}, {"type": "ORG", "text": "清华大学"}, {"type": "EDU", "text": "MBA"}, {"type": "ORG", "text": "广东海洋大学"}, {"type": "TITLE", "text": "客座教授"}, {"type": "ORG", "text": "湛江市"}, {"type": "TITLE", "text": "人大代表"}, {"type": "ORG", "text": "湛江市水产进出口协会"}, {"type": "TITLE", "text": "副会长"}]}
+{"id": "dev-63", "spans": [{"type": "CONT", "text": "中国国籍"}, {"type": "ORG", "text": "美国亚利桑那州立大学凯瑞商学院"}, {"type": "PRO", "text": "工商管理"}, {"type": "EDU", "text": "硕士"}]}
+{"id": "dev-221", "spans": [{"type": "NAME", "text": "陆建峰"}]}
+{"id": "dev-278", "spans": [{"type": "NAME", "text": "林义相"}]}
+{"id": "dev-238", "spans": [{"type": "ORG", "text": "新纶科技"}, {"type": "TITLE", "text": "副董事长"}, {"type": "TITLE", "text": "总裁"}]}
+{"id": "dev-438", "spans": [{"type": "ORG", "text": "西安鼎天济农公司"}]}
+{"id": "dev-287", "spans": [{"type": "ORG", "text": "益世咨询（中国）公司"}, {"type": "ORG", "text": "东方国际创业股份有限公司"}, {"type": "ORG", "text": "海通证券股份有限公司投资银行总部及国际业务部"}]}
+{"id": "dev-50", "spans": [{"type": "ORG", "text": "深圳科兴生物工程股份有限公司"}, {"type": "ORG", "text": "深圳市北大高科技股份有限公司"}]}
+{"id": "dev-368", "spans": [{"type": "NAME", "text": "周博"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "dev-59", "spans": [{"type": "NAME", "text": "司增勤"}]}
+{"id": "dev-57", "spans": [{"type": "ORG", "text": "清华大学会计专业硕士MPAcc"}, {"type": "TITLE", "text": "项目主任"}]}
+{"id": "dev-191", "spans": [{"type": "ORG", "text": "安徽安科生物工程(集团)股份有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "技术总监"}]}
+{"id": "dev-199", "spans": [{"type": "NAME", "text": "陈昆"}, {"type": "EDU", "text": "大学学历"}, {"type": "TITLE", "text": "教授级高级工程师"}]}
+{"id": "dev-47", "spans": [{"type": "TITLE", "text": "海淀区第十五届人大代表"}, {"type": "ORG", "text": "财经委员会"}, {"type": "TITLE", "text": "委员"}]}
+{"id": "dev-339", "spans": [{"type": "ORG", "text": "郴州市金贵银业有限公司"}, {"type": "TITLE", "text": "人力资源部部长"}]}
+{"id": "dev-46", "spans": [{"type": "TITLE", "text": "海淀区第十四届人大代表"}, {"type": "ORG", "text": "财经委员会"}, {"type": "TITLE", "text": "委员"}]}
+{"id": "dev-445", "spans": [{"type": "ORG", "text": "恒康医疗集团股份公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "日化"}, {"type": "TITLE", "text": "事业部总经理"}]}
+{"id": "dev-302", "spans": [{"type": "NAME", "text": "陈天立"}, {"type": "ORG", "text": "中国船舶重工集团公司"}, {"type": "TITLE", "text": "军工专家咨询委主任"}, {"type": "ORG", "text": "中国第一重型机械股份公司"}, {"type": "TITLE", "text": "独立董事"}, {"type": "ORG", "text": "中国恒天集团公司"}, {"type": "TITLE", "text": "外部董事"}, {"type": "ORG", "text": "中国兵器装备集团公司"}, {"type": "TITLE", "text": "外部董事"}]}
+{"id": "dev-360", "spans": [{"type": "NAME", "text": "李文兴"}, {"type": "CONT", "text": "中国国籍"}, {"type": "EDU", "text": "博士研究生学历"}, {"type": "ORG", "text": "本公司"}, {"type": "TITLE", "text": "独立董事"}]}
+{"id": "dev-183", "spans": [{"type": "EDU", "text": "本科"}, {"type": "TITLE", "text": "中国工程院院士"}, {"type": "TITLE", "text": "教授级高级工程师"}, {"type": "TITLE", "text": "博士生导师"}]}
+{"id": "dev-17", "spans": [{"type": "NAME", "text": "金美欧"}]}
+{"id": "dev-406", "spans": [{"type": "RACE", "text": "汉族"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "dev-433", "spans": [{"type": "TITLE", "text": "中共党员"}, {"type": "EDU", "text": "大学学历"}, {"type": "TITLE", "text": "高级工程师"}]}
+{"id": "dev-75", "spans": [{"type": "ORG", "text": "华夏控股"}, {"type": "TITLE", "text": "出纳"}, {"type": "TITLE", "text": "会计"}]}
+{"id": "dev-384", "spans": [{"type": "ORG", "text": "北京自动化仪器仪表总公司"}, {"type": "ORG", "text": "香港兴华科技有限公司"}, {"type": "ORG", "text": "香港艺高工程有限公司"}]}
+{"id": "dev-348", "spans": [{"type": "NAME", "text": "何刚"}, {"type": "CONT", "text": "中国国籍"}]}
+{"id": "dev-381", "spans": [{"type": "ORG", "text": "云南云维集团有限公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "总会计师"}, {"type": "ORG", "text": "云南云维股份有限公司"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "dev-390", "spans": [{"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "董事"}, {"type": "ORG", "text": "湖南粮油"}, {"type": "TITLE", "text": "副董事长"}, {"type": "ORG", "text": "湖南第一大道置业有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "TITLE", "text": "总经理"}, {"type": "ORG", "text": "湖南百岁置业发展有限公司"}, {"type": "TITLE", "text": "董事长"}]}
+{"id": "dev-159", "spans": [{"type": "EDU", "text": "本科学历"}, {"type": "TITLE", "text": "油气集输高级工程师"}]}
+{"id": "dev-426", "spans": [{"type": "NAME", "text": "孙喆浩"}]}
+{"id": "dev-193", "spans": [{"type": "NAME", "text": "徐壮城"}]}
+{"id": "dev-268", "spans": [{"type": "ORG", "text": "欣旺达"}, {"type": "TITLE", "text": "采购部经理"}]}
+{"id": "dev-441", "spans": [{"type": "EDU", "text": "硕士研究生学历"}]}
+{"id": "dev-363", "spans": [{"type": "ORG", "text": "国家政府价格工作专家咨询委员会"}, {"type": "TITLE", "text": "委员"}]}
+{"id": "dev-229", "spans": [{"type": "EDU", "text": "大专学历"}]}
+{"id": "dev-316", "spans": [{"type": "ORG", "text": "常州纺织国有资产经营有限公司"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "dev-332", "spans": [{"type": "NAME", "text": "冯元发"}, {"type": "CONT", "text": "中国籍"}]}
+{"id": "dev-163", "spans": [{"type": "ORG", "text": "华油惠博普科技股份有限公司"}, {"type": "ORG", "text": "华油惠博普科技股份有限公司"}, {"type": "TITLE", "text": "董事"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "dev-185", "spans": [{"type": "ORG", "text": "中材科技股份有限公司"}, {"type": "TITLE", "text": "首席技术专家"}, {"type": "ORG", "text": "江苏省政协"}, {"type": "TITLE", "text": "常委"}, {"type": "ORG", "text": "南京市政协"}, {"type": "TITLE", "text": "常委"}]}
+{"id": "dev-149", "spans": [{"type": "EDU", "text": "大专学历"}, {"type": "ORG", "text": "浙江万丰奥威汽轮股份有限公司"}, {"type": "TITLE", "text": "监事"}, {"type": "TITLE", "text": "总经理办公室主任"}, {"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "工会主席"}]}
+{"id": "dev-94", "spans": [{"type": "ORG", "text": "江阴市财政局"}, {"type": "TITLE", "text": "国库集中支付中心会计"}]}
+{"id": "dev-235", "spans": [{"type": "ORG", "text": "国民技术股份有限公司"}]}
+{"id": "dev-5", "spans": [{"type": "ORG", "text": "厦门泛华集团"}, {"type": "ORG", "text": "集团"}, {"type": "TITLE", "text": "副总经理"}, {"type": "ORG", "text": "集团"}, {"type": "TITLE", "text": "副总裁"}]}
+{"id": "dev-281", "spans": [{"type": "ORG", "text": "天相投资顾问有限公司"}, {"type": "TITLE", "text": "董事长"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "dev-346", "spans": [{"type": "ORG", "text": "有限公司"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "dev-279", "spans": [{"type": "PRO", "text": "经济学"}, {"type": "EDU", "text": "博士"}]}
+{"id": "dev-164", "spans": [{"type": "NAME", "text": "贾一览"}, {"type": "TITLE", "text": "中共党员"}, {"type": "EDU", "text": "大学"}, {"type": "ORG", "text": "上海对外贸易学院"}, {"type": "PRO", "text": "经济学"}, {"type": "EDU", "text": "学士学位"}]}
+{"id": "dev-72", "spans": [{"type": "NAME", "text": "韩文武"}]}
+{"id": "dev-227", "spans": [{"type": "ORG", "text": "金杜律师事务所四川分所"}, {"type": "TITLE", "text": "律师"}, {"type": "TITLE", "text": "合伙人"}]}
+{"id": "dev-431", "spans": [{"type": "ORG", "text": "上海巴斯夫聚氨酯有限公司"}, {"type": "TITLE", "text": "副总经理"}]}
+{"id": "dev-205", "spans": [{"type": "ORG", "text": "公司"}, {"type": "TITLE", "text": "财务部经理"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "财务总监"}]}
+{"id": "dev-322", "spans": [{"type": "ORG", "text": "北京利德曼生化技术有限公司"}, {"type": "TITLE", "text": "董事"}]}
+{"id": "dev-34", "spans": [{"type": "ORG", "text": "甘肃定西制药厂"}, {"type": "TITLE", "text": "质监科副科长"}, {"type": "TITLE", "text": "企管科科长"}, {"type": "TITLE", "text": "副厂长"}, {"type": "TITLE", "text": "代理厂长"}, {"type": "ORG", "text": "兰州制药厂"}, {"type": "TITLE", "text": "厂长"}, {"type": "ORG", "text": "恒康医疗集团股份有限公司"}, {"type": "TITLE", "text": "副总经理"}, {"type": "TITLE", "text": "总经理"}]}
+{"id": "dev-56", "spans": [{"type": "ORG", "text": "清华大学经济管理学院会计系"}, {"type": "TITLE", "text": "副教授"}, {"type": "ORG", "text": "美国会计协会"}, {"type": "TITLE", "text": "会员"}, {"type": "ORG", "text": "美国金融协会"}, {"type": "TITLE", "text": "会员"}]}
+{"id": "dev-400", "spans": [{"type": "NAME", "text": "董焱"}, {"type": "TITLE", "text": "群众"}, {"type": "EDU", "text": "硕士"}, {"type": "TITLE", "text": "高级会计师"}, {"type": "TITLE", "text": "国家注册会计师"}]}
+{"id": "dev-342", "spans": [{"type": "NAME", "text": "赵文权"}, {"type": "TITLE", "text": "董事长"}, {"type": "TITLE", "text": "总经理"}, {"type": "CONT", "text": "中国国籍"}]}

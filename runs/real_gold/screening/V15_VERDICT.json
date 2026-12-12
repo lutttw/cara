@@ -1,0 +1,83 @@
+{
+ "split": "gate",
+ "n_docs": 20,
+ "scope": "all 41 categories (no reference halves; disclosed in V15_PREREG)",
+ "fusion": "within-model support>=2 vote, cross-block union; across-model presence >=2/4 (original rule; falcon replaced by phi-4-mini), span union of present models",
+ "strict_docF1": {
+  "k": 20,
+  "mean": 0.1339,
+  "sd": 0.0653,
+  "lb95": 0.1087,
+  "pass": false,
+  "p_boot": 0.0
+ },
+ "per_doc_strict": {
+  "325": 0.1739,
+  "215": 0.1333,
+  "83": 0.12,
+  "361": 0.1818,
+  "140": 0.1111,
+  "107": 0.2381,
+  "79": 0.0476,
+  "379": 0.0755,
+  "217": 0.1587,
+  "116": 0.25,
+  "294": 0.1333,
+  "377": 0.0769,
+  "404": 0.2581,
+  "230": 0.1053,
+  "388": 0.1429,
+  "419": 0.1333,
+  "222": 0.1111,
+  "76": 0.0851,
+  "466": 0.1429,
+  "469": 0.0
+ },
+ "U_presence": {
+  "k": 20,
+  "mean": 0.8378,
+  "sd": 0.0816,
+  "lb95": 0.8063,
+  "pass": false,
+  "p_boot": 0.01
+ },
+ "U_fuzzy": {
+  "k": 20,
+  "mean": 0.7951,
+  "sd": 0.103,
+  "lb95": 0.7553,
+  "pass": false,
+  "p_boot": 0.0
+ },
+ "U_exact": {
+  "k": 20,
+  "mean": 0.7183,
+  "sd": 0.1289,
+  "lb95": 0.6685,
+  "pass": false,
+  "p_boot": 0.0
+ },
+ "per_model": {
+  "qwen2.5-7b": {
+   "strict": {
+    "k": 20,
+    "mean": 0.1339,
+    "sd": 0.0653,
+    "lb95": 0.1087,
+    "pass": false,
+    "p_boot": 0.0
+   },
+   "U_fuzzy": {
+    "k": 20,
+    "mean": 0.7951,
+    "sd": 0.103,
+    "lb95": 0.7553,
+    "pass": false,
+    "p_boot": 0.0
+   }
+  }
+ },
+ "parse_fail_lines": 452,
+ "verdict_strict": "REJECT",
+ "verdict_U_fuzzy_transparency": "REJECT"
+}

@@ -1,0 +1,406 @@
+{
+ "created": "2026-12-05T14:27:14",
+ "prereg": "V17_PREREG.md (version 2)",
+ "d0_candidates": {
+  "E": {
+   "mean": 0.2137,
+   "sd": 0.2855,
+   "degeneracy": 0.1827,
+   "total": {
+    "n_pred": 357,
+    "n_gold": 1954,
+    "tp": 264,
+    "spurious": 74,
+    "boundary": 19,
+    "omitted": 1672,
+    "wrong_type": 34
+   },
+   "parse": {
+    "bad_lines": 133,
+    "out_lines": 568,
+    "bad_rate": 0.23415,
+    "empty_outputs": 66,
+    "length_capped": 0
+   }
+  },
+  "JSON": {
+   "mean": 0.5853,
+   "sd": 0.2176,
+   "degeneracy": 0.589,
+   "total": {
+    "n_pred": 1151,
+    "n_gold": 1954,
+    "tp": 883,
+    "spurious": 209,
+    "boundary": 59,
+    "omitted": 1014,
+    "wrong_type": 97
+   },
+   "parse": {
+    "bad_lines": 3,
+    "out_lines": 1851,
+    "bad_rate": 0.00162,
+    "empty_outputs": 7,
+    "length_capped": 3
+   }
+  },
+  "XML": {
+   "mean": 0.4746,
+   "sd": 0.3131,
+   "degeneracy": 0.4473,
+   "total": {
+    "n_pred": 874,
+    "n_gold": 1954,
+    "tp": 686,
+    "spurious": 152,
+    "boundary": 36,
+    "omitted": 1235,
+    "wrong_type": 59
+   },
+   "parse": {
+    "bad_lines": 2,
+    "out_lines": 2442,
+    "bad_rate": 0.00082,
+    "empty_outputs": 28,
+    "length_capped": 5
+   }
+  }
+ },
+ "d0_star": {
+  "protocol": "JSON",
+  "mean": 0.5853,
+  "sd": 0.2176,
+  "degeneracy": 0.589,
+  "total": {
+   "n_pred": 1151,
+   "n_gold": 1954,
+   "tp": 883,
+   "spurious": 209,
+   "boundary": 59,
+   "omitted": 1014,
+   "wrong_type": 97
+  },
+  "deviations": 1282
+ },
+ "g_star": "r32e6_ep5",
+ "candidates": [
+  {
+   "name": "r32e6_ep5",
+   "tier": "greedy",
+   "epochs": 5,
+   "mean": 0.9355,
+   "sd": 0.0899,
+   "projected_lb95_k100": 0.9206,
+   "p_boot_k100": 1.0,
+   "eta_R": 0.1771,
+   "spurious": 86,
+   "omitted": 120,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": true
+  },
+  {
+   "name": "L1_r32e6_ep5",
+   "tier": "L1",
+   "epochs": 5,
+   "mean": 0.9346,
+   "sd": 0.0913,
+   "projected_lb95_k100": 0.9195,
+   "p_boot_k100": 1.0,
+   "eta_R": 0.1763,
+   "spurious": 83,
+   "omitted": 122,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": true
+  },
+  {
+   "name": "r32e6_ep6",
+   "tier": "greedy",
+   "epochs": 6,
+   "mean": 0.9337,
+   "sd": 0.0896,
+   "projected_lb95_k100": 0.9188,
+   "p_boot_k100": 1.0,
+   "eta_R": 0.195,
+   "spurious": 94,
+   "omitted": 136,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": true
+  },
+  {
+   "name": "r32e6_ep4",
+   "tier": "greedy",
+   "epochs": 4,
+   "mean": 0.9307,
+   "sd": 0.0926,
+   "projected_lb95_k100": 0.9153,
+   "p_boot_k100": 1.0,
+   "eta_R": 0.1903,
+   "spurious": 90,
+   "omitted": 131,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": true
+  },
+  {
+   "name": "r32e6_ep3",
+   "tier": "greedy",
+   "epochs": 3,
+   "mean": 0.9153,
+   "sd": 0.0952,
+   "projected_lb95_k100": 0.8995,
+   "p_boot_k100": 0.99995,
+   "eta_R": 0.2192,
+   "spurious": 82,
+   "omitted": 175,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": true
+  },
+  {
+   "name": "r32_ep3",
+   "tier": "greedy",
+   "epochs": 3,
+   "mean": 0.8912,
+   "sd": 0.1055,
+   "projected_lb95_k100": 0.8737,
+   "p_boot_k100": 0.9784,
+   "eta_R": 0.3034,
+   "spurious": 135,
+   "omitted": 231,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": false
+  },
+  {
+   "name": "r32e6_ep2",
+   "tier": "greedy",
+   "epochs": 2,
+   "mean": 0.8643,
+   "sd": 0.1241,
+   "projected_lb95_k100": 0.8437,
+   "p_boot_k100": 0.3324,
+   "eta_R": 0.3768,
+   "spurious": 160,
+   "omitted": 297,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": false
+  },
+  {
+   "name": "r64_ep3",
+   "tier": "greedy",
+   "epochs": 3,
+   "mean": 0.8616,
+   "sd": 0.1248,
+   "projected_lb95_k100": 0.8408,
+   "p_boot_k100": 0.2598,
+   "eta_R": 0.3814,
+   "spurious": 190,
+   "omitted": 278,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": true,
+    "spurious_le_D0star": true,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": true,
+   "margin": false
+  },
+  {
+   "name": "r32_ep2",
+   "tier": "greedy",
+   "epochs": 2,
+   "mean": 0.8403,
+   "sd": 0.1245,
+   "projected_lb95_k100": 0.8197,
+   "p_boot_k100": 0.0108,
+   "eta_R": 0.4509,
+   "spurious": 210,
+   "omitted": 340,
+   "checks": {
+    "eta_R_le_0.5": true,
+    "mean_ge_0.85": false,
+    "spurious_le_D0star": false,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": true
+   },
+   "eligible": false,
+   "margin": false
+  },
+  {
+   "name": "r64_ep2",
+   "tier": "greedy",
+   "epochs": 2,
+   "mean": 0.8266,
+   "sd": 0.1276,
+   "projected_lb95_k100": 0.8054,
+   "p_boot_k100": 0.0003,
+   "eta_R": 0.507,
+   "spurious": 249,
+   "omitted": 372,
+   "checks": {
+    "eta_R_le_0.5": false,
+    "mean_ge_0.85": false,
+    "spurious_le_D0star": false,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": false
+   },
+   "eligible": false,
+   "margin": false
+  },
+  {
+   "name": "r32_ep1",
+   "tier": "greedy",
+   "epochs": 1,
+   "mean": 0.7017,
+   "sd": 0.1723,
+   "projected_lb95_k100": 0.6731,
+   "p_boot_k100": 0.0,
+   "eta_R": 0.6966,
+   "spurious": 255,
+   "omitted": 603,
+   "checks": {
+    "eta_R_le_0.5": false,
+    "mean_ge_0.85": false,
+    "spurious_le_D0star": false,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": false
+   },
+   "eligible": false,
+   "margin": false
+  },
+  {
+   "name": "r32e6_ep1",
+   "tier": "greedy",
+   "epochs": 1,
+   "mean": 0.6961,
+   "sd": 0.1761,
+   "projected_lb95_k100": 0.6668,
+   "p_boot_k100": 0.0,
+   "eta_R": 0.8448,
+   "spurious": 289,
+   "omitted": 763,
+   "checks": {
+    "eta_R_le_0.5": false,
+    "mean_ge_0.85": false,
+    "spurious_le_D0star": false,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": false
+   },
+   "eligible": false,
+   "margin": false
+  },
+  {
+   "name": "r64_ep1",
+   "tier": "greedy",
+   "epochs": 1,
+   "mean": 0.6826,
+   "sd": 0.184,
+   "projected_lb95_k100": 0.652,
+   "p_boot_k100": 0.0,
+   "eta_R": 0.7356,
+   "spurious": 287,
+   "omitted": 624,
+   "checks": {
+    "eta_R_le_0.5": false,
+    "mean_ge_0.85": false,
+    "spurious_le_D0star": false,
+    "omitted_le_D0star": true,
+    "degeneracy_ge_0.7": true,
+    "structure": false
+   },
+   "eligible": false,
+   "margin": false
+  },
+  {
+   "name": "r1",
+   "tier": "greedy",
+   "epochs": 0,
+   "mean": 0.4992,
+   "sd": 0.2574,
+   "projected_lb95_k100": 0.4565,
+   "p_boot_k100": 0.0,
+   "eta_R": 1.2379,
+   "spurious": 319,
+   "omitted": 1235,
+   "checks": {
+    "eta_R_le_0.5": false,
+    "mean_ge_0.85": false,
+    "spurious_le_D0star": false,
+    "omitted_le_D0star": false,
+    "degeneracy_ge_0.7": false,
+    "structure": false
+   },
+   "eligible": false,
+   "margin": false
+  }
+ ],
+ "selected": "r32e6_ep5",
+ "final": {
+  "name": "r32e6_ep5",
+  "tier": "greedy",
+  "fusion": "none",
+  "need": 0,
+  "adapter": "v16_ckpt/r32e6/ep5",
+  "greedy_base": "r32e6_ep5"
+ },
+ "next_action": null
+}

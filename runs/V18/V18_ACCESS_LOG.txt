@@ -1,0 +1,88 @@
+2026-12-06 10:06:29  STEP-ZERO SIGNED  owner=agree (direct)  independent_cosign=yes (relayed by corresponding author)  statement_sha256_before=70acd77f1953d904
+[2026-12-06T10:11:33+08:00] invoke: prepare 
+[2026-12-06T10:11:33+08:00] prepare: A=50 B=50 dev=5 unused=175 | sha(A)=6f2c9cf80e18… sha(B)=8e602b3de0a0… sha(dev)=412a1bf7ef01…
+[2026-12-06T10:11:50+08:00] invoke: gate 
+[2026-12-06T10:11:58+08:00] invoke: gate 
+[2026-12-06T10:12:06+08:00] invoke: gate 
+[2026-12-06T10:12:07+08:00] gate: all_pass=False（必需 104 项，失败 1）
+[2026-12-06T10:12:17+08:00] invoke: gate 
+[2026-12-06T10:12:19+08:00] gate: all_pass=True（必需 104 项，失败 0）
+[2026-12-06T10:12:27+08:00] invoke: score batch=None step_zero_confirmed=False dry=True
+[2026-12-06T10:12:27+08:00] score --dry: 用 dev 批的确定性假标注做 CPU 逻辑测试（不触碰真实 A/B 标注）
+[2026-12-06T10:12:52+08:00] invoke: score batch=None step_zero_confirmed=False dry=True
+[2026-12-06T10:12:52+08:00] score --dry: 用 dev 批的确定性假标注做 CPU 逻辑测试（不触碰真实 A/B 标注）
+[2026-12-06T10:13:25+08:00] invoke: score batch=None step_zero_confirmed=False dry=True
+[2026-12-06T10:13:25+08:00] score --dry: 用 dev 批的确定性假标注做 CPU 逻辑测试（不触碰真实 A/B 标注）
+[2026-12-06T10:13:59+08:00] invoke: score batch=None step_zero_confirmed=False dry=True
+[2026-12-06T10:13:59+08:00] score --dry: 用 dev 批的确定性假标注做 CPU 逻辑测试（不触碰真实 A/B 标注）
+[2026-12-06T10:14:05+08:00] invoke: score batch=None step_zero_confirmed=False dry=True
+[2026-12-06T10:14:05+08:00] score --dry: 用 dev 批的确定性假标注做 CPU 逻辑测试（不触碰真实 A/B 标注）
+[2026-12-06T10:14:20+08:00] invoke: sandbox step_zero_confirmed=False
+[2026-12-06T10:14:20+08:00] invoke: run arm=U batch=A step_zero_confirmed=True
+[2026-12-06T10:14:23+08:00] invoke: gate 
+[2026-12-06T10:14:25+08:00] gate: all_pass=True（必需 104 项，失败 0）
+[2026-12-06T10:14:34+08:00] gpu_preflight: used=1267 MiB (阈值 <4000) | compute-apps: [process listing redacted: 33 lines]
+[2026-12-06T10:14:39+08:00] invoke: freeze 
+[2026-12-06T10:14:39+08:00] freeze: V18_FROZEN_SPEC.json 写入 | sha(spec)=c509239b849f… | WL_CIV=['提供', '支持', '具备', '实现']
+[2026-12-06T10:16:12+08:00] invoke: gate 
+[2026-12-06T10:16:14+08:00] gate: all_pass=True（必需 104 项，失败 0）
+[2026-12-06T10:16:29+08:00] invoke: sandbox step_zero_confirmed=True
+[2026-12-06T10:16:29+08:00] gpu_preflight: used=1275 MiB (阈值 <4000) | compute-apps: (查询失败)
+[2026-12-06T10:16:29+08:00] sandbox: START used=1275MiB | 5 dev docs × 1 model (qwen2.5-7b) × 2 arms = 10 次调用 | 提示词不含金标
+[2026-12-06T10:16:33+08:00] sandbox/U model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=5 out=v18_dev_U.jsonl
+[2026-12-06T10:19:07+08:00] sandbox/U model-end: qwen2.5-7b | elapsed=154s | rows=5 | out_sha256=f6baa52766d1226a4dcea41d588b20a14d0e1d2b0dd4b3e944ff40cc0cf7ac9b
+[2026-12-06T10:19:07+08:00] sandbox/R model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=5 out=v18_dev_R.jsonl
+[2026-12-06T10:20:13+08:00] sandbox/R model-end: qwen2.5-7b | elapsed=66s | rows=5 | out_sha256=2c068c88714ac52d3d884c7747c517d5219dba3629274df8fbc35b56b2e64e29
+[2026-12-06T10:20:13+08:00] sandbox: 标注完成，读取金标评分（dev 批）
+[2026-12-06T10:20:13+08:00] sandbox: DONE elapsed=224s | strict U=0.6025 R(raw)=0.9654 R+vcap=0.9654
+[2026-12-06T10:20:14+08:00] invoke: run arm=U batch=A step_zero_confirmed=True
+[2026-12-06T10:20:15+08:00] gpu_preflight: used=1274 MiB (阈值 <4000) | compute-apps: (查询失败)
+[2026-12-06T10:20:15+08:00] run: START arm=U batch=A | guide_sha=f34a79522e87… | docs=50 out=v18_A_U.jsonl | GPU used=1274MiB | 提示词不含金标
+[2026-12-06T10:20:19+08:00] run/A/U model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=v18_A_U.jsonl
+[2026-12-06T10:33:33+08:00] run/A/U model-end: qwen2.5-7b | elapsed=794s | rows=50 | out_sha256=331a27c28260788d0659f4140cd58fd85a85a9cb3d7c095a1ebc3bbf2a18bbf1
+[2026-12-06T10:33:33+08:00] run/A/U model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=v18_A_U.jsonl
+[2026-12-06T10:51:07+08:00] run/A/U model-end: qwen3-8b | elapsed=1055s | rows=50 | out_sha256=cc74bb9c74f74e3cd92a1163d63f563374da96764a79d1208dc4d2fa71a845a3
+[2026-12-06T10:51:07+08:00] run/A/U model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=v18_A_U.jsonl
+[2026-12-06T11:09:29+08:00] run/A/U model-end: llama3.1-8b | elapsed=1101s | rows=50 | out_sha256=5e5b4a60e6c7a4577b478b390b0d0da74c2e29dc302bf85f66e0e87843ba5ea1
+[2026-12-06T11:09:29+08:00] run/A/U model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=v18_A_U.jsonl
+[2026-12-06T11:28:01+08:00] run/A/U model-end: falcon3-7b | elapsed=1112s | rows=50 | out_sha256=4a0ca3720268ccf2ca680fe803f7d0a70f89b5ab2537fff313bb6c1a0268f3aa
+[2026-12-06T11:28:01+08:00] run: DONE arm=U batch=A elapsed=4066s | out_sha256=4a0ca3720268ccf2ca680fe803f7d0a70f89b5ab2537fff313bb6c1a0268f3aa
+[2026-12-06T11:28:03+08:00] invoke: run arm=R batch=A step_zero_confirmed=True
+[2026-12-06T11:28:03+08:00] gpu_preflight: used=1278 MiB (阈值 <4000) | compute-apps: (查询失败)
+[2026-12-06T11:28:03+08:00] run: START arm=R batch=A | guide_sha=b42956c18da3… | docs=50 out=v18_A_R.jsonl | GPU used=1278MiB | 提示词不含金标
+[2026-12-06T11:28:11+08:00] run/A/R model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=v18_A_R.jsonl
+[2026-12-06T11:36:43+08:00] run/A/R model-end: qwen2.5-7b | elapsed=513s | rows=50 | out_sha256=dc6655cb9a719180ed1d92e70654b2a5cdb76b26f19d9dfae0969a76d43e7d31
+[2026-12-06T11:36:43+08:00] run/A/R model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=v18_A_R.jsonl
+[2026-12-06T11:55:24+08:00] run/A/R model-end: qwen3-8b | elapsed=1121s | rows=50 | out_sha256=03a6d138cfa61e27470ce8d3f0b26079c7c6ab06647c22f484587cd3bf304f07
+[2026-12-06T11:55:24+08:00] run/A/R model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=v18_A_R.jsonl
+[2026-12-06T12:15:15+08:00] run/A/R model-end: llama3.1-8b | elapsed=1191s | rows=50 | out_sha256=3f2439cd0e9f4cc7372cf887035868a7695f948451d9252f41bdcd0cc4c6eb04
+[2026-12-06T12:15:15+08:00] run/A/R model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=v18_A_R.jsonl
+[2026-12-06T12:35:32+08:00] run/A/R model-end: falcon3-7b | elapsed=1218s | rows=50 | out_sha256=6a7bac446fe59d056cc0a3edb4f81122665b6c9e325db77ef4740d2936281261
+[2026-12-06T12:35:32+08:00] run: DONE arm=R batch=A elapsed=4049s | out_sha256=6a7bac446fe59d056cc0a3edb4f81122665b6c9e325db77ef4740d2936281261
+[2026-12-06T12:35:34+08:00] invoke: run arm=U batch=B step_zero_confirmed=True
+[2026-12-06T12:35:34+08:00] gpu_preflight: used=1161 MiB (阈值 <4000) | compute-apps: (查询失败)
+[2026-12-06T12:35:34+08:00] run: START arm=U batch=B | guide_sha=f34a79522e87… | docs=50 out=v18_B_U.jsonl | GPU used=1161MiB | 提示词不含金标
+[2026-12-06T12:35:40+08:00] run/B/U model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=v18_B_U.jsonl
+[2026-12-06T12:48:20+08:00] run/B/U model-end: qwen2.5-7b | elapsed=761s | rows=50 | out_sha256=6bc556c748654ec667057cb29cf74af6fec186dd241e2033d8f84e5064e6fd30
+[2026-12-06T12:48:20+08:00] run/B/U model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=v18_B_U.jsonl
+[2026-12-06T13:05:27+08:00] run/B/U model-end: qwen3-8b | elapsed=1026s | rows=50 | out_sha256=0b6a9bb9a04efcb93afe60f8c69a96e31f153a3804fa6c77f914c902e8de200a
+[2026-12-06T13:05:27+08:00] run/B/U model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=v18_B_U.jsonl
+[2026-12-06T13:22:32+08:00] run/B/U model-end: llama3.1-8b | elapsed=1025s | rows=50 | out_sha256=069a81fda8fed79333d3f83c0dae2527cc72bdfbca43a556fd3e833acd40e900
+[2026-12-06T13:22:32+08:00] run/B/U model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=v18_B_U.jsonl
+[2026-12-06T13:40:31+08:00] run/B/U model-end: falcon3-7b | elapsed=1079s | rows=50 | out_sha256=e6edebe8c7950f8e5582aba9fe6c035c0af07729c14d0d246a5a0f6c00439a8a
+[2026-12-06T13:40:31+08:00] run: DONE arm=U batch=B elapsed=3897s | out_sha256=e6edebe8c7950f8e5582aba9fe6c035c0af07729c14d0d246a5a0f6c00439a8a
+[2026-12-06T13:40:33+08:00] invoke: run arm=R batch=B step_zero_confirmed=True
+[2026-12-06T13:40:33+08:00] gpu_preflight: used=1190 MiB (阈值 <4000) | compute-apps: (查询失败)
+[2026-12-06T13:40:33+08:00] run: START arm=R batch=B | guide_sha=b42956c18da3… | docs=50 out=v18_B_R.jsonl | GPU used=1190MiB | 提示词不含金标
+[2026-12-06T13:40:39+08:00] run/B/R model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=v18_B_R.jsonl
+[2026-12-06T13:49:45+08:00] run/B/R model-end: qwen2.5-7b | elapsed=546s | rows=50 | out_sha256=edd1f3932ed556d0a4c677dceed97363c85adc1be91c9dc689ab31fa4db538ca
+[2026-12-06T13:49:45+08:00] run/B/R model-start: qwen3-8b (Qwen/Qwen3-8B, snapshot=['b968826d9c46dd6066d109eabc6255188de91218']) pending=50 out=v18_B_R.jsonl
+[2026-12-06T14:08:20+08:00] run/B/R model-end: qwen3-8b | elapsed=1115s | rows=50 | out_sha256=de21438292d7bf8ee12dba1fbfd2e496b9a61e30699125122954a0b505430a35
+[2026-12-06T14:08:20+08:00] run/B/R model-start: llama3.1-8b (NousResearch/Meta-Llama-3.1-8B-Instruct, snapshot=['d10aef7999a2b5ba950ab3974312feeedbfe0b77']) pending=50 out=v18_B_R.jsonl
+[2026-12-06T14:25:48+08:00] run/B/R model-end: llama3.1-8b | elapsed=1048s | rows=50 | out_sha256=9c82e9007045d91f6f419a0f26fa47f766176a562a39b9158eeb93aebf5746b9
+[2026-12-06T14:25:48+08:00] run/B/R model-start: falcon3-7b (tiiuae/Falcon3-7B-Instruct, snapshot=['1e57a0ecd176c7c139f289c60a74e57f887c3dfb']) pending=50 out=v18_B_R.jsonl
+[2026-12-06T14:44:57+08:00] run/B/R model-end: falcon3-7b | elapsed=1149s | rows=50 | out_sha256=8ca06434eeaaff177d45dae85cf39f342a4a24a544e78c292de2625e2e7e59db
+[2026-12-06T14:44:57+08:00] run: DONE arm=R batch=B elapsed=3865s | out_sha256=8ca06434eeaaff177d45dae85cf39f342a4a24a544e78c292de2625e2e7e59db
+[2026-12-06T14:44:59+08:00] invoke: score batch=None step_zero_confirmed=True dry=False
+[2026-12-06T14:44:59+08:00] score: START batches=['A', 'B'] | 步骤零已确认 | 读取金标（仅此一次，评分用）| pipeline_hash_changed_since_freeze=False
+[2026-12-06T14:45:00+08:00] score: DONE verdict=CERTIFY -> V18_OPERANDS.json / V18_VERDICT.json / V18_CERTIFICATE_RECORD.md

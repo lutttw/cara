@@ -1,0 +1,74 @@
+[
+ {
+  "variant": "A",
+  "doc": "CIV-轨道交通调度-005",
+  "latency_s": 16.6,
+  "new_tokens": 396,
+  "truncated": false,
+  "n_ent": 24,
+  "n_in_doc": 23,
+  "n_gold": 20,
+  "head": "[{'type': 'Capability', 'text': '设备状态监测能力'}, {'type': 'Capab",
+  "output_text": "[{'type': 'Capability', 'text': '设备状态监测能力'}, {'type': 'Capability', 'text': '客流数据与应急预案的统一处理与管理'}, {'type': 'Platform', 'text': '行车调度中心'}, {'type': 'Metric', 'text': '准确率'}, {'type': 'Value', 'text': '不低于90%'}, {'type': 'Metric', 'text': '定位误差'}, {'type': 'Value', 'text': '不超过15米'}, {'type': 'Metric', 'text': '并发处理'}, {'type': 'Value', 'text': '不少于500个'}, {'type': 'Capability', 'text': '运行图编制'}, {'type': 'Capability', 'text': '供电状态监控功能'}, {'type': 'Capability', 'text': '车辆检修记录及列车运行计划的全流程管理'}, {'type': 'Platform', 'text': '车辆段'}, {'type': 'Metric', 'text': '准确率'}, {'type': 'Value', 'text': '不低于98%'}, {'type': 'Metric', 'text': '处理时延'}, {'type': 'Value', 'text': '不超过200毫秒'}, {'type': 'Metric', 'text': '连续稳定运行'}, {'type': 'Value', 'text': '不少于12小时'}, {'type': 'Capability', 'text': '客流预测功能'}, {'type': 'Capability', 'text': '乘客信息发布能力'}, {'type': 'Capability', 'text': '列车运行计划的自动化处理'}, {'type': 'Domain', 'text': '轨道交通调度业务'}, {'type': 'Condition', 'text': '与相关系统协同运行'}]"
+ },
+ {
+  "variant": "A",
+  "doc": "CIV-气象服务保障-019",
+  "latency_s": 0.2,
+  "new_tokens": 2,
+  "truncated": false,
+  "n_ent": 0,
+  "n_in_doc": 0,
+  "n_gold": 20,
+  "head": "[]",
+  "output_text": "[]"
+ },
+ {
+  "variant": "A",
+  "doc": "CIV-医院信息平台-001",
+  "latency_s": 0.2,
+  "new_tokens": 2,
+  "truncated": false,
+  "n_ent": 0,
+  "n_in_doc": 0,
+  "n_gold": 13,
+  "head": "[]",
+  "output_text": "[]"
+ },
+ {
+  "variant": "C",
+  "doc": "CIV-轨道交通调度-005",
+  "latency_s": 13.4,
+  "new_tokens": 324,
+  "truncated": false,
+  "n_ent": 18,
+  "n_in_doc": 17,
+  "n_gold": 20,
+  "head": "[{'type': 'Capability', 'text': '设备状态监测能力'}, {'type': 'Capab",
+  "output_text": "[{'type': 'Capability', 'text': '设备状态监测能力'}, {'type': 'Capability', 'text': '客流数据与应急预案的统一处理与管理'}, {'type': 'Platform', 'text': '行车调度中心'}, {'type': 'Metric', 'text': '准确率不低于90%'}, {'type': 'Metric', 'text': '定位误差不超过15米'}, {'type': 'Metric', 'text': '不少于500个并发处理'}, {'type': 'Capability', 'text': '运行图编制'}, {'type': 'Capability', 'text': '供电状态监控功能'}, {'type': 'Capability', 'text': '车辆检修记录及列车运行计划的全流程管理'}, {'type': 'Platform', 'text': '车辆段'}, {'type': 'Metric', 'text': '准确率不低于98%'}, {'type': 'Metric', 'text': '处理时延不超过200毫秒'}, {'type': 'Metric', 'text': '连续稳定运行不少于12小时'}, {'type': 'Capability', 'text': '客流预测功能'}, {'type': 'Capability', 'text': '乘客信息发布能力'}, {'type': 'Capability', 'text': '列车运行计划的自动化处理'}, {'type': 'Domain', 'text': '轨道交通调度业务'}, {'type': 'Condition', 'text': '与相关系统协同运行'}]"
+ },
+ {
+  "variant": "C",
+  "doc": "CIV-气象服务保障-019",
+  "latency_s": 12.0,
+  "new_tokens": 294,
+  "truncated": false,
+  "n_ent": 17,
+  "n_in_doc": 17,
+  "n_gold": 20,
+  "head": "[{'type': 'Capability', 'text': '雷达拼图分析功能'}, {'type': 'Capab",
+  "output_text": "[{'type': 'Capability', 'text': '雷达拼图分析功能'}, {'type': 'Capability', 'text': '全流程管理'}, {'type': 'Platform', 'text': '观测场'}, {'type': 'Metric', 'text': '准确率不低于90%'}, {'type': 'Metric', 'text': '定位误差不超过50米'}, {'type': 'Condition', 'text': '通信链路中断时'}, {'type': 'Capability', 'text': '预警信号发布功能'}, {'type': 'Capability', 'text': '天气预报制作能力'}, {'type': 'Platform', 'text': '气象服务平台'}, {'type': 'Metric', 'text': '处理时延不超过300毫秒'}, {'type': 'Metric', 'text': '处理容量不低于500条/秒'}, {'type': 'Condition', 'text': '定位服务不可用时'}, {'type': 'Capability', 'text': '观测数据质控功能'}, {'type': 'Capability', 'text': '灾害天气追踪能力'}, {'type': 'Domain', 'text': '气象服务保障业务'}, {'type': 'Capability', 'text': '留存完整日志'}, {'type': 'Capability', 'text': '支撑事后分析'}]"
+ },
+ {
+  "variant": "C",
+  "doc": "CIV-医院信息平台-001",
+  "latency_s": 9.3,
+  "new_tokens": 234,
+  "truncated": false,
+  "n_ent": 13,
+  "n_in_doc": 13,
+  "n_gold": 13,
+  "head": "[{'type': 'Capability', 'text': '传染病上报追踪能力'}, {'type': 'Capa",
+  "output_text": "[{'type': 'Capability', 'text': '传染病上报追踪能力'}, {'type': 'Capability', 'text': '药品目录和号源数据的采集、处理与分发'}, {'type': 'Platform', 'text': '自助服务终端'}, {'type': 'Metric', 'text': '数据更新周期不超过2秒'}, {'type': 'Metric', 'text': '数据更新周期不超过10秒'}, {'type': 'Condition', 'text': '弱网离线环境条件'}, {'type': 'Capability', 'text': '检查报告审核'}, {'type': 'Object', 'text': '电子病历'}, {'type': 'Capability', 'text': '电子病历质控能力'}, {'type': 'Capability', 'text': '检验报告的自动化处理'}, {'type': 'Platform', 'text': '医院信息平台'}, {'type': 'Capability', 'text': '运行状态进行统一监控与全程记录'}, {'type': 'Domain', 'text': '医院信息平台业务场景'}]"
+ }
+]

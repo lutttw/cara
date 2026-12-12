@@ -1,0 +1,4 @@
+2026-12-02T23:36:29.023995 ACCESS split=gate purpose=blind-audit (integrity + absent-keyword screen; no predictions read)
+2026-12-02T23:41:36.895455 ACCESS split=gate purpose=final-scoring
+2026-12-02T23:41:52.900814 ACCESS split=gate purpose=post-verdict-ledger verdict=ACCEPT LB=0.8997
+2026-12-03T12:14:33 ACCESS split=gate(+mine+validate) purpose=post-review scoring-rule sensitivity reanalysis -> V13_CUAD_METRICS_ALL.json (sixth simulated review, items R4/S3; after final scoring and after verdict; verdict record unchanged)

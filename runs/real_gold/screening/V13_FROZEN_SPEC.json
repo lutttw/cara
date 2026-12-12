@@ -1,0 +1,91 @@
+{
+ "frozen_at": "2026-12-02T23:36:04.543985",
+ "prereg": "V13_PREREG.md",
+ "dataset": "CUAD v1",
+ "population": "context<=100000 chars, idx>=50",
+ "n_population": 388,
+ "split": "v13_split.json",
+ "order": "sha256(title) asc",
+ "config": {
+  "blocks": "4 (11/11/11/8)",
+  "samples": "5 (T=0,.5,.5,.7,.7)",
+  "vote": "block-internal bucket-majority>=3, tie->T=0; cross-block present-union (any block present => present)",
+  "unit": "(contract, category); correct = presence match AND span-fuzzy containment when gold present",
+  "max_tokens": 2200,
+  "workers": 5
+ },
+ "reference": {
+  "mine_mean": 0.8943,
+  "validate_mean": 0.8996,
+  "contracted_out": [
+   "Effective Date",
+   "Exclusivity",
+   "Minimum Commitment",
+   "Post-Termination Services"
+  ],
+  "n_scope": 37,
+  "usage_tokens": {
+   "mine": {
+    "in": 1234485,
+    "out": 49439
+   },
+   "validate": {
+    "in": 2217405,
+    "out": 76852
+   }
+  }
+ },
+ "scope_cats": [
+  "Affiliate License-Licensee",
+  "Affiliate License-Licensor",
+  "Agreement Date",
+  "Anti-Assignment",
+  "Audit Rights",
+  "Cap On Liability",
+  "Change Of Control",
+  "Competitive Restriction Exception",
+  "Covenant Not To Sue",
+  "Document Name",
+  "Expiration Date",
+  "Governing Law",
+  "Insurance",
+  "Ip Ownership Assignment",
+  "Irrevocable Or Perpetual License",
+  "Joint Ip Ownership",
+  "License Grant",
+  "Liquidated Damages",
+  "Most Favored Nation",
+  "No-Solicit Of Customers",
+  "No-Solicit Of Employees",
+  "Non-Compete",
+  "Non-Disparagement",
+  "Non-Transferable License",
+  "Notice Period To Terminate Renewal",
+  "Parties",
+  "Price Restrictions",
+  "Renewal Term",
+  "Revenue/Profit Sharing",
+  "Rofr/Rofo/Rofn",
+  "Source Code Escrow",
+  "Termination For Convenience",
+  "Third Party Beneficiary",
+  "Uncapped Liability",
+  "Unlimited/All-You-Can-Eat-License",
+  "Volume Restriction",
+  "Warranty Duration"
+ ],
+ "deviations": [
+  "scorer block-collision bug (raw[qid][sample] missing block key) found at reference scoring; fixed BEFORE any gate access; both halves re-scored 0.759/0.678 -> 0.894/0.900 (model outputs were intact)",
+  "cross-block merge rule (present-union) codified here as the prereg §1 clarification before any gate scoring",
+  "prereg §3(b) keyword screen vacuous: all contraction-borderline categories moved out of scope; audit = integrity + spot check + log"
+ ],
+ "sha256": {
+  "v13_run.py": "0ba2b1a0d515f6272e4ee39e45a609be18680231621fae02d48b2c0fb678e1ba",
+  "v13_score.py": "9524a2aaf4c3bf0cf4193e11a47734d8f963dcafe70a75d89fdbf0e80d1a62cc",
+  "v13_demo.json": "75cc01426b42e1b02e4822db670b830778207c43b0ab18549e57c2ea9689d2d0",
+  "v13_split.json": "f500117b5028d01850239f6cbdff10fe053cb0441bdc515797b6bdf63c91bced",
+  "cuad_blocks.json": "106f08bc0d9bbb0b5b823457bdb5626f5e480bc14b47cf8e3953de1a95c40d1a",
+  "cuad_categories.json": "6cba0ce07f5c6f55a74e45cfff513739994ddc7f32b9a68566f548e8967688d4",
+  "V13_PREREG.md": "7d0c0ab806c593bbda0fd798799a6925c5e1760a0317e83f9bf020979bf57a94"
+ }
+}

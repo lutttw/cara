@@ -1,0 +1,15 @@
+CARA Acceptance Protocol — Frozen Conditions (2026-12-02)
+================================================================
+Version: 2026-12-01 final (five conditions, no further modifications permitted)
+
+Condition (i): Spurious-consonance profile — max pairwise agreement >= 0.70 AND accuracy < 0.85
+Condition (ii): Strict accuracy floor — team mean strict set-F1 >= 0.85
+Condition (iii'): Monotone repair — Capability spurious and omitted counts do not increase from unrevised to revised
+Condition (iv): Degeneracy guard — Capability output >= 0.45 of gold Capability count
+Condition (v): Calibration gate — lower 95% bound of strict accuracy on >= 20 real-gold documents >= 0.85
+
+All five conditions must pass for a certificate to be issued. No further modifications permitted.
+
+
+SHA-256: f925f4db6b79d33721f92bff9a9aaa5a6fc1df2850d3b0a8fa4765a3039a129d
+Frozen: 2026-12-02

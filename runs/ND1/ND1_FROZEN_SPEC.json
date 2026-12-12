@@ -1,0 +1,170 @@
+{
+ "run": "ND1",
+ "frozen_at": "2026-12-09T18:26:51+08:00",
+ "prereg": {
+  "path": "prereg/ND1_PREREG.md",
+  "sha256": "47ff17132ca9978a5e8965e8111ed2e1af3f6a61944cb534006fb0f84af55571"
+ },
+ "statement": {
+  "path": "prereg/ND1_CONVENTION_STATEMENT.md",
+  "sha256": "57cd1bfe1a75f9e5b216afe5bf0640b80eb9493f5558e4a4e463155783bd9b06"
+ },
+ "generator": {
+  "source_sha256": "6bc578b5c00ab3295f08f9fe5c8b1254ce3b19c129e55dcc6f61d09c850120bd",
+  "copy_sha256": "fe8cc3bf5382fa72844c4ae63df169697d783388c389d8a0dd4f72560bd73266"
+ },
+ "lexicon": {
+  "path": "lexicon/doc_lexicon_nd1.json",
+  "sha256": "747a5408319f595f3b2fab59f00becb96e424e70b65ba92d99bc5515774e7489"
+ },
+ "batches": {
+  "demo": {
+   "seed": 20261214,
+   "n": 10,
+   "sha256": "c26be276123ee99535067d40044f00d84b58dc73e2bfa0b1b6574dade6fb7c9e",
+   "prefix": "ND1D"
+  },
+  "dev": {
+   "seed": 20261210,
+   "n": 50,
+   "sha256": "e878730c3789ffc8f01883e000ed7797864a65e8e168ac82504c9673d67d62e5",
+   "prefix": "ND1"
+  }
+ },
+ "cert_pool": {
+  "seed": 20261211,
+  "n": 50,
+  "prefix": "ND1C",
+  "note": "证书批在冻结之后才按这里写定的种子、篇数与前缀生成；实际哈希记入批次清单，由 check_cert 核对"
+ },
+ "guidelines": {
+  "A0_sha256_bytes": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654",
+  "A0_sha256_text_lf": "bbd8d993cd28a3a70aeb222a330b28355502cc638f03f9e3e723903da678efe4",
+  "A1": {
+   "base": {
+    "path": "guidelines/g_b0.md (release; CRLF bytes as committed)",
+    "sha256_bytes": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654",
+    "sha256_text_lf": "bbd8d993cd28a3a70aeb222a330b28355502cc638f03f9e3e723903da678efe4"
+   },
+   "demos": [
+    {
+     "id": "ND1D-港口集装箱码头-002",
+     "n_sent": 8,
+     "n_gold_entities": 13
+    },
+    {
+     "id": "ND1D-港口集装箱码头-006",
+     "n_sent": 12,
+     "n_gold_entities": 23
+    }
+   ],
+   "seed_draw": 20261215,
+   "a1": {
+    "path": "guidelines/ND1_g_A1.md",
+    "sha256": "65c97d4fd8b993577e14235b0a5662eb0d3694d9fb437cde17515a381119d11f"
+   },
+   "built_at": "2026-12-09T16:20:20+08:00"
+  }
+ },
+ "rule_table": [
+  "具备",
+  "实现",
+  "提供",
+  "支持"
+ ],
+ "models": [
+  {
+   "repo": "Qwen/Qwen2.5-7B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--Qwen--Qwen2.5-7B-Instruct",
+   "snapshots": [
+    "a09a35458c702b33eeacc393d103063234e8bc28"
+   ],
+   "present": true
+  },
+  {
+   "repo": "Qwen/Qwen3-8B",
+   "cache_dir": "<cache>/hf_cache/hub/models--Qwen--Qwen3-8B",
+   "snapshots": [
+    "b968826d9c46dd6066d109eabc6255188de91218"
+   ],
+   "present": true
+  },
+  {
+   "repo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct",
+   "snapshots": [
+    "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+   ],
+   "present": true
+  },
+  {
+   "repo": "tiiuae/Falcon3-7B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--tiiuae--Falcon3-7B-Instruct",
+   "snapshots": [
+    "1e57a0ecd176c7c139f289c60a74e57f887c3dfb"
+   ],
+   "present": true
+  }
+ ],
+ "decoding": {
+  "greedy": true,
+  "do_sample": false,
+  "per_doc_seed": 0,
+  "precision": "bf16",
+  "attn": "sdpa",
+  "device_map": "cuda",
+  "max_length_input": 4096,
+  "max_new_tokens": 900,
+  "chat_template": "apply_chat_template(add_generation_prompt=True)；Qwen3-8B enable_thinking=False"
+ },
+ "fusion_disclosure": {
+  "method": "majority vote (mv_fused)",
+  "tau": 0.3
+ },
+ "threshold": {
+  "rule": "gap between the lowest lower bound of the configurations that meet the other conditions and the highest of those that do not; midpoint rounded down to 0.05",
+  "satisfying": {
+   "A1": 0.9416759469725199,
+   "A2": 0.9465558352739581
+  },
+  "not_satisfying": {
+   "A0": 0.586355583972076
+  },
+  "gap": [
+   0.586355583972076,
+   0.9416759469725199
+  ],
+  "midpoint": 0.764016,
+  "rounded_down": 0.75,
+  "floor": 0.75,
+  "rule_identified": true,
+  "dev_readings_sha256": "dfc09ec3fe69c84e3ee3a57aa8ce3b52401c4637eb3ce4393edc19ec7f7a0c93",
+  "derived_at": "2026-12-09T18:02:06+08:00",
+  "dry_run": false
+ },
+ "selected_arm": "A2",
+ "dev_readings_sha256": "dfc09ec3fe69c84e3ee3a57aa8ce3b52401c4637eb3ce4393edc19ec7f7a0c93",
+ "anchor": {
+  "items_sha256": "16aa088da32ee803da1b4514ec51ef168a49a9f976573a76c4d76556c8c84887",
+  "judge_sha256": "e8824d299bca07e2df5f972b77f48b843e7c3f1d526f5a4049733ed3e803db42",
+  "injection_precondition": {
+   "rule": "两裁判共同拒收的类型替换与虚构跨度条目各不低于 0.90",
+   "met": true
+  }
+ },
+ "pipeline_script": {
+  "path": "nd1_pipeline.py",
+  "sha256": "c0cd2deb1c66156b286b85c8981cc60aa0dc028c052065bee08d77366854baa3"
+ },
+ "seeds": {
+  "demo_pool": 20261214,
+  "draw": 20261215,
+  "dev": 20261210,
+  "cert": 20261211,
+  "boot": [
+   2000,
+   20261212
+  ],
+  "anchor": 20261213
+ }
+}

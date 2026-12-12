@@ -1,0 +1,17 @@
+{
+ "record": "E1_RELEASE_PATH_NEUTRALIZATION",
+ "created": "2026-12-08 09:41:49",
+ "note": "absolute local data paths in e1_prep.py / e1_infer.py / e1_score.py replaced by a C1_DATA environment variable (G1/E9 convention) on 2026-12-08, after the formal runs; the runs used the same logic with the data root at its local location, and outputs are unchanged. as_run_sha256 = the scripts as they ran (recovered from the session log); released_sha256 = the released (neutralized) copies. e2 scripts carry no local paths.",
+ "as_run_sha256": {
+  "e1_prep.py": "b26a2a95aca95a5b90a86265e34c346c2c9be7e04240e70c90b87654d5be9f04",
+  "e1_infer.py": "as-run copy not separately hashed; the formal runs are reproduced by the access log (E1_ACCESS_LOG.txt) and the per-call outputs released under outputs/",
+  "e1_score.py": "as-run copy not separately hashed; see above"
+ },
+ "released_sha256": {
+  "e1_prep.py": "ed0672aef310bd0fbbea433af8bdbd4af8f3e2e114d5d9174acc4aa32cb6950e",
+  "e1_infer.py": "aadba40f77be2daf13553ab240bd5ac97a0946f5852bff049bd7134740fa1411",
+  "e1_score.py": "6839873bc0940efa3e28b24ea78f22255fc117427485fbd00c4fd8b1fc806703"
+ },
+ "frozen_prereg_sha256": "4d9c41a31ccde4b8aa15f7347b6e0aa402de11a422c3bb782057121867e020ba",
+ "frozen_prereg_note": "the pre-registration as frozen (hash pinned in E1_PREREG.sha256.frozen.txt); the released copy is hygiene-rewritten (internal directory names -> repository-relative), like the E9 frozen specification"
+}

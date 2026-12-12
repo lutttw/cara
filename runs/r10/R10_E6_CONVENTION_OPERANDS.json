@@ -1,0 +1,1275 @@
+{
+ "task": "E6 certificate operands of the final and deployable configurations under the declared and the alternative span convention (selection set, 50 documents) Control set: items extracted by at least three of the four annotators and absent from the gold; this rule reproduces the authors' control set exactly (see R10_E5_RESIDUAL.json).",
+ "inputs_sha256": {
+  "<workdir>/E1_release/staging/data/CONCORD/civ_heldout.jsonl": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2",
+  "<workdir>/E1_release/staging/outputs/CONCORD/civ_heldout_d0.jsonl": "55bdc133a446c143344fba321b39046194f348ef78ba9b01c685e0a3c4bf25b8",
+  "<workdir>/E1_release/staging/outputs/CONCORD/civ_heldout_rand.jsonl": "524cf4ee62bb67994d5dfb32a74c9ef3ae33b953a6bac5004249d9c0537ef29f",
+  "<workdir>/E1_release/staging/outputs/CONCORD/civ_heldout_rand_rules.jsonl": "bb270a35614a6d1741aad5b58a20c712e499036345ec11016f0612d19d988e0a",
+  "<workdir>/E1_release/staging/outputs/CONCORD/civ_heldout_rand_fused.jsonl": "eb5901e2f052a9599e023c810e60646fb35e90bae602c084d9536b693003d2cd",
+  "<source-results>/CIV_CONVENTION.json": "dadf83468437cad61b3c6d70c89347b9bd02c0ba8068dac315c3535cff43fb0c",
+  "<workdir>/E1_release/staging/runs/CONCORD/CIV_ACCEPTANCE.json": "24cc4609a75f9a4c7d065ed26d795b05d526933c856d06cda0e6dc4b11720940",
+  "<workdir>/E1_release/staging/runs/CONCORD/FINAL_CIV.json": "7dba6792c0083d60f8aaa953371041ef8de1b1af90bc92547787de86cfcc9b0a",
+  "<workdir>/E1_release/staging/scoring/detect_bench.py": "9cd8df032a6526db31b05c4d6f418de5d3c0f0ad534fa77495e5f36e5f280f7c",
+  "<workdir>/E1_release/staging/scoring/eval_v2.py": "bcfa830d679d625e4893e16a42e66e977bdbe93cc6693e792a4329ae098f0cbe",
+  "<workdir>/E1_release/staging/scoring/r4_common.py": "434a763d5160f74cbd24b315bf56a8063d3626589b4ed39bb07cb8faea566ff8",
+  "<workdir>/E1_release/staging/scoring/label_models.py": "d8d0a8aa6a2219ca0e8af4da3184fdc9965cc8937d39b14e6096de234b1e180a",
+  "<workdir>/E1_release/staging/scoring/s2_rule_matrix.py": "881d912cfd9e1261f7f1aaf15282ad3f4f915a78c56aa1da5a585af26668a6da",
+  "<workdir>/E1_release/staging/scoring/analyze_c1.py": "c3a18ba8c12dc011c71dd8e5257bd34b016ef5736ee137861ecdb0461a9c54f8",
+  "<workdir>/E1_release/staging/scoring/compute_acceptance_matrix.py": "dc70ef36476b7c2a8850938bc65b839b5f80968122d6deb2134f16bfc9a3b796",
+  "<frozen>/manuscript_eswa.tex": "1fe315cd01ca7cf6646bbf3dd26bd9c081e6d4cd4e5e225d37fc3ba88bba80a3",
+  "<frozen>/supplementary_eswa.tex": "4688a9994fa4c83d99adf5a512e0597592ab57e35af78e37a7687f4d2e9e2c86",
+  "<workdir>/E1_release/staging/runs/V18/V18_OPERANDS.json": "5d1fbc73d7c8d927ca6e89d97892705a7c3575ae3e43c0b5cfa0088d7f3f0c29"
+ },
+ "manuscript_number_search_0.796_0.7955": {
+  "manuscript_eswa.tex": {
+   "sha256": "1fe315cd01ca7cf6646bbf3dd26bd9c081e6d4cd4e5e225d37fc3ba88bba80a3",
+   "occurrences": {
+    "0.796": [
+     {
+      "line": 444,
+      "label": "sec:results-acceptance",
+      "context": "\\medskip\\noindent \\textbf{A prospective confirmation run on fresh references.} The certificate of this study is issued under the revised conditions, which were completed after the configuration had been selected, so the protocol's claim is exercised once more under standards fixed in advance. A pre-"
+     }
+    ],
+    "0.7955": []
+   }
+  },
+  "supplementary_eswa.tex": {
+   "sha256": "4688a9994fa4c83d99adf5a512e0597592ab57e35af78e37a7687f4d2e9e2c86",
+   "occurrences": {
+    "0.796": [
+     {
+      "line": 1556,
+      "label": "tab:v18",
+      "context": "A & unrevised, fused & 0.796 [0.769, 0.819] & --- (unrepaired) & 1.03 & rejected (accuracy floor) \\\\"
+     }
+    ],
+    "0.7955": []
+   }
+  },
+  "V18_OPERANDS.json": {
+   "sha256": "5d1fbc73d7c8d927ca6e89d97892705a7c3575ae3e43c0b5cfa0088d7f3f0c29",
+   "paths_of_0.7955": [
+    "batches.A.F_u.strict",
+    "batches.A.F_u.per_model.mv"
+   ],
+   "paths_of_0.79549": [],
+   "context": "batch A key F_u = fused unrevised arm; strict printed at 4 decimals as 0.7955 (lo 0.7685, hi 0.8185)"
+  }
+ },
+ "alternative_convention": {
+  "source": "results/CIV_CONVENTION.json produced by src/compute_convention_mutation.py (<source-tree>; both read as text only, construction re-implemented verbatim)",
+  "ctrl_items": "the 56 control-set items (the authors' endorsed high-consensus non-gold items; == the items extracted by >= 3 of the 4 annotators and absent from the gold, verified in E5)",
+  "rule": "each ctrl item (norm(text), type) is ADDED to the document gold and REPLACES every same-type gold entity g with g != item, containment in either direction (t in g or g in t) and len(g) >= 2",
+  "n_ctrl": 56,
+  "n_swapped": 52,
+  "n_gold_declared": 817,
+  "n_gold_union": 873,
+  "n_gold_alt": 821,
+  "expected_from_record": {
+   "n_ctrl": 56,
+   "n_swapped": 52,
+   "n_gold_declared": 817,
+   "n_gold_union": 873,
+   "n_gold_alt": 821
+  },
+  "arms_of_printed_0.672_to_0.908": "unrevised (D0) 0.6724 -> final (V1: gold demonstrations + validation rule) 0.9084, strict set-F1 under the alternative gold (released record values)",
+  "matches_released_record": true
+ },
+ "S28_reproduction": {
+  "all_match": true,
+  "tables": {
+   "unrevised (D0)": {
+    "declared": {
+     "recomputed": {
+      "strict": 0.6159,
+      "spur": 410,
+      "bd": 737,
+      "miss": 537
+     },
+     "lo": 0.5936,
+     "hi": 0.6362,
+     "released_record": {
+      "strict": 0.6159,
+      "lo": 0.5936,
+      "hi": 0.6362,
+      "spur": 410,
+      "bd": 737,
+      "miss": 537
+     },
+     "printed_S28": {
+      "strict": 0.616,
+      "bd": 737
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    },
+    "union": {
+     "recomputed": {
+      "strict": 0.653,
+      "spur": 377,
+      "bd": 585,
+      "miss": 728
+     },
+     "lo": 0.6317,
+     "hi": 0.6732,
+     "released_record": {
+      "strict": 0.653,
+      "lo": 0.6317,
+      "hi": 0.6732,
+      "spur": 377,
+      "bd": 585,
+      "miss": 728
+     },
+     "printed_S28": {
+      "strict": 0.653,
+      "bd": 585
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    },
+    "alternative": {
+     "recomputed": {
+      "strict": 0.6724,
+      "spur": 385,
+      "bd": 592,
+      "miss": 528
+     },
+     "lo": 0.6491,
+     "hi": 0.6938,
+     "released_record": {
+      "strict": 0.6724,
+      "lo": 0.6491,
+      "hi": 0.6938,
+      "spur": 385,
+      "bd": 592,
+      "miss": 528
+     },
+     "printed_S28": {
+      "strict": 0.672,
+      "bd": 592
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    }
+   },
+   "gold demos": {
+    "declared": {
+     "recomputed": {
+      "strict": 0.9639,
+      "spur": 32,
+      "bd": 56,
+      "miss": 72
+     },
+     "lo": 0.9538,
+     "hi": 0.9725,
+     "released_record": {
+      "strict": 0.9639,
+      "lo": 0.9538,
+      "hi": 0.9725,
+      "spur": 32,
+      "bd": 56,
+      "miss": 72
+     },
+     "printed_S28": {
+      "strict": 0.964,
+      "bd": 56
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    },
+    "union": {
+     "recomputed": {
+      "strict": 0.9352,
+      "spur": 32,
+      "bd": 39,
+      "miss": 296
+     },
+     "lo": 0.9229,
+     "hi": 0.9458,
+     "released_record": {
+      "strict": 0.9352,
+      "lo": 0.9229,
+      "hi": 0.9458,
+      "spur": 32,
+      "bd": 39,
+      "miss": 296
+     },
+     "printed_S28": {
+      "strict": 0.935,
+      "bd": 39
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    },
+    "alternative": {
+     "recomputed": {
+      "strict": 0.9069,
+      "spur": 48,
+      "bd": 207,
+      "miss": 104
+     },
+     "lo": 0.8891,
+     "hi": 0.9228,
+     "released_record": {
+      "strict": 0.9069,
+      "lo": 0.8891,
+      "hi": 0.9228,
+      "spur": 48,
+      "bd": 207,
+      "miss": 104
+     },
+     "printed_S28": {
+      "strict": 0.907,
+      "bd": 207
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    }
+   },
+   "final (demos + rule)": {
+    "declared": {
+     "recomputed": {
+      "strict": 0.9654,
+      "spur": 24,
+      "bd": 56,
+      "miss": 72
+     },
+     "lo": 0.9555,
+     "hi": 0.9738,
+     "released_record": {
+      "strict": 0.9654,
+      "lo": 0.9555,
+      "hi": 0.9738,
+      "spur": 24,
+      "bd": 56,
+      "miss": 72
+     },
+     "printed_S28": {
+      "strict": 0.965,
+      "bd": 56
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    },
+    "union": {
+     "recomputed": {
+      "strict": 0.9366,
+      "spur": 24,
+      "bd": 39,
+      "miss": 296
+     },
+     "lo": 0.9246,
+     "hi": 0.9472,
+     "released_record": {
+      "strict": 0.9366,
+      "lo": 0.9246,
+      "hi": 0.9472,
+      "spur": 24,
+      "bd": 39,
+      "miss": 296
+     },
+     "printed_S28": {
+      "strict": 0.937,
+      "bd": 39
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    },
+    "alternative": {
+     "recomputed": {
+      "strict": 0.9084,
+      "spur": 40,
+      "bd": 207,
+      "miss": 104
+     },
+     "lo": 0.8909,
+     "hi": 0.924,
+     "released_record": {
+      "strict": 0.9084,
+      "lo": 0.8909,
+      "hi": 0.924,
+      "spur": 40,
+      "bd": 207,
+      "miss": 104
+     },
+     "printed_S28": {
+      "strict": 0.908,
+      "bd": 207
+     },
+     "strict_matches_record": true,
+     "sbo_matches_record": true,
+     "ci_matches_record": true,
+     "strict_matches_printed": true,
+     "bd_matches_printed": true,
+     "ok": true
+    }
+   }
+  }
+ },
+ "operands": {
+  "unrevised": {
+   "declared": {
+    "strict": 0.6159,
+    "per_model": {
+     "qwen2.5-7b": 0.5809,
+     "qwen3-8b": 0.7898,
+     "llama3.1-8b": 0.5957,
+     "falcon3-7b": 0.4972
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.5963,
+     "hi": 0.6357
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.5936,
+     "hi": 0.6362
+    },
+    "spur": 410,
+    "bd": 737,
+    "miss": 537,
+    "dev": 1684,
+    "cap_spur": 180,
+    "cap_bd": 110,
+    "cap_miss": 15,
+    "rho": 0.9231,
+    "guard": 1.2115,
+    "n_annotations": 200,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 0.6926,
+     "CIV-医院信息平台-009": 0.7295,
+     "CIV-医院信息平台-015": 0.6931,
+     "CIV-医院信息平台-018": 0.7555,
+     "CIV-城市运行管理-005": 0.6966,
+     "CIV-城市运行管理-009": 0.5502,
+     "CIV-城市运行管理-011": 0.5681,
+     "CIV-城市运行管理-013": 0.6735,
+     "CIV-工业生产监控-003": 0.5471,
+     "CIV-工业生产监控-013": 0.5211,
+     "CIV-工业生产监控-014": 0.6111,
+     "CIV-工业生产监控-015": 0.6278,
+     "CIV-应急救援指挥-007": 0.6227,
+     "CIV-应急救援指挥-008": 0.6216,
+     "CIV-应急救援指挥-011": 0.4233,
+     "CIV-应急救援指挥-013": 0.6028,
+     "CIV-政务服务审批-003": 0.5852,
+     "CIV-政务服务审批-006": 0.5952,
+     "CIV-政务服务审批-014": 0.5345,
+     "CIV-政务服务审批-018": 0.6484,
+     "CIV-智慧农业-002": 0.6119,
+     "CIV-智慧农业-010": 0.6362,
+     "CIV-智慧农业-012": 0.6551,
+     "CIV-智慧农业-013": 0.6458,
+     "CIV-民航航班保障-001": 0.5755,
+     "CIV-民航航班保障-004": 0.5957,
+     "CIV-民航航班保障-017": 0.6627,
+     "CIV-民航航班保障-019": 0.6101,
+     "CIV-气象服务保障-003": 0.5865,
+     "CIV-气象服务保障-004": 0.7404,
+     "CIV-气象服务保障-017": 0.4892,
+     "CIV-气象服务保障-018": 0.6478,
+     "CIV-环境监测预警-008": 0.467,
+     "CIV-环境监测预警-010": 0.6659,
+     "CIV-环境监测预警-013": 0.6687,
+     "CIV-电信网络运维-009": 0.7552,
+     "CIV-电信网络运维-012": 0.546,
+     "CIV-电信网络运维-019": 0.5699,
+     "CIV-电网调度-006": 0.6057,
+     "CIV-电网调度-010": 0.5182,
+     "CIV-电网调度-018": 0.7177,
+     "CIV-轨道交通调度-006": 0.5624,
+     "CIV-轨道交通调度-011": 0.7187,
+     "CIV-轨道交通调度-014": 0.4647,
+     "CIV-银行支付清算-012": 0.5727,
+     "CIV-银行支付清算-019": 0.677,
+     "CIV-银行支付清算-020": 0.6662,
+     "CIV-高速公路运营-010": 0.5847,
+     "CIV-高速公路运营-018": 0.6167,
+     "CIV-高速公路运营-019": 0.6607
+    },
+    "eta_vs_unrevised": 1.0
+   },
+   "alternative": {
+    "strict": 0.6724,
+    "per_model": {
+     "qwen2.5-7b": 0.6538,
+     "qwen3-8b": 0.8466,
+     "llama3.1-8b": 0.6469,
+     "falcon3-7b": 0.5421
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.6521,
+     "hi": 0.6928
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.6491,
+     "hi": 0.6938
+    },
+    "spur": 385,
+    "bd": 592,
+    "miss": 528,
+    "dev": 1505,
+    "cap_spur": 180,
+    "cap_bd": 110,
+    "cap_miss": 15,
+    "rho": 0.9231,
+    "guard": 1.2115,
+    "n_annotations": 200,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 0.7548,
+     "CIV-医院信息平台-009": 0.7887,
+     "CIV-医院信息平台-015": 0.7547,
+     "CIV-医院信息平台-018": 0.77,
+     "CIV-城市运行管理-005": 0.6966,
+     "CIV-城市运行管理-009": 0.6514,
+     "CIV-城市运行管理-011": 0.6801,
+     "CIV-城市运行管理-013": 0.6735,
+     "CIV-工业生产监控-003": 0.6372,
+     "CIV-工业生产监控-013": 0.5999,
+     "CIV-工业生产监控-014": 0.6111,
+     "CIV-工业生产监控-015": 0.7927,
+     "CIV-应急救援指挥-007": 0.6356,
+     "CIV-应急救援指挥-008": 0.6861,
+     "CIV-应急救援指挥-011": 0.508,
+     "CIV-应急救援指挥-013": 0.6536,
+     "CIV-政务服务审批-003": 0.5852,
+     "CIV-政务服务审批-006": 0.6607,
+     "CIV-政务服务审批-014": 0.6164,
+     "CIV-政务服务审批-018": 0.7826,
+     "CIV-智慧农业-002": 0.6119,
+     "CIV-智慧农业-010": 0.6362,
+     "CIV-智慧农业-012": 0.7095,
+     "CIV-智慧农业-013": 0.6904,
+     "CIV-民航航班保障-001": 0.6606,
+     "CIV-民航航班保障-004": 0.6405,
+     "CIV-民航航班保障-017": 0.7033,
+     "CIV-民航航班保障-019": 0.6422,
+     "CIV-气象服务保障-003": 0.6945,
+     "CIV-气象服务保障-004": 0.7776,
+     "CIV-气象服务保障-017": 0.4892,
+     "CIV-气象服务保障-018": 0.7407,
+     "CIV-环境监测预警-008": 0.7055,
+     "CIV-环境监测预警-010": 0.7061,
+     "CIV-环境监测预警-013": 0.6687,
+     "CIV-电信网络运维-009": 0.8031,
+     "CIV-电信网络运维-012": 0.6006,
+     "CIV-电信网络运维-019": 0.6346,
+     "CIV-电网调度-006": 0.6668,
+     "CIV-电网调度-010": 0.5796,
+     "CIV-电网调度-018": 0.7865,
+     "CIV-轨道交通调度-006": 0.5624,
+     "CIV-轨道交通调度-011": 0.7634,
+     "CIV-轨道交通调度-014": 0.4647,
+     "CIV-银行支付清算-012": 0.6389,
+     "CIV-银行支付清算-019": 0.7792,
+     "CIV-银行支付清算-020": 0.7345,
+     "CIV-高速公路运营-010": 0.7103,
+     "CIV-高速公路运营-018": 0.6167,
+     "CIV-高速公路运营-019": 0.6607
+    },
+    "eta_vs_unrevised": 1.0
+   }
+  },
+  "final": {
+   "declared": {
+    "strict": 0.9654,
+    "per_model": {
+     "qwen2.5-7b": 0.9778,
+     "qwen3-8b": 0.9717,
+     "llama3.1-8b": 0.967,
+     "falcon3-7b": 0.9453
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.9566,
+     "hi": 0.974
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.9555,
+     "hi": 0.9738
+    },
+    "spur": 24,
+    "bd": 56,
+    "miss": 72,
+    "dev": 152,
+    "cap_spur": 4,
+    "cap_bd": 1,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "guard": 1.0051,
+    "n_annotations": 200,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 1.0,
+     "CIV-医院信息平台-009": 0.9815,
+     "CIV-医院信息平台-015": 0.9853,
+     "CIV-医院信息平台-018": 1.0,
+     "CIV-城市运行管理-005": 0.9868,
+     "CIV-城市运行管理-009": 0.9833,
+     "CIV-城市运行管理-011": 1.0,
+     "CIV-城市运行管理-013": 1.0,
+     "CIV-工业生产监控-003": 0.9891,
+     "CIV-工业生产监控-013": 0.9323,
+     "CIV-工业生产监控-014": 0.9736,
+     "CIV-工业生产监控-015": 0.9155,
+     "CIV-应急救援指挥-007": 0.9902,
+     "CIV-应急救援指挥-008": 1.0,
+     "CIV-应急救援指挥-011": 0.9853,
+     "CIV-应急救援指挥-013": 0.8897,
+     "CIV-政务服务审批-003": 0.9708,
+     "CIV-政务服务审批-006": 0.9762,
+     "CIV-政务服务审批-014": 0.9327,
+     "CIV-政务服务审批-018": 1.0,
+     "CIV-智慧农业-002": 0.9341,
+     "CIV-智慧农业-010": 1.0,
+     "CIV-智慧农业-012": 0.9666,
+     "CIV-智慧农业-013": 0.9796,
+     "CIV-民航航班保障-001": 0.9414,
+     "CIV-民航航班保障-004": 0.9492,
+     "CIV-民航航班保障-017": 0.9605,
+     "CIV-民航航班保障-019": 0.9685,
+     "CIV-气象服务保障-003": 0.9297,
+     "CIV-气象服务保障-004": 1.0,
+     "CIV-气象服务保障-017": 0.941,
+     "CIV-气象服务保障-018": 0.8633,
+     "CIV-环境监测预警-008": 0.8725,
+     "CIV-环境监测预警-010": 0.9382,
+     "CIV-环境监测预警-013": 1.0,
+     "CIV-电信网络运维-009": 0.9767,
+     "CIV-电信网络运维-012": 0.99,
+     "CIV-电信网络运维-019": 0.9762,
+     "CIV-电网调度-006": 0.9615,
+     "CIV-电网调度-010": 0.9886,
+     "CIV-电网调度-018": 0.9654,
+     "CIV-轨道交通调度-006": 0.9783,
+     "CIV-轨道交通调度-011": 0.9753,
+     "CIV-轨道交通调度-014": 0.9457,
+     "CIV-银行支付清算-012": 0.9508,
+     "CIV-银行支付清算-019": 0.9503,
+     "CIV-银行支付清算-020": 1.0,
+     "CIV-高速公路运营-010": 1.0,
+     "CIV-高速公路运营-018": 0.9429,
+     "CIV-高速公路运营-019": 0.9331
+    },
+    "eta_vs_unrevised": 0.0903
+   },
+   "alternative": {
+    "strict": 0.9084,
+    "per_model": {
+     "qwen2.5-7b": 0.9043,
+     "qwen3-8b": 0.9178,
+     "llama3.1-8b": 0.9293,
+     "falcon3-7b": 0.882
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.8927,
+     "hi": 0.9243
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.8909,
+     "hi": 0.924
+    },
+    "spur": 40,
+    "bd": 207,
+    "miss": 104,
+    "dev": 351,
+    "cap_spur": 4,
+    "cap_bd": 1,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "guard": 1.0051,
+    "n_annotations": 200,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 0.9412,
+     "CIV-医院信息平台-009": 0.906,
+     "CIV-医院信息平台-015": 0.9327,
+     "CIV-医院信息平台-018": 0.9811,
+     "CIV-城市运行管理-005": 0.9868,
+     "CIV-城市运行管理-009": 0.8429,
+     "CIV-城市运行管理-011": 0.8421,
+     "CIV-城市运行管理-013": 1.0,
+     "CIV-工业生产监控-003": 0.8992,
+     "CIV-工业生产监控-013": 0.8546,
+     "CIV-工业生产监控-014": 0.9736,
+     "CIV-工业生产监控-015": 0.7893,
+     "CIV-应急救援指挥-007": 0.9306,
+     "CIV-应急救援指挥-008": 0.9091,
+     "CIV-应急救援指挥-011": 0.8636,
+     "CIV-应急救援指挥-013": 0.8205,
+     "CIV-政务服务审批-003": 0.9708,
+     "CIV-政务服务审批-006": 0.9069,
+     "CIV-政务服务审批-014": 0.9313,
+     "CIV-政务服务审批-018": 0.7692,
+     "CIV-智慧农业-002": 0.9341,
+     "CIV-智慧农业-010": 1.0,
+     "CIV-智慧农业-012": 0.9136,
+     "CIV-智慧农业-013": 0.9383,
+     "CIV-民航航班保障-001": 0.8742,
+     "CIV-民航航班保障-004": 0.904,
+     "CIV-民航航班保障-017": 0.9079,
+     "CIV-民航航班保障-019": 0.9476,
+     "CIV-气象服务保障-003": 0.902,
+     "CIV-气象服务保障-004": 0.95,
+     "CIV-气象服务保障-017": 0.941,
+     "CIV-气象服务保障-018": 0.79,
+     "CIV-环境监测预警-008": 0.7997,
+     "CIV-环境监测预警-010": 0.91,
+     "CIV-环境监测预警-013": 1.0,
+     "CIV-电信网络运维-009": 0.9308,
+     "CIV-电信网络运维-012": 0.9123,
+     "CIV-电信网络运维-019": 0.9069,
+     "CIV-电网调度-006": 0.923,
+     "CIV-电网调度-010": 0.8977,
+     "CIV-电网调度-018": 0.9188,
+     "CIV-轨道交通调度-006": 0.9783,
+     "CIV-轨道交通调度-011": 0.9112,
+     "CIV-轨道交通调度-014": 0.9457,
+     "CIV-银行支付清算-012": 0.9523,
+     "CIV-银行支付清算-019": 0.754,
+     "CIV-银行支付清算-020": 0.9091,
+     "CIV-高速公路运营-010": 0.8372,
+     "CIV-高速公路运营-018": 0.9429,
+     "CIV-高速公路运营-019": 0.9331
+    },
+    "eta_vs_unrevised": 0.2332
+   }
+  },
+  "deployable": {
+   "declared": {
+    "strict": 0.9832,
+    "per_model": {
+     "mv": 0.9832
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.9752,
+     "hi": 0.9909
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.9739,
+     "hi": 0.9913
+    },
+    "spur": 5,
+    "bd": 11,
+    "miss": 2,
+    "dev": 18,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "guard": 1.0,
+    "n_annotations": 50,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 1.0,
+     "CIV-医院信息平台-009": 1.0,
+     "CIV-医院信息平台-015": 1.0,
+     "CIV-医院信息平台-018": 1.0,
+     "CIV-城市运行管理-005": 1.0,
+     "CIV-城市运行管理-009": 1.0,
+     "CIV-城市运行管理-011": 1.0,
+     "CIV-城市运行管理-013": 1.0,
+     "CIV-工业生产监控-003": 1.0,
+     "CIV-工业生产监控-013": 0.9231,
+     "CIV-工业生产监控-014": 1.0,
+     "CIV-工业生产监控-015": 0.8889,
+     "CIV-应急救援指挥-007": 1.0,
+     "CIV-应急救援指挥-008": 1.0,
+     "CIV-应急救援指挥-011": 1.0,
+     "CIV-应急救援指挥-013": 0.9655,
+     "CIV-政务服务审批-003": 1.0,
+     "CIV-政务服务审批-006": 1.0,
+     "CIV-政务服务审批-014": 0.9474,
+     "CIV-政务服务审批-018": 1.0,
+     "CIV-智慧农业-002": 0.9302,
+     "CIV-智慧农业-010": 1.0,
+     "CIV-智慧农业-012": 0.9744,
+     "CIV-智慧农业-013": 1.0,
+     "CIV-民航航班保障-001": 1.0,
+     "CIV-民航航班保障-004": 0.9545,
+     "CIV-民航航班保障-017": 1.0,
+     "CIV-民航航班保障-019": 0.9796,
+     "CIV-气象服务保障-003": 1.0,
+     "CIV-气象服务保障-004": 1.0,
+     "CIV-气象服务保障-017": 0.9714,
+     "CIV-气象服务保障-018": 0.9091,
+     "CIV-环境监测预警-008": 0.8889,
+     "CIV-环境监测预警-010": 1.0,
+     "CIV-环境监测预警-013": 1.0,
+     "CIV-电信网络运维-009": 1.0,
+     "CIV-电信网络运维-012": 1.0,
+     "CIV-电信网络运维-019": 1.0,
+     "CIV-电网调度-006": 1.0,
+     "CIV-电网调度-010": 1.0,
+     "CIV-电网调度-018": 1.0,
+     "CIV-轨道交通调度-006": 1.0,
+     "CIV-轨道交通调度-011": 1.0,
+     "CIV-轨道交通调度-014": 1.0,
+     "CIV-银行支付清算-012": 0.9444,
+     "CIV-银行支付清算-019": 0.9615,
+     "CIV-银行支付清算-020": 1.0,
+     "CIV-高速公路运营-010": 1.0,
+     "CIV-高速公路运营-018": 0.9756,
+     "CIV-高速公路运营-019": 0.9474
+    },
+    "eta_vs_unrevised": 0.0107,
+    "eta_vs_mv_on_unrevised_released_reference": 0.0579
+   },
+   "alternative": {
+    "strict": 0.9211,
+    "per_model": {
+     "mv": 0.9211
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.905,
+     "hi": 0.9375
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.903,
+     "hi": 0.937
+    },
+    "spur": 9,
+    "bd": 53,
+    "miss": 10,
+    "dev": 72,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "guard": 1.0,
+    "n_annotations": 50,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 0.9412,
+     "CIV-医院信息平台-009": 0.9231,
+     "CIV-医院信息平台-015": 0.9474,
+     "CIV-医院信息平台-018": 0.9811,
+     "CIV-城市运行管理-005": 1.0,
+     "CIV-城市运行管理-009": 0.8571,
+     "CIV-城市运行管理-011": 0.8421,
+     "CIV-城市运行管理-013": 1.0,
+     "CIV-工业生产监控-003": 0.9091,
+     "CIV-工业生产监控-013": 0.8462,
+     "CIV-工业生产监控-014": 1.0,
+     "CIV-工业生产监控-015": 0.7778,
+     "CIV-应急救援指挥-007": 0.9412,
+     "CIV-应急救援指挥-008": 0.9091,
+     "CIV-应急救援指挥-011": 0.8485,
+     "CIV-应急救援指挥-013": 0.8966,
+     "CIV-政务服务审批-003": 1.0,
+     "CIV-政务服务审批-006": 0.9091,
+     "CIV-政务服务审批-014": 0.9474,
+     "CIV-政务服务审批-018": 0.7692,
+     "CIV-智慧农业-002": 0.9302,
+     "CIV-智慧农业-010": 1.0,
+     "CIV-智慧农业-012": 0.9231,
+     "CIV-智慧农业-013": 0.9583,
+     "CIV-民航航班保障-001": 0.9091,
+     "CIV-民航航班保障-004": 0.9091,
+     "CIV-民航航班保障-017": 0.9474,
+     "CIV-民航航班保障-019": 0.9388,
+     "CIV-气象服务保障-003": 0.8889,
+     "CIV-气象服务保障-004": 0.95,
+     "CIV-气象服务保障-017": 0.9714,
+     "CIV-气象服务保障-018": 0.8182,
+     "CIV-环境监测预警-008": 0.8421,
+     "CIV-环境监测预警-010": 0.9474,
+     "CIV-环境监测预警-013": 1.0,
+     "CIV-电信网络运维-009": 0.9545,
+     "CIV-电信网络运维-012": 0.9231,
+     "CIV-电信网络运维-019": 0.9091,
+     "CIV-电网调度-006": 0.9231,
+     "CIV-电网调度-010": 0.9091,
+     "CIV-电网调度-018": 0.9091,
+     "CIV-轨道交通调度-006": 1.0,
+     "CIV-轨道交通调度-011": 0.9375,
+     "CIV-轨道交通调度-014": 1.0,
+     "CIV-银行支付清算-012": 0.973,
+     "CIV-银行支付清算-019": 0.7692,
+     "CIV-银行支付清算-020": 0.9091,
+     "CIV-高速公路运营-010": 0.8372,
+     "CIV-高速公路运营-018": 0.9756,
+     "CIV-高速公路运营-019": 0.9474
+    },
+    "eta_vs_unrevised": 0.0478,
+    "eta_vs_mv_on_unrevised_released_reference": 0.2835
+   }
+  },
+  "mv_on_unrevised_reference": {
+   "declared": {
+    "strict": 0.7752,
+    "per_model": {
+     "mv": 0.7752
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.755,
+     "hi": 0.7958
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.7526,
+     "hi": 0.7972
+    },
+    "spur": 107,
+    "bd": 126,
+    "miss": 78,
+    "dev": 311,
+    "cap_spur": 21,
+    "cap_bd": 2,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "guard": 1.1077,
+    "n_annotations": 50,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 0.9091,
+     "CIV-医院信息平台-009": 0.8148,
+     "CIV-医院信息平台-015": 0.7273,
+     "CIV-医院信息平台-018": 0.902,
+     "CIV-城市运行管理-005": 0.85,
+     "CIV-城市运行管理-009": 0.75,
+     "CIV-城市运行管理-011": 0.8,
+     "CIV-城市运行管理-013": 0.7027,
+     "CIV-工业生产监控-003": 0.72,
+     "CIV-工业生产监控-013": 0.7143,
+     "CIV-工业生产监控-014": 0.7368,
+     "CIV-工业生产监控-015": 0.6286,
+     "CIV-应急救援指挥-007": 0.7925,
+     "CIV-应急救援指挥-008": 0.8333,
+     "CIV-应急救援指挥-011": 0.6452,
+     "CIV-应急救援指挥-013": 0.8,
+     "CIV-政务服务审批-003": 0.6667,
+     "CIV-政务服务审批-006": 0.7692,
+     "CIV-政务服务审批-014": 0.8421,
+     "CIV-政务服务审批-018": 0.6667,
+     "CIV-智慧农业-002": 0.7442,
+     "CIV-智慧农业-010": 0.8,
+     "CIV-智慧农业-012": 0.8,
+     "CIV-智慧农业-013": 0.8511,
+     "CIV-民航航班保障-001": 0.7826,
+     "CIV-民航航班保障-004": 0.9302,
+     "CIV-民航航班保障-017": 0.7805,
+     "CIV-民航航班保障-019": 0.7843,
+     "CIV-气象服务保障-003": 0.8889,
+     "CIV-气象服务保障-004": 0.9,
+     "CIV-气象服务保障-017": 0.7568,
+     "CIV-气象服务保障-018": 0.8571,
+     "CIV-环境监测预警-008": 0.6316,
+     "CIV-环境监测预警-010": 0.8205,
+     "CIV-环境监测预警-013": 0.8235,
+     "CIV-电信网络运维-009": 0.8571,
+     "CIV-电信网络运维-012": 0.6897,
+     "CIV-电信网络运维-019": 0.6957,
+     "CIV-电网调度-006": 0.8462,
+     "CIV-电网调度-010": 0.625,
+     "CIV-电网调度-018": 0.8696,
+     "CIV-轨道交通调度-006": 0.8696,
+     "CIV-轨道交通调度-011": 0.7429,
+     "CIV-轨道交通调度-014": 0.7407,
+     "CIV-银行支付清算-012": 0.6857,
+     "CIV-银行支付清算-019": 0.7059,
+     "CIV-银行支付清算-020": 0.75,
+     "CIV-高速公路运营-010": 0.7805,
+     "CIV-高速公路运营-018": 0.7805,
+     "CIV-高速公路运营-019": 0.7
+    }
+   },
+   "alternative": {
+    "strict": 0.8461,
+    "per_model": {
+     "mv": 0.8461
+    },
+    "ci_1000_seed1000": {
+     "lo": 0.8251,
+     "hi": 0.8672
+    },
+    "ci_1000_seed2026_released_convention": {
+     "lo": 0.8222,
+     "hi": 0.8681
+    },
+    "spur": 100,
+    "bd": 79,
+    "miss": 75,
+    "dev": 254,
+    "cap_spur": 21,
+    "cap_bd": 2,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "guard": 1.1077,
+    "n_annotations": 50,
+    "doc_f1": {
+     "CIV-医院信息平台-008": 0.9697,
+     "CIV-医院信息平台-009": 0.8889,
+     "CIV-医院信息平台-015": 0.7826,
+     "CIV-医院信息平台-018": 0.9231,
+     "CIV-城市运行管理-005": 0.85,
+     "CIV-城市运行管理-009": 0.875,
+     "CIV-城市运行管理-011": 0.9524,
+     "CIV-城市运行管理-013": 0.7027,
+     "CIV-工业生产监控-003": 0.8,
+     "CIV-工业生产监控-013": 0.7857,
+     "CIV-工业生产监控-014": 0.7368,
+     "CIV-工业生产监控-015": 0.8571,
+     "CIV-应急救援指挥-007": 0.8077,
+     "CIV-应急救援指挥-008": 0.9167,
+     "CIV-应急救援指挥-011": 0.8,
+     "CIV-应急救援指挥-013": 0.8667,
+     "CIV-政务服务审批-003": 0.6667,
+     "CIV-政务服务审批-006": 0.8462,
+     "CIV-政务服务审批-014": 0.9474,
+     "CIV-政务服务审批-018": 0.8889,
+     "CIV-智慧农业-002": 0.7442,
+     "CIV-智慧农业-010": 0.8,
+     "CIV-智慧农业-012": 0.8571,
+     "CIV-智慧农业-013": 0.8936,
+     "CIV-民航航班保障-001": 0.8696,
+     "CIV-民航航班保障-004": 0.9767,
+     "CIV-民航航班保障-017": 0.8293,
+     "CIV-民航航班保障-019": 0.8235,
+     "CIV-气象服务保障-003": 1.0,
+     "CIV-气象服务保障-004": 0.95,
+     "CIV-气象服务保障-017": 0.7568,
+     "CIV-气象服务保障-018": 0.9524,
+     "CIV-环境监测预警-008": 0.9,
+     "CIV-环境监测预警-010": 0.8718,
+     "CIV-环境监测预警-013": 0.8235,
+     "CIV-电信网络运维-009": 0.9048,
+     "CIV-电信网络运维-012": 0.7586,
+     "CIV-电信网络运维-019": 0.7826,
+     "CIV-电网调度-006": 0.9231,
+     "CIV-电网调度-010": 0.7083,
+     "CIV-电网调度-018": 0.9565,
+     "CIV-轨道交通调度-006": 0.8696,
+     "CIV-轨道交通调度-011": 0.8,
+     "CIV-轨道交通调度-014": 0.7407,
+     "CIV-银行支付清算-012": 0.7778,
+     "CIV-银行支付清算-019": 0.902,
+     "CIV-银行支付清算-020": 0.8333,
+     "CIV-高速公路运营-010": 0.9524,
+     "CIV-高速公路运营-018": 0.7805,
+     "CIV-高速公路运营-019": 0.7
+    }
+   }
+  }
+ },
+ "paired_gain_final_vs_unrevised": {
+  "declared": {
+   "mean": 0.3495,
+   "lo": 0.3295,
+   "hi": 0.3704,
+   "n_resamples": 10000,
+   "seed": 20261206
+  },
+  "declared_released_1000_seed2026": {
+   "mean": 0.3495,
+   "lo": 0.3295,
+   "hi": 0.3712
+  },
+  "alternative": {
+   "mean": 0.236,
+   "lo": 0.2048,
+   "hi": 0.2664,
+   "n_resamples": 10000,
+   "seed": 20261206
+  },
+  "alternative_released_1000_seed2026": {
+   "mean": 0.236,
+   "lo": 0.2043,
+   "hi": 0.2684
+  }
+ },
+ "conditions_alternative_and_declared_check": {
+  "method": "judge() copied verbatim from the released staging scoring/compute_acceptance_matrix.py (ETA_MAX=0.5, STRICT_MIN=0.85, RHO_MAX=0.30, GUARD_MIN=0.7). The module itself was NOT imported: importing it executes the whole release pipeline and writes into the read-only staging tree. s0 = the unrevised arm under the same convention (task instruction); for the deployable arm the released code's own reference (majority vote on the unrevised outputs) is recorded beside it.",
+  "final_vs_unrevised_alternative": {
+   "operands": {
+    "i_eta": 0.2332,
+    "ii_strict": 0.9084,
+    "iii_rho_frozen": 1.0,
+    "cap_spur": 4,
+    "cap_miss": 0,
+    "iv_guard": 1.0051
+   },
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii": false,
+    "iii_p": true,
+    "iv": true,
+    "rel_attested": false
+   },
+   "pass_frozen": false,
+   "pass_revised": true
+  },
+  "deployable_vs_unrevised_alternative": {
+   "operands": {
+    "i_eta": 0.0478,
+    "ii_strict": 0.9211,
+    "iii_rho_frozen": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "iv_guard": 1.0
+   },
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii": false,
+    "iii_p": true,
+    "iv": true,
+    "rel_attested": false
+   },
+   "pass_frozen": false,
+   "pass_revised": true
+  },
+  "deployable_vs_mv_on_unrevised_alternative_released_reference": {
+   "operands": {
+    "i_eta": 0.2835,
+    "ii_strict": 0.9211,
+    "iii_rho_frozen": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "iv_guard": 1.0
+   },
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii": false,
+    "iii_p": true,
+    "iv": true,
+    "rel_attested": false
+   },
+   "pass_frozen": false,
+   "pass_revised": true
+  },
+  "final_vs_unrevised_declared_check": {
+   "operands": {
+    "i_eta": 0.0903,
+    "ii_strict": 0.9654,
+    "iii_rho_frozen": 1.0,
+    "cap_spur": 4,
+    "cap_miss": 0,
+    "iv_guard": 1.0051
+   },
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii": false,
+    "iii_p": true,
+    "iv": true,
+    "rel_attested": false
+   },
+   "pass_frozen": false,
+   "pass_revised": true
+  },
+  "deployable_vs_mv_on_unrevised_declared_check": {
+   "operands": {
+    "i_eta": 0.0579,
+    "ii_strict": 0.9832,
+    "iii_rho_frozen": null,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "iv_guard": 1.0
+   },
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii": false,
+    "iii_p": true,
+    "iv": true,
+    "rel_attested": false
+   },
+   "pass_frozen": false,
+   "pass_revised": true
+  }
+ },
+ "declared_convention_check": {
+  "unrevised": {
+   "recomputed": {
+    "strict": 0.6159,
+    "sbo": [
+     410,
+     737,
+     537
+    ],
+    "cap_spur_miss": [
+     180,
+     15
+    ],
+    "guard": 1.2115,
+    "eta_vs_unrevised": 1.0
+   },
+   "released_acceptance_record": {
+    "strict": 0.6159,
+    "dev": 1684,
+    "cap_spur": 180,
+    "cap_miss": 15,
+    "guard": 1.2115
+   },
+   "released_final_eval_record": {
+    "strict": 0.6158959484837748,
+    "sbo": [
+     410,
+     737,
+     537
+    ],
+    "cap_spur": 290
+   },
+   "printed_manuscript": {
+    "strict3": 0.616,
+    "sbo": [
+     410,
+     737,
+     537
+    ],
+    "eta": 1.0,
+    "rho": 0.92,
+    "cap_spur_miss": [
+     180,
+     15
+    ],
+    "guard2": 1.21
+   },
+   "strict_matches_records": true,
+   "sbo_matches_records": true,
+   "strict_matches_printed": true,
+   "sbo_matches_printed": true,
+   "cap_matches_printed": true,
+   "guard_matches_printed": true,
+   "eta_matches_printed": true,
+   "rho_matches_printed": true
+  },
+  "final": {
+   "recomputed": {
+    "strict": 0.9654,
+    "sbo": [
+     24,
+     56,
+     72
+    ],
+    "cap_spur_miss": [
+     4,
+     0
+    ],
+    "guard": 1.0051,
+    "eta_vs_unrevised": 0.0903
+   },
+   "released_acceptance_record": {
+    "strict": 0.9654,
+    "dev": 152,
+    "cap_spur": 4,
+    "cap_miss": 0,
+    "guard": 1.0051
+   },
+   "released_final_eval_record": {
+    "strict": 0.9654387388939226,
+    "sbo": [
+     24,
+     56,
+     72
+    ],
+    "cap_spur": 5
+   },
+   "printed_manuscript": {
+    "strict3": 0.965,
+    "sbo": [
+     24,
+     56,
+     72
+    ],
+    "eta": 0.09,
+    "rho": 1.0,
+    "cap_spur_miss": [
+     4,
+     0
+    ],
+    "guard2": 1.01
+   },
+   "strict_matches_records": true,
+   "sbo_matches_records": true,
+   "strict_matches_printed": true,
+   "sbo_matches_printed": true,
+   "cap_matches_printed": true,
+   "guard_matches_printed": true,
+   "eta_matches_printed": true,
+   "rho_matches_printed": true
+  },
+  "deployable": {
+   "recomputed": {
+    "strict": 0.9832,
+    "sbo": [
+     5,
+     11,
+     2
+    ],
+    "cap_spur_miss": [
+     0,
+     0
+    ],
+    "guard": 1.0,
+    "eta_vs_mv_on_unrevised": 0.0579
+   },
+   "released_acceptance_record": {
+    "strict": 0.9832,
+    "dev": 18,
+    "cap_spur": 0,
+    "cap_miss": 0,
+    "guard": 1.0
+   },
+   "released_composition_record_mv": {
+    "strict": 0.9832,
+    "spur": 5,
+    "bd": 11,
+    "miss": 2
+   },
+   "printed_manuscript": {
+    "strict3": 0.983,
+    "sbo": [
+     5,
+     11,
+     2
+    ],
+    "eta": 0.06,
+    "rho": null,
+    "cap_spur_miss": [
+     0,
+     0
+    ],
+    "guard2": 1.0
+   },
+   "strict_matches_records": true,
+   "sbo_matches_records": true,
+   "strict_matches_printed": true,
+   "sbo_matches_printed": true,
+   "cap_matches_printed": true,
+   "guard_matches_printed": true,
+   "eta_matches_printed": true,
+   "rho_matches_printed": true,
+   "note": "the printed deployable eta (0.06) uses the released code's own reference (majority vote on the unrevised outputs); eta against the raw unrevised configuration is also recorded"
+  },
+  "all_match": true
+ }
+}

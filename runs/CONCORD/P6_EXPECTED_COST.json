@@ -1,0 +1,133 @@
+{
+ "generated": "2026-12-03T19:34:25.263850",
+ "supersedes": "P6_EXPECTED_COST.json.v1.bak (purpose string said 1/7; jeffreys interval had negative lower bound)",
+ "purpose": "E6/E2a: expected cost under rejection-dominant path. p_pass = observed 1/8 gate exercises. Tokens/calls from usage records; records exist only from run 7 (v13) on; blind-annotation labour unmetered.",
+ "api_usage_by_run": {
+  "screening_probes": {
+   "calls": 244,
+   "calls_by_file": {
+    "probe_kleister_raw.jsonl": 10,
+    "probe2_kleister_raw.jsonl": 10,
+    "probe3_kleister_raw.jsonl": 10,
+    "probe_cuad_raw.jsonl": 10,
+    "probe2_cuad_raw.jsonl": 204
+   },
+   "input_tokens": null,
+   "output_tokens": null,
+   "metering": "calls only (jsonl line counts); no usage records on disk"
+  },
+  "run1_breast_v9": {
+   "calls": 500,
+   "calls_by_file": {
+    "v9_breast_raw.jsonl": 500
+   },
+   "input_tokens": null,
+   "output_tokens": null,
+   "metering": "calls only (jsonl line counts); no usage records on disk"
+  },
+  "run2_colorectal_v7": {
+   "calls": 78,
+   "calls_by_file": {
+    "v7_colo_held_r3.jsonl": 30,
+    "v7_colo_reference_r1.jsonl": 16,
+    "v7_colo_reference_r2.jsonl": 16,
+    "v7_colo_reference_r3.jsonl": 16
+   },
+   "input_tokens": null,
+   "output_tokens": null,
+   "metering": "calls only (jsonl line counts); no usage records on disk"
+  },
+  "run3_stomach_v8": {
+   "calls": 38,
+   "calls_by_file": {
+    "v8_sto_gate.jsonl": 20,
+    "v8_sto_mine.jsonl": 9,
+    "v8_sto_validate.jsonl": 9
+   },
+   "input_tokens": null,
+   "output_tokens": null,
+   "metering": "calls only (jsonl line counts); no usage records on disk"
+  },
+  "run4_esoph_v10": {
+   "calls": 380,
+   "calls_by_file": {
+    "v10_esoph_gate.jsonl": 200,
+    "v10_esoph_mine.jsonl": 90,
+    "v10_esoph_validate.jsonl": 90
+   },
+   "input_tokens": null,
+   "output_tokens": null,
+   "metering": "calls only (jsonl line counts); no usage records on disk"
+  },
+  "run5_liver_v11": {
+   "calls": 266,
+   "calls_by_file": {
+    "v11_liver_gate.jsonl": 140,
+    "v11_liver_mine.jsonl": 63,
+    "v11_liver_validate.jsonl": 63
+   },
+   "input_tokens": null,
+   "output_tokens": null,
+   "metering": "calls only (jsonl line counts); no usage records on disk"
+  },
+  "run6_kleister_v12": {
+   "calls": 114,
+   "calls_by_file": {
+    "v12_kleister_gate.jsonl": 60,
+    "v12_kleister_mine.jsonl": 27,
+    "v12_kleister_validate.jsonl": 27
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "metering": "calls only (line counts); usage not recorded per call in v12"
+  },
+  "run7_cuad_v13": {
+   "calls": 760,
+   "calls_by_file": {
+    "v13_cuad_gate.jsonl": 400,
+    "v13_cuad_mine.jsonl": 180,
+    "v13_cuad_validate.jsonl": 180
+   },
+   "input_tokens": 6632130,
+   "output_tokens": 264207,
+   "metering": "usage recorded"
+  },
+  "run8_cuad_strict_v14": {
+   "calls": 456,
+   "calls_by_file": {
+    "v14_cuad_gate.jsonl": 240,
+    "v14_cuad_mine.jsonl": 108,
+    "v14_cuad_validate.jsonl": 108
+   },
+   "input_tokens": 3176178,
+   "output_tokens": 193692,
+   "metering": "usage recorded"
+  }
+ },
+ "totals": {
+  "calls_all_runs": 2836,
+  "calls_metered_tokens": 1216,
+  "input_tokens_metered": 9808308,
+  "output_tokens_metered": 457899,
+  "note": "calls_all_runs = screening + pathology runs 1-5 + v12 + v13 + v14; token totals cover v13+v14 only"
+ },
+ "screening_line_calls": 244,
+ "gate_exercises": 8,
+ "gate_passes": 1,
+ "p_pass_hat": 0.125,
+ "p_pass_jeffreys_95": [
+  0.0138,
+  0.4537
+ ],
+ "p_pass_jeffreys_95_method": "Beta(1.5, 7.5) 2.5%/97.5% quantiles; verified against v1 artifact which reported [-0.0643, 0.3977] (not Beta quantiles)",
+ "expected_runs_to_first_pass": 8.0,
+ "expected_tokens_to_first_pass_in": 78466464,
+ "cross_checks": {
+  "screening_244": true,
+  "v12_114": true,
+  "v13_760": true,
+  "v14_456": true,
+  "metered_tokens_9_808_308": true
+ },
+ "note": "Marginal API cost is zero under the flat subscription; the resource is tokens and calls. E[cost | first pass] = observed one-program cost / p_pass is an in-sample instance, not a rate parameter. Owner gold labour (blind annotation, per-run conventions) is real but unmetered; public-gold benchmarks remove it, which is the most favourable case for the protocol."
+}

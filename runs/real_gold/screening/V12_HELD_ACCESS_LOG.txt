@@ -1,0 +1,9 @@
+2026-12-02T23:02:26.006180 ACCESS split=gate purpose=blind-deterministic-audit (no predictions read)
+2026-12-02T23:03:22.542552 ACCESS split=gate purpose=blind-deterministic-audit-v2 (no predictions read)
+2026-12-02T23:04:20.097397 ACCESS split=gate purpose=blind-deterministic-audit-v2 (no predictions read)
+2026-12-02T23:06:05.372891 ACCESS split=gate toggle=BASE purpose=final-scoring
+2026-12-02T23:07:25.250140 ACCESS split=gate purpose=post-verdict-error-ledger verdict=REJECT LB=0.7897 filtered_LB=0.8127
+2026-12-03T12:41:19.058369 ACCESS split=gate purpose=official-metrics-reanalysis (E4)
+2026-12-03T12:41:48.473913 ACCESS split=gate purpose=official-metrics-reanalysis (E4)
+2026-12-03T19:31:23.791613 ACCESS split=gate purpose=post-verdict-ledger-reaudit (review-7 R2-W1; verdict not recomputed; ledger/counterfactual/filtered-variant recomputed)
+2026-12-03T19:32:07.973138 ACCESS split=gate purpose=post-verdict-ledger-reaudit (review-7 R2-W1; verdict not recomputed; ledger/counterfactual/filtered-variant recomputed)

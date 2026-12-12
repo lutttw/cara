@@ -1,0 +1,262 @@
+{
+ "batch": "dev",
+ "n_docs": 50,
+ "arms": {
+  "A0": {
+   "strict": 0.6094,
+   "lo": 0.585,
+   "hi": 0.6336,
+   "loose": 0.8426,
+   "spur": 424,
+   "bd": 777,
+   "miss": 609,
+   "dev": 1810,
+   "per_annotation": 9.05,
+   "cap_spur": 168,
+   "cap_bd": 170,
+   "cap_miss": 34,
+   "rho": 0.8317,
+   "rho_incl": 0.9086,
+   "guard": 1.1634,
+   "cut": 27,
+   "n_ann": 200,
+   "per_model": {
+    "qwen2.5-7b": 0.586,
+    "qwen3-8b": 0.7708,
+    "llama3.1-8b": 0.5893,
+    "falcon3-7b": 0.4916
+   },
+   "lb": 0.586355583972076,
+   "se": 0.011955768962785161,
+   "rel": 0.313,
+   "n_docs": 50
+  },
+  "A1": {
+   "strict": 0.953,
+   "lo": 0.9404,
+   "hi": 0.9633,
+   "loose": 0.9776,
+   "spur": 92,
+   "bd": 86,
+   "miss": 66,
+   "dev": 244,
+   "per_annotation": 1.22,
+   "cap_spur": 46,
+   "cap_bd": 14,
+   "cap_miss": 2,
+   "rho": 0.9583,
+   "rho_incl": 0.9677,
+   "guard": 1.0537,
+   "cut": 68,
+   "n_ann": 200,
+   "per_model": {
+    "qwen2.5-7b": 0.9669,
+    "qwen3-8b": 0.9623,
+    "llama3.1-8b": 0.966,
+    "falcon3-7b": 0.9167
+   },
+   "lb": 0.9416759469725199,
+   "se": 0.005607985198588394,
+   "rel": 0.3507,
+   "n_docs": 50
+  },
+  "A2": {
+   "strict": 0.9577,
+   "lo": 0.9455,
+   "hi": 0.9675,
+   "loose": 0.9825,
+   "spur": 56,
+   "bd": 86,
+   "miss": 66,
+   "dev": 208,
+   "per_annotation": 1.04,
+   "cap_spur": 10,
+   "cap_bd": 14,
+   "cap_miss": 2,
+   "rho": 0.8333,
+   "rho_incl": 0.9231,
+   "guard": 1.0098,
+   "cut": 68,
+   "n_ann": 200,
+   "per_model": {
+    "qwen2.5-7b": 0.9712,
+    "qwen3-8b": 0.9623,
+    "llama3.1-8b": 0.9664,
+    "falcon3-7b": 0.9309
+   },
+   "lb": 0.9465558352739581,
+   "se": 0.005430107339572959,
+   "rel": 0.3507,
+   "n_docs": 50
+  }
+ },
+ "fused_disclosure": {
+  "A0": {
+   "strict": 0.7768,
+   "lo": 0.7454,
+   "hi": 0.8032,
+   "loose": 0.8857,
+   "spur": 84,
+   "bd": 111,
+   "miss": 103,
+   "dev": 298,
+   "per_annotation": 5.96,
+   "cap_spur": 34,
+   "cap_bd": 18,
+   "cap_miss": 4,
+   "rho": 0.8947,
+   "rho_incl": 0.9286,
+   "guard": 1.1463,
+   "cut": 0,
+   "n_ann": 50,
+   "per_model": {
+    "mv": 0.7768
+   },
+   "lb": 0.7476488085812732,
+   "se": 0.014629217361992932,
+   "rel": 0.493,
+   "n_docs": 50
+  },
+  "A1": {
+   "strict": 0.9784,
+   "lo": 0.9634,
+   "hi": 0.9896,
+   "loose": 0.9971,
+   "spur": 6,
+   "bd": 16,
+   "miss": 0,
+   "dev": 22,
+   "per_annotation": 0.44,
+   "cap_spur": 0,
+   "cap_bd": 0,
+   "cap_miss": 0,
+   "rho": null,
+   "rho_incl": null,
+   "guard": 1.0,
+   "cut": 0,
+   "n_ann": 50,
+   "per_model": {
+    "mv": 0.9784
+   },
+   "lb": 0.9651777603338245,
+   "se": 0.006133861244724621,
+   "rel": 0.5077,
+   "n_docs": 50
+  },
+  "A2": {
+   "strict": 0.9784,
+   "lo": 0.9634,
+   "hi": 0.9896,
+   "loose": 0.9971,
+   "spur": 6,
+   "bd": 16,
+   "miss": 0,
+   "dev": 22,
+   "per_annotation": 0.44,
+   "cap_spur": 0,
+   "cap_bd": 0,
+   "cap_miss": 0,
+   "rho": null,
+   "rho_incl": null,
+   "guard": 1.0,
+   "cut": 0,
+   "n_ann": 50,
+   "per_model": {
+    "mv": 0.9784
+   },
+   "lb": 0.9651777603338245,
+   "se": 0.006133861244724621,
+   "rel": 0.5077,
+   "n_docs": 50
+  }
+ },
+ "rule_table": [
+  "具备",
+  "实现",
+  "提供",
+  "支持"
+ ],
+ "conditions": {
+  "A0": {
+   "i": 1.0,
+   "ii": 0.6094,
+   "lo": 0.586355583972076,
+   "se": 0.011955768962785161,
+   "iv": 1.1634,
+   "mse": -11.760013131539004,
+   "vi": false,
+   "ok": {
+    "i": false,
+    "ii": false,
+    "iii_p": true,
+    "iv": true
+   },
+   "all_pass": false,
+   "other_pass": false
+  },
+  "A1": {
+   "i": 0.13480662983425415,
+   "ii": 0.953,
+   "lo": 0.9416759469725199,
+   "se": 0.005607985198588394,
+   "iv": 1.0537,
+   "mse": 36.19838369956786,
+   "vi": true,
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii_p": true,
+    "iv": true
+   },
+   "all_pass": true,
+   "other_pass": true
+  },
+  "A2": {
+   "i": 0.11491712707182321,
+   "ii": 0.9577,
+   "lo": 0.9465558352739581,
+   "se": 0.005430107339572959,
+   "iv": 1.0098,
+   "mse": 38.24970428970087,
+   "vi": true,
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii_p": true,
+    "iv": true
+   },
+   "all_pass": true,
+   "other_pass": true
+  }
+ },
+ "admissible": [
+  "A1",
+  "A2"
+ ],
+ "selected": "A2",
+ "paired_boot": {
+  "A1": {
+   "lo": 0.3196,
+   "hi": 0.3667,
+   "mean": 0.3435
+  },
+  "A2": {
+   "lo": 0.3246,
+   "hi": 0.3717,
+   "mean": 0.3483
+  }
+ },
+ "dry_run": false,
+ "batch_sha256": "e878730c3789ffc8f01883e000ed7797864a65e8e168ac82504c9673d67d62e5",
+ "annotations": {
+  "A0": "2cfb565827dd79adea2bc6f8b840f1cd02bf6e725c3efef02ce8bd29963a3e3d",
+  "A1": "04b7927b31b2b72d7c1d8b73e0376e7c4ed73f6fb0efc3eae6ed44b208098f6b"
+ },
+ "seeds": {
+  "boot": [
+   2000,
+   20261212
+  ]
+ },
+ "derived_at": "2026-12-09T18:02:06+08:00"
+}

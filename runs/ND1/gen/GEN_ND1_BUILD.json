@@ -1,0 +1,33 @@
+{
+ "source": {
+  "path": "<release-tree>/generator/gen_documents_civilian.py",
+  "sha256": "6bc578b5c00ab3295f08f9fe5c8b1254ce3b19c129e55dcc6f61d09c850120bd"
+ },
+ "copy": {
+  "path": "experiments/ND1/gen/gen_nd1.py",
+  "sha256": "fe8cc3bf5382fa72844c4ae63df169697d783388c389d8a0dd4f72560bd73266"
+ },
+ "n_substitutions": 7,
+ "diff_lines": [
+  "-LEX = json.loads((ROOT / \"generator\" / \"config\" / \"doc_lexicon_civilian.json\").read_text(encoding=\"utf-8\"))  # release: lexicon lives in generator/config/",
+  "+# ---- ND1 参数化（本行与其后 5 行是相对发布版生成器的全部改动之一；其余逐字节相同）----",
+  "+_argv = sys.argv[1:]",
+  "+assert len(_argv) == 5, \"usage: gen_nd1.py <lexicon.json> <seed> <n_per_domain> <out_dir> <id_prefix>\"",
+  "+LEX = json.loads(Path(_argv[0]).read_text(encoding=\"utf-8\"))",
+  "-SEED = 20261129",
+  "-N_PER_DOMAIN = 20",
+  "+SEED = int(_argv[1])",
+  "+N_PER_DOMAIN = int(_argv[2])",
+  "+OUT_DIR = Path(_argv[3])",
+  "+ID_PREFIX = _argv[4]",
+  "-    b = DocBuilder(f\"CIV-{dom}-{k:03d}\", dom, FAMILIES[fam_i],",
+  "+    b = DocBuilder(f\"{ID_PREFIX}-{dom}-{k:03d}\", dom, FAMILIES[fam_i],",
+  "-    outd = ROOT / \"data\" / \"synth_civilian\"",
+  "+    outd = OUT_DIR",
+  "-           f\"文档 {len(docs)} 篇（14 域 × {N_PER_DOMAIN}），全部自带完整金标（实体/关系/共指/事件）\",",
+  "+           f\"文档 {len(docs)} 篇（{len(LEX['domains'])} 域 × {N_PER_DOMAIN}），全部自带完整金标（实体/关系/共指/事件）\",",
+  "-    out = ROOT / \"out\" / \"reports\" / \"synth_gen_report.txt\"",
+  "+    out = OUT_DIR / \"synth_gen_report.txt\""
+ ],
+ "usage": "python -I gen_nd1.py <lexicon.json> <seed> <n_per_domain> <out_dir> <id_prefix>"
+}

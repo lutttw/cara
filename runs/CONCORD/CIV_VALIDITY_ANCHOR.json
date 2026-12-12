@@ -1,0 +1,16 @@
+{
+ "n_gold": 120,
+ "n_ctrl": 56,
+ "gold": {
+  "n": 120,
+  "endorse_ds": 0.9417,
+  "endorse_glm": 0.8333,
+  "judge_agree": 0.8917
+ },
+ "ctrl": {
+  "n": 56,
+  "endorse_ds": 0.9107,
+  "endorse_glm": 0.7857,
+  "judge_agree": 0.875
+ }
+}

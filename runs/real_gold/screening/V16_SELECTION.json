@@ -1,0 +1,73 @@
+{
+ "created": "2026-12-05T11:21:01",
+ "selection_rule": "highest article-mean strict set-F1 on the R scored set (106); ties -> fewer epochs",
+ "precheck_rule": "V16_AMENDMENT_1 B-2: projected gate bound >= 0.85 and bootstrap P(k=100) >= 0.99",
+ "candidates": [
+  {
+   "name": "r32_ep3",
+   "mean": 0.8912,
+   "sd": 0.1055,
+   "projected_lb95_k100": 0.8737,
+   "p_boot_k100": 0.9784,
+   "spurious": 135,
+   "omitted": 231,
+   "precheck": false
+  },
+  {
+   "name": "r64_ep3",
+   "mean": 0.8616,
+   "sd": 0.1248,
+   "projected_lb95_k100": 0.8408,
+   "p_boot_k100": 0.2598,
+   "spurious": 190,
+   "omitted": 278,
+   "precheck": false
+  },
+  {
+   "name": "r32_ep2",
+   "mean": 0.8403,
+   "sd": 0.1245,
+   "projected_lb95_k100": 0.8197,
+   "p_boot_k100": 0.0108,
+   "spurious": 210,
+   "omitted": 340,
+   "precheck": false
+  },
+  {
+   "name": "r64_ep2",
+   "mean": 0.8266,
+   "sd": 0.1276,
+   "projected_lb95_k100": 0.8054,
+   "p_boot_k100": 0.0003,
+   "spurious": 249,
+   "omitted": 372,
+   "precheck": false
+  },
+  {
+   "name": "r32_ep1",
+   "mean": 0.7017,
+   "sd": 0.1723,
+   "projected_lb95_k100": 0.6731,
+   "p_boot_k100": 0.0,
+   "spurious": 255,
+   "omitted": 603,
+   "precheck": false
+  },
+  {
+   "name": "r64_ep1",
+   "mean": 0.6826,
+   "sd": 0.184,
+   "projected_lb95_k100": 0.652,
+   "p_boot_k100": 0.0,
+   "spurious": 287,
+   "omitted": 624,
+   "precheck": false
+  }
+ ],
+ "selected_greedy": "r32_ep3",
+ "ladder": [
+  "greedy r32_ep3 fails the pre-check -> L1 (five samples, support >= 3/5)",
+  "L1_r32_ep3 not scored yet -> run: python v16_infer.py --split R --adapter v16_ckpt/r32/ep3 --samples 5 --out v16_pred/L1_r32_ep3_R.jsonl"
+ ],
+ "final": null
+}

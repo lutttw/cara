@@ -1,0 +1,62 @@
+{
+ "experiment": "ND1_step_zero",
+ "built_at": "2026-12-09T16:20:20+08:00",
+ "seed": 20261213,
+ "n_items": 294,
+ "arms": {
+  "gold": 120,
+  "ctrl": 54,
+  "ctrl_pool": 54,
+  "inj": {
+   "D1": 40,
+   "D2": 40,
+   "D3": 40
+  }
+ },
+ "gold_quota_by_type": {
+  "Capability": 28,
+  "Object": 31,
+  "Platform": 12,
+  "Metric": 33,
+  "Condition": 9,
+  "Domain": 7
+ },
+ "gold_pool_by_type": {
+  "Capability": 205,
+  "Object": 224,
+  "Platform": 88,
+  "Metric": 235,
+  "Condition": 63,
+  "Domain": 50
+ },
+ "unresolved": {},
+ "rules_by_defect": {
+  "D1/type_swap": 40,
+  "D2/extend_left": 25,
+  "D2/extend_right": 14,
+  "D2/truncate_right": 1,
+  "D3/spurious_span": 40
+ },
+ "D1_swaps": {
+  "Condition->Capability": 2,
+  "Domain->Metric": 1,
+  "Condition->Metric": 2,
+  "Metric->Condition": 3,
+  "Metric->Object": 4,
+  "Object->Capability": 4,
+  "Metric->Platform": 3,
+  "Platform->Capability": 4,
+  "Object->Metric": 2,
+  "Capability->Object": 3,
+  "Capability->Condition": 3,
+  "Metric->Domain": 4,
+  "Domain->Capability": 1,
+  "Platform->Metric": 1,
+  "Capability->Platform": 2,
+  "Capability->System": 1
+ },
+ "prompt_sha256_SYS_TMPL": "864a9250886b0f2a4300c37794752d572dc7bab6c2a04342544915952b093602",
+ "items_sha256": "16aa088da32ee803da1b4514ec51ef168a49a9f976573a76c4d76556c8c84887",
+ "dev_batch_sha256": "e878730c3789ffc8f01883e000ed7797864a65e8e168ac82504c9673d67d62e5",
+ "A0_sha256": "2cfb565827dd79adea2bc6f8b840f1cd02bf6e725c3efef02ce8bd29963a3e3d"
+}

@@ -1,0 +1,182 @@
+{
+ "record": "V18_POOLED",
+ "created": "2026-12-08 13:53:55",
+ "note": "readings of the V18 confirmation run on the certificate batch (A), the replication batch (B) and both pooled (100 documents); U = unrevised, R = final configuration (guideline + validation rule), F = majority-vote fusion at tau = 0.3; strict set-F1, four 7B-8B annotators, document-level mean; LB95 = one-sided 95% lower bound (t); recomputed from the released per-document outputs with the released scoring functions; batch readings reproduce runs/V18/V18_OPERANDS.json",
+ "batches": {
+  "A": {
+   "U_unrevised": {
+    "n": 50,
+    "mean": 0.6333144548826048,
+    "sd": 0.06410595031567942,
+    "lb95": 0.6181149275858288,
+    "t_crit": 1.6765508926168535
+   },
+   "R_final": {
+    "n": 50,
+    "mean": 0.9787405673847773,
+    "sd": 0.02096702658617542,
+    "lb95": 0.9737692832627969,
+    "t_crit": 1.6765508926168535
+   },
+   "F_u_fused_unrevised": {
+    "n": 50,
+    "mean": 0.7954912153479909,
+    "sd": 0.09003189179033026,
+    "lb95": 0.7741446447081543,
+    "t_crit": 1.6765508926168535
+   },
+   "F_r_fused_final": {
+    "n": 50,
+    "mean": 0.990941075688444,
+    "sd": 0.017872154984228682,
+    "lb95": 0.9867035859359747,
+    "t_crit": 1.6765508926168535
+   },
+   "R_pre_rule_reference_only": {
+    "n": 50,
+    "mean": 0.9776020500584305,
+    "sd": 0.021140810307811776,
+    "lb95": 0.9725895617984919,
+    "t_crit": 1.6765508926168535
+   },
+   "operands": {
+    "R_vs_U": {
+     "eta": 0.06293706293706294,
+     "guard": 0.9989,
+     "cap_spur": 1,
+     "cap_miss": 2,
+     "cap_spur_unrevised": 165,
+     "cap_miss_unrevised": 25
+    },
+    "F_r_vs_F_u": {
+     "eta": 0.039755351681957186,
+     "guard": 1.0,
+     "cap_spur": 0,
+     "cap_miss": 0
+    }
+   }
+  },
+  "B": {
+   "U_unrevised": {
+    "n": 50,
+    "mean": 0.6317147826823802,
+    "sd": 0.07733144460509803,
+    "lb95": 0.6133794893533485,
+    "t_crit": 1.6765508926168535
+   },
+   "R_final": {
+    "n": 50,
+    "mean": 0.9700805030791073,
+    "sd": 0.03155896593289354,
+    "lb95": 0.9625978690678662,
+    "t_crit": 1.6765508926168535
+   },
+   "F_u_fused_unrevised": {
+    "n": 50,
+    "mean": 0.7990309240632082,
+    "sd": 0.08284399157481777,
+    "lb95": 0.7793886052906972,
+    "t_crit": 1.6765508926168535
+   },
+   "F_r_fused_final": {
+    "n": 50,
+    "mean": 0.9896719912817474,
+    "sd": 0.0282267492705487,
+    "lb95": 0.9829794261778179,
+    "t_crit": 1.6765508926168535
+   },
+   "R_pre_rule_reference_only": {
+    "n": 50,
+    "mean": 0.9680071447343807,
+    "sd": 0.03226635308347255,
+    "lb95": 0.9603567891582665,
+    "t_crit": 1.6765508926168535
+   },
+   "operands": {
+    "R_vs_U": {
+     "eta": 0.08994413407821229,
+     "guard": 1.0046,
+     "cap_spur": 6,
+     "cap_miss": 2,
+     "cap_spur_unrevised": 185,
+     "cap_miss_unrevised": 29
+    },
+    "F_r_vs_F_u": {
+     "eta": 0.0472972972972973,
+     "guard": 1.0,
+     "cap_spur": 0,
+     "cap_miss": 0
+    }
+   }
+  },
+  "A+B": {
+   "U_unrevised": {
+    "n": 100,
+    "mean": 0.6325146187824926,
+    "sd": 0.07067213444523572,
+    "lb95": 0.6207802800815213,
+    "t_crit": 1.6603911560169906
+   },
+   "R_final": {
+    "n": 100,
+    "mean": 0.9744105352319423,
+    "sd": 0.02700889491357209,
+    "lb95": 0.9699260022071136,
+    "t_crit": 1.6603911560169906
+   },
+   "F_u_fused_unrevised": {
+    "n": 100,
+    "mean": 0.7972610697055995,
+    "sd": 0.08609296091165448,
+    "lb95": 0.7829662706162968,
+    "t_crit": 1.6603911560169906
+   },
+   "F_r_fused_final": {
+    "n": 100,
+    "mean": 0.9903065334850958,
+    "sd": 0.02351278740651131,
+    "lb95": 0.9864024910587879,
+    "t_crit": 1.6603911560169906
+   },
+   "R_pre_rule_reference_only": {
+    "n": 100,
+    "mean": 0.9728045973964057,
+    "sd": 0.027563713866913118,
+    "lb95": 0.9682279427232451,
+    "t_crit": 1.6603911560169906
+   },
+   "operands": {
+    "R_vs_U": {
+     "eta": 0.07618525623458482,
+     "guard": 1.0017,
+     "cap_spur": 7,
+     "cap_miss": 4,
+     "cap_spur_unrevised": 350,
+     "cap_miss_unrevised": 54
+    },
+    "F_r_vs_F_u": {
+     "eta": 0.04333868378812199,
+     "guard": 1.0,
+     "cap_spur": 0,
+     "cap_miss": 0
+    }
+   }
+  }
+ },
+ "paired_gain_pooled": {
+  "R_minus_U": {
+   "mean": 0.3418959164494498,
+   "lo95": 0.3288192463161667,
+   "hi95": 0.35568181296705825,
+   "B": 2000,
+   "seed": 20261208
+  },
+  "F_r_minus_F_u": {
+   "mean": 0.19304546377949616,
+   "lo95": 0.17634652903093787,
+   "hi95": 0.2114019131808625,
+   "B": 2000,
+   "seed": 20261208
+  }
+ }
+}

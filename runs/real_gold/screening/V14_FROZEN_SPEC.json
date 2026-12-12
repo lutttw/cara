@@ -1,0 +1,80 @@
+{
+ "generated": "2026-12-03T12:47:50.285180",
+ "prereg": "V14_PREREG.md",
+ "split_sha256": "36a9b048bf73e87cfcd7057864071e1bbe1e28108447a30ec43506e063dd7a43",
+ "prereg_sha256": "fef124a95e9c7985e16b7f977515c707e14e5789ab9a434d862097bdbea88328",
+ "runner_sha256": "9e54126028f5eb77141732edb82f2fed9dadddde2788adb3f4b02826e9b29b5e",
+ "scorer_sha256": "4c3cf1dc545f13c8b050631cfcd7f08c0314e8e7746d313cfa68415c9356a4f1",
+ "scope_source": "V13_FROZEN_SPEC.json scope_cats, carried over by declaration (no re-contraction; prereg fixed item)",
+ "scope_cats": [
+  "Affiliate License-Licensee",
+  "Affiliate License-Licensor",
+  "Agreement Date",
+  "Anti-Assignment",
+  "Audit Rights",
+  "Cap On Liability",
+  "Change Of Control",
+  "Competitive Restriction Exception",
+  "Covenant Not To Sue",
+  "Document Name",
+  "Expiration Date",
+  "Governing Law",
+  "Insurance",
+  "Ip Ownership Assignment",
+  "Irrevocable Or Perpetual License",
+  "Joint Ip Ownership",
+  "License Grant",
+  "Liquidated Damages",
+  "Most Favored Nation",
+  "No-Solicit Of Customers",
+  "No-Solicit Of Employees",
+  "Non-Compete",
+  "Non-Disparagement",
+  "Non-Transferable License",
+  "Notice Period To Terminate Renewal",
+  "Parties",
+  "Price Restrictions",
+  "Renewal Term",
+  "Revenue/Profit Sharing",
+  "Rofr/Rofo/Rofn",
+  "Source Code Escrow",
+  "Termination For Convenience",
+  "Third Party Beneficiary",
+  "Uncapped Liability",
+  "Unlimited/All-You-Can-Eat-License",
+  "Volume Restriction",
+  "Warranty Duration"
+ ],
+ "vote_rule": "per (category, block): normalized spans kept with support >= 2 of 3 samples; cross-block union; ABSENT iff no block yields a surviving span",
+ "vote_support": 2,
+ "toggle_adjudication": {
+  "T1_support_ge1_vs_ge2": {
+   "mine": {
+    "ge2": 0.1172,
+    "ge1": 0.1147
+   },
+   "validate": {
+    "ge2": 0.1595,
+    "ge1": 0.152
+   },
+   "outcome": "NOT adopted: support>=2 strictly better on BOTH halves (prereg rule)"
+  },
+  "source": "v14_mine_summary.json / v14_validate_summary.json"
+ },
+ "parse_sanity": {
+  "bad_lines": "mine 10, validate 0",
+  "denominator": "108 samples x 41 category lines per half",
+  "rate": "0.23% (mine) / 0.00% (validate)",
+  "fuse_threshold": "10% of unit-slots",
+  "fused": false
+ },
+ "primary_statistic": "document-level strict set-F1 over (scope category, normalized span), exact match; gate = mean - t(0.95,19)*SD/sqrt(20) >= 0.85",
+ "transparency": [
+  "U-presence",
+  "U-fuzzy (v13 certificate rule)",
+  "U-exact",
+  "filtered U-fuzzy (audit)"
+ ],
+ "samples": "3 per (doc, block), T = 0.0/0.5/0.5, max_tokens 3000, thinking disabled, GLM-4.6",
+ "order": "reference halves -> toggle adjudication -> THIS freeze -> blind audit -> gate single scoring"
+}

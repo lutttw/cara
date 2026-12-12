@@ -1,0 +1,25 @@
+{
+ "base": {
+  "path": "guidelines/g_b0.md (release; CRLF bytes as committed)",
+  "sha256_bytes": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654",
+  "sha256_text_lf": "bbd8d993cd28a3a70aeb222a330b28355502cc638f03f9e3e723903da678efe4"
+ },
+ "demos": [
+  {
+   "id": "ND1D-港口集装箱码头-002",
+   "n_sent": 8,
+   "n_gold_entities": 13
+  },
+  {
+   "id": "ND1D-港口集装箱码头-006",
+   "n_sent": 12,
+   "n_gold_entities": 23
+  }
+ ],
+ "seed_draw": 20261215,
+ "a1": {
+  "path": "guidelines/ND1_g_A1.md",
+  "sha256": "65c97d4fd8b993577e14235b0a5662eb0d3694d9fb437cde17515a381119d11f"
+ },
+ "built_at": "2026-12-09T16:20:20+08:00"
+}

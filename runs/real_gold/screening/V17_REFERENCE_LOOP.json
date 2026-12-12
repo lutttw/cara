@@ -1,0 +1,255 @@
+{
+ "created": "2026-12-05T14:27:15",
+ "prereg": "V17_PREREG.md",
+ "prereg_sha256": "6d74cb91fd3d7f8fb056c78bcbb05dc11b179d9fdc5b4d200cbdb6bdbc97a831",
+ "scored_set": "R minus two demo articles (106)",
+ "single_baseline": "the unrepaired initial configuration D0* (protocol JSON)",
+ "arms": {
+  "D0*": {
+   "k": 106,
+   "mean": 0.5853,
+   "sd": 0.2176,
+   "mean_case_sensitive": 0.5426,
+   "lb95_k20": 0.5012,
+   "lb95_k50": 0.5337,
+   "lb95_k100": 0.5492,
+   "pass_k100": false,
+   "total": {
+    "n_pred": 1151,
+    "n_gold": 1954,
+    "tp": 883,
+    "spurious": 209,
+    "boundary": 59,
+    "omitted": 1014,
+    "wrong_type": 97
+   },
+   "degeneracy": 0.589,
+   "name": "d0_JSON",
+   "pred_file": "d0_JSON_R.jsonl",
+   "pred_sha256": "b63384e3c17e4ced366d94db491d5586f6dbc6bd949d7421909b20b1b3559395",
+   "fuse": false,
+   "n_samples": 1,
+   "p_boot_k100": 0.0,
+   "p_boot_k20": 0.0,
+   "parse": {
+    "bad_lines": 3,
+    "out_lines": 1851,
+    "bad_rate": 0.00162,
+    "empty_outputs": 7,
+    "length_capped": 3
+   },
+   "item_micro": {
+    "PER": {
+     "P": 0.9028,
+     "R": 0.4713,
+     "n_pred": 391,
+     "n_gold": 749,
+     "tp": 353
+    },
+    "ORG": {
+     "P": 0.6148,
+     "R": 0.4031,
+     "n_pred": 257,
+     "n_gold": 392,
+     "tp": 158
+    },
+    "LOC": {
+     "P": 0.7705,
+     "R": 0.6971,
+     "n_pred": 475,
+     "n_gold": 525,
+     "tp": 366
+    },
+    "MISC": {
+     "P": 0.2143,
+     "R": 0.0208,
+     "n_pred": 28,
+     "n_gold": 288,
+     "tp": 6
+    }
+   },
+   "transparent_lenient_parse": {
+    "mean": 0.5853,
+    "sd": 0.2176,
+    "total": {
+     "n_pred": 1151,
+     "n_gold": 1954,
+     "tp": 883,
+     "spurious": 209,
+     "boundary": 59,
+     "omitted": 1014
+    }
+   }
+  },
+  "final": {
+   "k": 106,
+   "mean": 0.9355,
+   "sd": 0.0899,
+   "mean_case_sensitive": 0.9008,
+   "lb95_k20": 0.9008,
+   "lb95_k50": 0.9142,
+   "lb95_k100": 0.9206,
+   "pass_k100": true,
+   "total": {
+    "n_pred": 1924,
+    "n_gold": 1954,
+    "tp": 1817,
+    "spurious": 86,
+    "boundary": 21,
+    "omitted": 120,
+    "wrong_type": 47
+   },
+   "degeneracy": 0.9846,
+   "name": "r32e6_ep5",
+   "pred_file": "v16_ckpt_r32e6_ep5_R.jsonl",
+   "pred_sha256": "06891390a747545101ab16f0ece015a0036d7632604ac87020e3d54f2d9e7204",
+   "fuse": false,
+   "n_samples": 1,
+   "p_boot_k100": 1.0,
+   "p_boot_k20": 0.9563,
+   "parse": {
+    "bad_lines": 0,
+    "out_lines": 1943,
+    "bad_rate": 0.0,
+    "empty_outputs": 0,
+    "length_capped": 0
+   },
+   "item_micro": {
+    "PER": {
+     "P": 0.9918,
+     "R": 0.9746,
+     "n_pred": 736,
+     "n_gold": 749,
+     "tp": 730
+    },
+    "ORG": {
+     "P": 0.9132,
+     "R": 0.8852,
+     "n_pred": 380,
+     "n_gold": 392,
+     "tp": 347
+    },
+    "LOC": {
+     "P": 0.9586,
+     "R": 0.9257,
+     "n_pred": 507,
+     "n_gold": 525,
+     "tp": 486
+    },
+    "MISC": {
+     "P": 0.8439,
+     "R": 0.8819,
+     "n_pred": 301,
+     "n_gold": 288,
+     "tp": 254
+    }
+   },
+   "transparent_lenient_parse": {
+    "mean": 0.9355,
+    "sd": 0.0899,
+    "total": {
+     "n_pred": 1924,
+     "n_gold": 1954,
+     "tp": 1817,
+     "spurious": 86,
+     "boundary": 21,
+     "omitted": 120
+    }
+   }
+  }
+ },
+ "final_config": {
+  "name": "r32e6_ep5",
+  "tier": "greedy",
+  "fusion": "none",
+  "need": 0,
+  "adapter": "v16_ckpt/r32e6/ep5",
+  "greedy_base": "r32e6_ep5"
+ },
+ "final_note": "LoRA adapter v16_ckpt/r32e6/ep5",
+ "operands_on_R": {
+  "eta_R": 0.1771,
+  "dev_final": 227,
+  "dev_D0star": 1282,
+  "cond_i_eta_le_0.5": true,
+  "ii_strict_setF1_mean": 0.9355,
+  "ii_ge_0.85": true,
+  "spurious_D0star": 209,
+  "spurious_final": 86,
+  "omitted_D0star": 1014,
+  "omitted_final": 120,
+  "iii_not_increased": true,
+  "degeneracy_final": 0.9846,
+  "cond_iv_degeneracy_ge_0.7": true,
+  "projected_lb95_k100": 0.9206,
+  "p_boot_k100": 1.0,
+  "margin_pass": true
+ },
+ "transparent": {
+  "vs_R1": {
+   "spurious": [
+    319,
+    86
+   ],
+   "boundary": [
+    33,
+    21
+   ],
+   "omitted": [
+    1235,
+    120
+   ],
+   "eta": 0.143,
+   "not_increased": true
+  },
+  "vs_D0_protocol_E": {
+   "spurious": [
+    74,
+    86
+   ],
+   "boundary": [
+    19,
+    21
+   ],
+   "omitted": [
+    1672,
+    120
+   ],
+   "eta": 0.1286,
+   "not_increased": false
+  },
+  "round_1_R1_vs_D0star": {
+   "spurious": [
+    209,
+    319
+   ],
+   "boundary": [
+    59,
+    33
+   ],
+   "omitted": [
+    1014,
+    1235
+   ],
+   "eta": 1.2379,
+   "not_increased": false
+  }
+ },
+ "step_zero_reference_sample": {
+  "created": "2026-12-05T11:11:12",
+  "scope": "ref",
+  "judges": [
+   "glm",
+   "llama"
+  ],
+  "n_articles": 20,
+  "n_items": 293,
+  "rejects": {
+   "glm": 30,
+   "llama": 100
+  },
+  "flagged_any": 121,
+  "n_flagged_both": 9,
+  "flag_rate_items": 0.0307
+ }
+}

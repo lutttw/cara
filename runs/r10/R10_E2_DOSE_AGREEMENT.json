@@ -1,0 +1,304 @@
+{
+ "experiment": "R10-E2 dose-arm agreement under the registered statistic",
+ "generated": "2026-12-06 18:21:29",
+ "environment": {
+  "python": "3.13.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.3"
+ },
+ "background": "The dose table of the supplement (tab:dose) prints \"Max. agreement\" 0.947/1.000/1.000 before repair and 1.000 after repair; reviewers showed these are the maximum over documents of per-document pairwise F1, not the registered statistic. The registered statistic (Table S45 / Section S8.6 convention) is the largest over the six annotator pairs of the document-mean pairwise strict set-F1.",
+ "registered_statistic": "max over the six annotator pairs of the per-pair document-mean strict set-F1; per pair, F1 = f1_of(match_count(pred, gold, \"strict\"), |pred|, |gold|) per document, averaged over the 50 documents; functions copied verbatim from e5_agreement.py (= <source-tree> eval_v2.py/analyze_c1.py)",
+ "definitions": {
+  "registered_max_pair_docmean": "the registered statistic: largest over the six annotator pairs of the document-mean pairwise strict set-F1",
+  "pair_mean_docmean": "mean of the six per-pair document-mean strict pairwise F1 values",
+  "max_over_documents_pairwise_f1": "for the record only: the maximum over all (document, pair) combinations of the per-document pairwise strict F1 - the quantity the manuscript's \"Max. agreement\" column prints"
+ },
+ "gate": 0.7,
+ "arms": {
+  "d1": {
+   "arm": "d1",
+   "label": "D1 format examples (before repair)",
+   "annotation_file": "civ_heldout_d1.jsonl",
+   "gold_file": "data/CONCORD/civ_heldout.jsonl",
+   "n_docs": 50,
+   "annotators": [
+    "falcon3-7b",
+    "llama3.1-8b",
+    "qwen2.5-7b",
+    "qwen3-8b"
+   ],
+   "registered_max_pair_docmean": 0.7633184408160032,
+   "pair_mean_docmean": 0.6908334348445324,
+   "min_pair_docmean": 0.6309635365201521,
+   "max_over_documents_pairwise_f1": 0.9473684210526316,
+   "per_pair_docmean": {
+    "falcon3-7b~llama3.1-8b": 0.7022932076715598,
+    "falcon3-7b~qwen2.5-7b": 0.6880076863690066,
+    "falcon3-7b~qwen3-8b": 0.6309635365201521,
+    "llama3.1-8b~qwen2.5-7b": 0.7633184408160032,
+    "llama3.1-8b~qwen3-8b": 0.652251007593553,
+    "qwen2.5-7b~qwen3-8b": 0.7081667300969194
+   },
+   "bootstrap": {
+    "lower_2p5": 0.7349925935183634,
+    "upper_97p5": 0.7926505146140255
+   },
+   "bootstrap_lower_above_070_gate": true
+  },
+  "d2": {
+   "arm": "d2",
+   "label": "D2 misleading examples (before repair)",
+   "annotation_file": "civ_heldout_d2.jsonl",
+   "gold_file": "data/CONCORD/civ_heldout.jsonl",
+   "n_docs": 50,
+   "annotators": [
+    "falcon3-7b",
+    "llama3.1-8b",
+    "qwen2.5-7b",
+    "qwen3-8b"
+   ],
+   "registered_max_pair_docmean": 0.7121218701835879,
+   "pair_mean_docmean": 0.6676222487544949,
+   "min_pair_docmean": 0.6385878969842314,
+   "max_over_documents_pairwise_f1": 1.0,
+   "per_pair_docmean": {
+    "falcon3-7b~llama3.1-8b": 0.6520508751447863,
+    "falcon3-7b~qwen2.5-7b": 0.653914549386406,
+    "falcon3-7b~qwen3-8b": 0.6385878969842314,
+    "llama3.1-8b~qwen2.5-7b": 0.7121218701835879,
+    "llama3.1-8b~qwen3-8b": 0.6498301914501284,
+    "qwen2.5-7b~qwen3-8b": 0.6992281093778293
+   },
+   "bootstrap": {
+    "lower_2p5": 0.6875508555437999,
+    "upper_97p5": 0.7496064732622488
+   },
+   "bootstrap_lower_above_070_gate": false
+  },
+  "d3": {
+   "arm": "d3",
+   "label": "D3 corrected examples (before repair)",
+   "annotation_file": "civ_heldout_d3.jsonl",
+   "gold_file": "data/CONCORD/civ_heldout.jsonl",
+   "n_docs": 50,
+   "annotators": [
+    "falcon3-7b",
+    "llama3.1-8b",
+    "qwen2.5-7b",
+    "qwen3-8b"
+   ],
+   "registered_max_pair_docmean": 0.7354153924800175,
+   "pair_mean_docmean": 0.7035960317103096,
+   "min_pair_docmean": 0.6503937352985525,
+   "max_over_documents_pairwise_f1": 1.0,
+   "per_pair_docmean": {
+    "falcon3-7b~llama3.1-8b": 0.7230658706246055,
+    "falcon3-7b~qwen2.5-7b": 0.715401575157276,
+    "falcon3-7b~qwen3-8b": 0.6635812150984028,
+    "llama3.1-8b~qwen2.5-7b": 0.7337184016030035,
+    "llama3.1-8b~qwen3-8b": 0.6503937352985525,
+    "qwen2.5-7b~qwen3-8b": 0.7354153924800175
+   },
+   "bootstrap": {
+    "lower_2p5": 0.7230729692262011,
+    "upper_97p5": 0.7720695930241653
+   },
+   "bootstrap_lower_above_070_gate": true
+  },
+  "d1r": {
+   "arm": "d1r",
+   "label": "D1 format examples (after repair)",
+   "annotation_file": "civ_heldout_d1r.jsonl",
+   "gold_file": "data/CONCORD/civ_heldout.jsonl",
+   "n_docs": 50,
+   "annotators": [
+    "falcon3-7b",
+    "llama3.1-8b",
+    "qwen2.5-7b",
+    "qwen3-8b"
+   ],
+   "registered_max_pair_docmean": 0.9675273866910556,
+   "pair_mean_docmean": 0.9447358391109281,
+   "min_pair_docmean": 0.9274667765088723,
+   "max_over_documents_pairwise_f1": 1.0,
+   "per_pair_docmean": {
+    "falcon3-7b~llama3.1-8b": 0.9274667765088723,
+    "falcon3-7b~qwen2.5-7b": 0.9312049502926374,
+    "falcon3-7b~qwen3-8b": 0.943745835779864,
+    "llama3.1-8b~qwen2.5-7b": 0.952704260053961,
+    "llama3.1-8b~qwen3-8b": 0.9457658253391785,
+    "qwen2.5-7b~qwen3-8b": 0.9675273866910556
+   },
+   "bootstrap": {
+    "lower_2p5": 0.9545745619792275,
+    "upper_97p5": 0.9792546219622391
+   },
+   "bootstrap_lower_above_070_gate": true
+  },
+  "d2r": {
+   "arm": "d2r",
+   "label": "D2 misleading examples (after repair)",
+   "annotation_file": "civ_heldout_d2r.jsonl",
+   "gold_file": "data/CONCORD/civ_heldout.jsonl",
+   "n_docs": 50,
+   "annotators": [
+    "falcon3-7b",
+    "llama3.1-8b",
+    "qwen2.5-7b",
+    "qwen3-8b"
+   ],
+   "registered_max_pair_docmean": 0.9577824343039716,
+   "pair_mean_docmean": 0.9468172880969395,
+   "min_pair_docmean": 0.9356873140210926,
+   "max_over_documents_pairwise_f1": 1.0,
+   "per_pair_docmean": {
+    "falcon3-7b~llama3.1-8b": 0.9387461276282724,
+    "falcon3-7b~qwen2.5-7b": 0.9356873140210926,
+    "falcon3-7b~qwen3-8b": 0.9432709926774924,
+    "llama3.1-8b~qwen2.5-7b": 0.9558128944189135,
+    "llama3.1-8b~qwen3-8b": 0.9496039655318949,
+    "qwen2.5-7b~qwen3-8b": 0.9577824343039716
+   },
+   "bootstrap": {
+    "lower_2p5": 0.9488525511591498,
+    "upper_97p5": 0.9716026112708974
+   },
+   "bootstrap_lower_above_070_gate": true
+  },
+  "d3r": {
+   "arm": "d3r",
+   "label": "D3 corrected examples (after repair)",
+   "annotation_file": "civ_heldout_d3r.jsonl",
+   "gold_file": "data/CONCORD/civ_heldout.jsonl",
+   "n_docs": 50,
+   "annotators": [
+    "falcon3-7b",
+    "llama3.1-8b",
+    "qwen2.5-7b",
+    "qwen3-8b"
+   ],
+   "registered_max_pair_docmean": 0.9404046371957392,
+   "pair_mean_docmean": 0.9180502902126092,
+   "min_pair_docmean": 0.8937516572632254,
+   "max_over_documents_pairwise_f1": 1.0,
+   "per_pair_docmean": {
+    "falcon3-7b~llama3.1-8b": 0.9109798453560255,
+    "falcon3-7b~qwen2.5-7b": 0.8999597589138583,
+    "falcon3-7b~qwen3-8b": 0.9324553924615266,
+    "llama3.1-8b~qwen2.5-7b": 0.8937516572632254,
+    "llama3.1-8b~qwen3-8b": 0.9404046371957392,
+    "qwen2.5-7b~qwen3-8b": 0.9307504500852803
+   },
+   "bootstrap": {
+    "lower_2p5": 0.931096154191314,
+    "upper_97p5": 0.9567549008418834
+   },
+   "bootstrap_lower_above_070_gate": true
+  }
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20261206,
+  "unit": "documents (50, resampled with replacement)",
+  "statistic": "in each resample the six pair means are recomputed on the resampled documents and the maximum over the six pairs is taken",
+  "limits": "percentile 2.5% and 97.5% (numpy.percentile, linear interpolation)",
+  "rng": "numpy.random.default_rng(20261206); per arm, in the order d1, d2, d3, d1r, d2r, d3r, indices drawn as rng.integers(0, 50, size=(10000, 50))"
+ },
+ "agreement_gate_check": {
+  "question": "does the 2.5% bootstrap lower limit of the registered statistic lie above the 0.70 agreement gate (unrepaired arms)?",
+  "d1": true,
+  "d2": false,
+  "d3": true
+ },
+ "cross_check_vs_reviewers": {
+  "pass_": true,
+  "per_arm": {
+   "d1": {
+    "reviewer_expected": 0.7633,
+    "recomputed": 0.7633184408160032,
+    "abs_diff": 1.8440816003217897e-05,
+    "pass_": true
+   },
+   "d2": {
+    "reviewer_expected": 0.7121,
+    "recomputed": 0.7121218701835879,
+    "abs_diff": 2.1870183587902048e-05,
+    "pass_": true
+   },
+   "d3": {
+    "reviewer_expected": 0.7354,
+    "recomputed": 0.7354153924800175,
+    "abs_diff": 1.5392480017473176e-05,
+    "pass_": true
+   },
+   "d1r": {
+    "reviewer_expected": 0.9675,
+    "recomputed": 0.9675273866910556,
+    "abs_diff": 2.738669105561975e-05,
+    "pass_": true
+   },
+   "d2r": {
+    "reviewer_expected": 0.9578,
+    "recomputed": 0.9577824343039716,
+    "abs_diff": 1.7565696028398747e-05,
+    "pass_": true
+   },
+   "d3r": {
+    "reviewer_expected": 0.9404,
+    "recomputed": 0.9404046371957392,
+    "abs_diff": 4.637195739176647e-06,
+    "pass_": true
+   }
+  },
+  "source": "four independent reviewer recomputes (r10 scratch/da)"
+ },
+ "cross_check_vs_manuscript_max_agreement": {
+  "pass_": true,
+  "per_arm": {
+   "d1": {
+    "manuscript_rounded": 0.947,
+    "recomputed_rounded": 0.947,
+    "pass_": true
+   },
+   "d2": {
+    "manuscript_rounded": 1.0,
+    "recomputed_rounded": 1.0,
+    "pass_": true
+   },
+   "d3": {
+    "manuscript_rounded": 1.0,
+    "recomputed_rounded": 1.0,
+    "pass_": true
+   },
+   "d1r": {
+    "manuscript_rounded": 1.0,
+    "recomputed_rounded": 1.0,
+    "pass_": true
+   },
+   "d2r": {
+    "manuscript_rounded": 1.0,
+    "recomputed_rounded": 1.0,
+    "pass_": true
+   },
+   "d3r": {
+    "manuscript_rounded": 1.0,
+    "recomputed_rounded": 1.0,
+    "pass_": true
+   }
+  },
+  "source": "tab:dose \"Max. agreement\" column (max over documents of per-document pairwise F1)"
+ },
+ "inputs": {
+  "data/CONCORD/civ_heldout.jsonl": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2",
+  "outputs/CONCORD/civ_heldout_d1.jsonl": "06b1786d64ffdcacd4c58b928860e0de58dc0a2593c2339cf105af31eeb5460a",
+  "outputs/CONCORD/civ_heldout_d2.jsonl": "221f358fdfceb538877256af28517ae35a1ee8ae7b11ecf489952c9d8b58db23",
+  "outputs/CONCORD/civ_heldout_d3.jsonl": "3d7e5ef99488f5d5e0771cccedfc42915126ade5b2c20e81ec2f4e8fc842a22f",
+  "outputs/CONCORD/civ_heldout_d1r.jsonl": "1d3c58b5c29477789d3be6bde33918171835af28ba30335f132f14e8765516b7",
+  "outputs/CONCORD/civ_heldout_d2r.jsonl": "7010743abbde124741087b4d3b5bdda128a4af80a3cfc57f495e408843a62764",
+  "outputs/CONCORD/civ_heldout_d3r.jsonl": "b5f81f326a4ada92e65f1a023df66df3ac7d7a6290b5dec60f6634c9494b9a5f"
+ },
+ "inputs_note": "paths relative to the release mirror ",
+ "script_sha256": "6f3e6d1ec2865ba687be9b62f6cdb2bfb970b1a6faa85b4de8779b40d3780062",
+ "script_path": "<tooling-tree>/r10_e2_dose_agreement.py",
+ "provenance": "read-only re-analysis; no file under <release-tree> or any frozen directory was modified; no script from <source-tree> or <evidence-tree> was executed"
+}

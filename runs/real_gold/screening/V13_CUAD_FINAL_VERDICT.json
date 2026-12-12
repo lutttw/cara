@@ -1,0 +1,652 @@
+{
+ "scope_cats": [
+  "Affiliate License-Licensee",
+  "Affiliate License-Licensor",
+  "Agreement Date",
+  "Anti-Assignment",
+  "Audit Rights",
+  "Cap On Liability",
+  "Change Of Control",
+  "Competitive Restriction Exception",
+  "Covenant Not To Sue",
+  "Document Name",
+  "Expiration Date",
+  "Governing Law",
+  "Insurance",
+  "Ip Ownership Assignment",
+  "Irrevocable Or Perpetual License",
+  "Joint Ip Ownership",
+  "License Grant",
+  "Liquidated Damages",
+  "Most Favored Nation",
+  "No-Solicit Of Customers",
+  "No-Solicit Of Employees",
+  "Non-Compete",
+  "Non-Disparagement",
+  "Non-Transferable License",
+  "Notice Period To Terminate Renewal",
+  "Parties",
+  "Price Restrictions",
+  "Renewal Term",
+  "Revenue/Profit Sharing",
+  "Rofr/Rofo/Rofn",
+  "Source Code Escrow",
+  "Termination For Convenience",
+  "Third Party Beneficiary",
+  "Uncapped Liability",
+  "Unlimited/All-You-Can-Eat-License",
+  "Volume Restriction",
+  "Warranty Duration"
+ ],
+ "n_scope": 37,
+ "strict": {
+  "k": 20,
+  "mean": 0.915,
+  "sd": 0.0394,
+  "lb95": 0.8997,
+  "pass": true,
+  "p_boot": 1.0
+ },
+ "per_doc_scope": {
+  "339": 0.946,
+  "237": 0.865,
+  "352": 0.892,
+  "477": 1,
+  "499": 0.892,
+  "153": 0.865,
+  "439": 0.892,
+  "212": 0.919,
+  "174": 0.946,
+  "264": 0.973,
+  "363": 0.865,
+  "113": 0.892,
+  "73": 0.919,
+  "114": 0.919,
+  "398": 0.892,
+  "157": 0.919,
+  "281": 0.973,
+  "228": 0.865,
+  "168": 0.919,
+  "252": 0.946
+ },
+ "per_doc_presence_only": {
+  "339": 0.946,
+  "237": 0.892,
+  "352": 0.892,
+  "477": 1,
+  "499": 0.892,
+  "153": 0.892,
+  "439": 0.892,
+  "212": 0.946,
+  "174": 0.946,
+  "264": 1,
+  "363": 0.919,
+  "113": 0.892,
+  "73": 0.919,
+  "114": 0.946,
+  "398": 0.892,
+  "157": 0.919,
+  "281": 0.973,
+  "228": 0.892,
+  "168": 0.946,
+  "252": 0.946
+ },
+ "presence_gate": {
+  "k": 20,
+  "mean": 0.9271,
+  "sd": 0.0362,
+  "lb95": 0.9131,
+  "pass": true,
+  "p_boot": 1.0
+ },
+ "all41_gate": {
+  "k": 20,
+  "mean": 0.8963,
+  "sd": 0.0425,
+  "lb95": 0.8799,
+  "pass": true,
+  "p_boot": 1.0
+ },
+ "errors": [
+  {
+   "row": 339,
+   "cat": "Agreement Date",
+   "gold_n": 0,
+   "pred": "Effective Date: April 17, 2017"
+  },
+  {
+   "row": 339,
+   "cat": "Exclusivity",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 339,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "Upon expiration or termination of this Agreement, in addition to its other obligations her"
+  },
+  {
+   "row": 339,
+   "cat": "Uncapped Liability",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 237,
+   "cat": "Audit Rights",
+   "gold_n": 1,
+   "pred": "Each Party shall keep accurate books, accounts and records covering all         transactio"
+  },
+  {
+   "row": 237,
+   "cat": "Expiration Date",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 237,
+   "cat": "Notice Period To Terminate Renewal",
+   "gold_n": 0,
+   "pred": "Either Party may terminate this Agreement, without cause, by giving two         (2) years "
+  },
+  {
+   "row": 237,
+   "cat": "Post-Termination Services",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 237,
+   "cat": "Renewal Term",
+   "gold_n": 0,
+   "pred": "This Agreement shall be effective from the date first above written and         shall cont"
+  },
+  {
+   "row": 237,
+   "cat": "Volume Restriction",
+   "gold_n": 0,
+   "pred": "Dynamex may continue to provide the same day service it currently        provides to Allto"
+  },
+  {
+   "row": 352,
+   "cat": "Agreement Date",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 352,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "(a) Detto shall, within thirty (30) days, pay to PivX all amounts due hereunder, return to"
+  },
+  {
+   "row": 352,
+   "cat": "Price Restrictions",
+   "gold_n": 0,
+   "pred": "PivX shall provide Detto with at least forty-five (45) days written notice of any increase"
+  },
+  {
+   "row": 352,
+   "cat": "Revenue/Profit Sharing",
+   "gold_n": 0,
+   "pred": "Detto shall pay to PivX for each unit of Qwik-Fix Pro distributed hereunder per copy fees "
+  },
+  {
+   "row": 352,
+   "cat": "Uncapped Liability",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 499,
+   "cat": "Change Of Control",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 499,
+   "cat": "Covenant Not To Sue",
+   "gold_n": 4,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 499,
+   "cat": "Expiration Date",
+   "gold_n": 0,
+   "pred": "This Agreement may be terminated at any time prior to the Effective Time by Parent, in its"
+  },
+  {
+   "row": 499,
+   "cat": "Governing Law",
+   "gold_n": 0,
+   "pred": "The terms and conditions set forth in Section 10.2 (Governing Law) through Section 10.19 ("
+  },
+  {
+   "row": 499,
+   "cat": "Post-Termination Services",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 153,
+   "cat": "Affiliate License-Licensee",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 153,
+   "cat": "Change Of Control",
+   "gold_n": 0,
+   "pred": "Cisco may terminate this Agreement upon [*****] days' written notice, in the event it beco"
+  },
+  {
+   "row": 153,
+   "cat": "Exclusivity",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 153,
+   "cat": "Minimum Commitment",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 153,
+   "cat": "Non-Compete",
+   "gold_n": 0,
+   "pred": "3.4 Distributor agrees not to solicit orders for Products or Services, or to engage salesp"
+  },
+  {
+   "row": 153,
+   "cat": "Notice Period To Terminate Renewal",
+   "gold_n": 0,
+   "pred": "Either party may terminate this Agreement, without cause, by giving the other party [*****"
+  },
+  {
+   "row": 153,
+   "cat": "Warranty Duration",
+   "gold_n": 6,
+   "pred": "TO THE EXTENT AN IMPLIED WARRANTY CANNOT BE DISCLAIMED, SUCH WARRANTY IS LIMITED IN DURATI"
+  },
+  {
+   "row": 439,
+   "cat": "Competitive Restriction Exception",
+   "gold_n": 0,
+   "pred": "In the event that, during the Term of this Agreement, VS desires to enter into the same or"
+  },
+  {
+   "row": 439,
+   "cat": "Most Favored Nation",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 439,
+   "cat": "Non-Compete",
+   "gold_n": 0,
+   "pred": "During the Term of this Agreement, except as otherwise permitted by this Section 3(a)(v), "
+  },
+  {
+   "row": 439,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "Upon any expiration or termination of this Agreement, all active Work Orders issued prior "
+  },
+  {
+   "row": 439,
+   "cat": "Price Restrictions",
+   "gold_n": 0,
+   "pred": "The prices and rates set forth in Exhibit B and the Discount and Booking thresholds set fo"
+  },
+  {
+   "row": 212,
+   "cat": "Anti-Assignment",
+   "gold_n": 0,
+   "pred": "This Agreement will be construed in accordance with the laws of the State of Delaware and "
+  },
+  {
+   "row": 212,
+   "cat": "Cap On Liability",
+   "gold_n": 2,
+   "pred": "the responsible party or parties shall reimburse the Client-shareholder and the Servicing "
+  },
+  {
+   "row": 212,
+   "cat": "No-Solicit Of Customers",
+   "gold_n": 0,
+   "pred": "In particular, Nationwide agrees that no person having access to such records may use such"
+  },
+  {
+   "row": 212,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "In the event this Agreement is terminated as described herein, the indemnification provisi"
+  },
+  {
+   "row": 174,
+   "cat": "Affiliate License-Licensee",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 174,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "Upon termination of this Agreement for any reason, (a) Licensee shall immediately, except "
+  },
+  {
+   "row": 174,
+   "cat": "Uncapped Liability",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 264,
+   "cat": "Agreement Date",
+   "gold_n": 1,
+   "pred": "this 7t h day of April, 2020"
+  },
+  {
+   "row": 363,
+   "cat": "Competitive Restriction Exception",
+   "gold_n": 1,
+   "pred": "The preceding sentence shall not prohibit NAI from (i) reselling Software including NAI Go"
+  },
+  {
+   "row": 363,
+   "cat": "Liquidated Damages",
+   "gold_n": 2,
+   "pred": "provided that, in (i) the event of termination of this Agreement by Co-Host due to a mater"
+  },
+  {
+   "row": 363,
+   "cat": "Non-Compete",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 363,
+   "cat": "Post-Termination Services",
+   "gold_n": 1,
+   "pred": "Upon the effective date of the termination, all outstanding invoices and other invoicable "
+  },
+  {
+   "row": 363,
+   "cat": "Price Restrictions",
+   "gold_n": 0,
+   "pred": "If NAI increases its suggested retail price for any Product (a product upgrade with a diff"
+  },
+  {
+   "row": 363,
+   "cat": "Volume Restriction",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 113,
+   "cat": "Audit Rights",
+   "gold_n": 0,
+   "pred": "Reed's shall have the right to visit the facilities used by Company to develop the Recipes"
+  },
+  {
+   "row": 113,
+   "cat": "License Grant",
+   "gold_n": 0,
+   "pred": "In exchange for Company's contributions and obligations under this Agreement, Reed's grant"
+  },
+  {
+   "row": 113,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "This Section 6 shall survive termination or expiration of this Agreement."
+  },
+  {
+   "row": 113,
+   "cat": "Renewal Term",
+   "gold_n": 0,
+   "pred": "The Term may be extended by written agreement of the parties."
+  },
+  {
+   "row": 113,
+   "cat": "Uncapped Liability",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 73,
+   "cat": "Affiliate License-Licensor",
+   "gold_n": 0,
+   "pred": "3.05 The licenses granted in Articles 3.01 to 3.04 of this IP Agreement are subject to a r"
+  },
+  {
+   "row": 73,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "The following provisions of this IP Agreement shall survive termination of this IP Agreeme"
+  },
+  {
+   "row": 73,
+   "cat": "Rofr/Rofo/Rofn",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 73,
+   "cat": "Uncapped Liability",
+   "gold_n": 0,
+   "pred": "Company shall indemnify and hold harmless Investor, Investors' Affiliates, and their offic"
+  },
+  {
+   "row": 114,
+   "cat": "License Grant",
+   "gold_n": 0,
+   "pred": "Grantor hereby grants to Grantee and Grantee hereby accepts a franchise to construct, reco"
+  },
+  {
+   "row": 114,
+   "cat": "Renewal Term",
+   "gold_n": 0,
+   "pred": "WHEREAS, Grantor, at a duly authorized and regular meeting of its Town Council, did vote t"
+  },
+  {
+   "row": 114,
+   "cat": "Revenue/Profit Sharing",
+   "gold_n": 2,
+   "pred": "Grantee shall pay to Grantor a Franchise Fee which shall be calculated pursuant to this Se"
+  },
+  {
+   "row": 398,
+   "cat": "Expiration Date",
+   "gold_n": 0,
+   "pred": "Licensee's term of exclusivity with respect to the KOH Video Clips shall expire on October"
+  },
+  {
+   "row": 398,
+   "cat": "Ip Ownership Assignment",
+   "gold_n": 0,
+   "pred": "Consistent with Paragraph 11(b) of the Agreement all music developed and used in connectio"
+  },
+  {
+   "row": 398,
+   "cat": "Liquidated Damages",
+   "gold_n": 0,
+   "pred": "Consistent with paragraph 15(c) of the Agreement, Licensee shall forfeit the Guarantee pai"
+  },
+  {
+   "row": 398,
+   "cat": "Minimum Commitment",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 398,
+   "cat": "Volume Restriction",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 157,
+   "cat": "Cap On Liability",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 157,
+   "cat": "Competitive Restriction Exception",
+   "gold_n": 0,
+   "pred": "The Company retains the right to establish a web site on the Internet for the purpose of o"
+  },
+  {
+   "row": 157,
+   "cat": "Minimum Commitment",
+   "gold_n": 1,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 157,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "During the term of this Agreement and for a period of two years after the expiration date "
+  },
+  {
+   "row": 157,
+   "cat": "Termination For Convenience",
+   "gold_n": 0,
+   "pred": "This Agreement shall be automatically renewed for an additional one year period on each an"
+  },
+  {
+   "row": 281,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "Those provisions of this Agreement which by their nature extend beyond termination or expi"
+  },
+  {
+   "row": 281,
+   "cat": "Renewal Term",
+   "gold_n": 0,
+   "pred": "The term of this Agreement (the \"Term\") shall commence on the Effective Date and conclude "
+  },
+  {
+   "row": 228,
+   "cat": "Cap On Liability",
+   "gold_n": 0,
+   "pred": "In the event of any breach of this Agreement by any Party  hereto, the breaching Party sha"
+  },
+  {
+   "row": 228,
+   "cat": "Change Of Control",
+   "gold_n": 1,
+   "pred": "one Party enters into a bankruptcy process, Party B's shareholder or equity structure chan"
+  },
+  {
+   "row": 228,
+   "cat": "Non-Compete",
+   "gold_n": 0,
+   "pred": "2.3 Without Party A's consent, Party B may not enter into with any third party any agreeme"
+  },
+  {
+   "row": 228,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "6.2 Party B shall keep in confidence Party A's business secrets of which Party B may be aw"
+  },
+  {
+   "row": 228,
+   "cat": "Renewal Term",
+   "gold_n": 0,
+   "pred": "9.2 Upon confirmation by the licensor in writing prior to the expiration of the term hereo"
+  },
+  {
+   "row": 228,
+   "cat": "Rofr/Rofo/Rofn",
+   "gold_n": 3,
+   "pred": "ABSENT"
+  },
+  {
+   "row": 168,
+   "cat": "Change Of Control",
+   "gold_n": 0,
+   "pred": "provided, however, that either Party may assign this Agreement in connection with (i) the "
+  },
+  {
+   "row": 168,
+   "cat": "Exclusivity",
+   "gold_n": 0,
+   "pred": "During the Initial Term and any Renewal Term, Bachem agrees not to sell, supply or otherwi"
+  },
+  {
+   "row": 168,
+   "cat": "Non-Compete",
+   "gold_n": 0,
+   "pred": "During the Initial Term and any Renewal Term, Bachem agrees not to sell, supply or otherwi"
+  },
+  {
+   "row": 168,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "In the event of any termination or expiration of this Agreement, Bachem shall, upon the re"
+  },
+  {
+   "row": 168,
+   "cat": "Warranty Duration",
+   "gold_n": 1,
+   "pred": "Magenta shall have [***] after receipt of the Product to notify Bachem in writing of any r"
+  },
+  {
+   "row": 252,
+   "cat": "Minimum Commitment",
+   "gold_n": 3,
+   "pred": "TRANSPORTATION QUANTITY - shall mean the maximum daily quantity of gas which Transporter a"
+  },
+  {
+   "row": 252,
+   "cat": "Post-Termination Services",
+   "gold_n": 0,
+   "pred": "Any portions of this Agreement necessary to resolve or cash out imbalances under this Agre"
+  },
+  {
+   "row": 252,
+   "cat": "Termination For Convenience",
+   "gold_n": 0,
+   "pred": "Shipper must notify Transporter on or before October 31, 2006 of its intent to terminate t"
+  },
+  {
+   "row": 252,
+   "cat": "Volume Restriction",
+   "gold_n": 2,
+   "pred": "ABSENT"
+  }
+ ],
+ "verdict_strict": "ACCEPT",
+ "filtered": {
+  "k": 20,
+  "mean": 0.9149,
+  "sd": 0.0395,
+  "lb95": 0.8996,
+  "pass": true,
+  "p_boot": 1.0,
+  "excluded_units": 0
+ },
+ "verdict_filtered": "ACCEPT",
+ "certificate": {
+  "statement": "CARA calibration certificate (first on non-generator, real-gold documents). Configuration: GLM-4.6 (API, thinking disabled), decomposed 4-block extraction, per-category definition + DEV-22 example calibration, 5-sample T=0-anchored voting, cross-block presence-union. Certified population: 388 real commercial contracts (CUAD v1, CC BY 4.0; gold = 3-annotator verified + attorney-reviewed) with text <= 100K chars; held-out gate: 20 contracts (sha256-title order, untouched until scoring). Certified scope: 37/41 clause categories (4 contracted out by the pre-registered reference rule: Effective Date, Exclusivity, Minimum Commitment, Post-Termination Services). Result: doc-mean strict accuracy (presence + span-fuzzy containment) = 0.9150, SD 0.0394, one-sided 95% lower bound = 0.8997 >= 0.85. Robustness: bootstrap P(pass) = 1.0; full 41-category scope also passes (LB 0.8799); presence-only LB 0.9131; blind audit owner-suspicion units = 0; in-scope error rate 63/740 units (8.5%), spread over 26 categories with no single-category collapse.",
+  "conditions": [
+   "documents <= 100K characters (longer contracts route to an uncertified chunked pipeline)",
+   "certified scope = the 37 listed clause categories",
+   "reading layer = GLM-4.6 API at stated temperatures; material model change voids the certificate"
+  ],
+  "disclosures": [
+   "screening probe was formally NO-GO at the 0.93 bar calibrated to low-density schemas; gate authorized by explicit user amendment 2026-12-03",
+   "scorer block-collision bug found and fixed BEFORE any gate gold access (reference halves re-scored; model outputs intact)",
+   "certificate population excludes 14% of contracts (>100K chars)"
+  ],
+  "ledger": {
+   "in_scope_errors": 63,
+   "units": 740,
+   "type_note": "definition-application OVER/MISS + span containment misses; spread over 26 categories"
+  }
+ },
+ "headline": "ACCEPT - first certificate on real gold. Scope 37/41 categories, k=20: mean 0.9150 SD 0.0394 LB95 0.8997 (>=0.85), bootstrap P=1.0; full-41 transparency LB 0.8799 also passes; presence-only LB 0.9131; audit clean."
+}

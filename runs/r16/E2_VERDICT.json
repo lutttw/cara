@@ -1,0 +1,30 @@
+{
+ "record": "E2_VERDICT",
+ "created": "2026-12-08 09:36:16",
+ "rule": "both models delta >= +0.15 -> supported; both <= -0.15 -> not_supported; else undetermined; delta = yes(decl) - yes(alt) on valid answers",
+ "per_model": {
+  "yi": {
+   "n_decl_valid": 48,
+   "n_alt_valid": 48,
+   "yes_decl": 1.0,
+   "yes_alt": 1.0,
+   "delta": 0.0,
+   "n_distractor_valid": 12,
+   "distractor_yes": 0.0,
+   "invalid": 0,
+   "yes_bias_flag": false
+  },
+  "minicpm": {
+   "n_decl_valid": 48,
+   "n_alt_valid": 48,
+   "yes_decl": 1.0,
+   "yes_alt": 1.0,
+   "delta": 0.0,
+   "n_distractor_valid": 12,
+   "distractor_yes": 0.0,
+   "invalid": 0,
+   "yes_bias_flag": false
+  }
+ },
+ "outcome": "undetermined"
+}

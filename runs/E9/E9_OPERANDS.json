@@ -1,0 +1,1833 @@
+{
+ "run": "E9",
+ "dry_run": false,
+ "generated_at": "2026-12-07T05:02:59+08:00",
+ "tau": 0.3,
+ "seeds": {
+  "boot_arm_ci": [
+   1000,
+   2026
+  ],
+  "h_and_se": [
+   10000,
+   20261206
+  ]
+ },
+ "n_docs": 50,
+ "sha256_batch": "8fddae4fe1e0768f4b32c54ee8390e9e47f149566101a4857aaccb7c6dde94a9",
+ "pipeline_hash_changed_since_freeze": false,
+ "retro_anchor_all_ok": true,
+ "rows": {
+  "d0": {
+   "retro": {
+    "strict": 0.6159,
+    "lo": 0.5936,
+    "hi": 0.6362,
+    "loose": 0.8501,
+    "spur": 410,
+    "bd": 737,
+    "miss": 537,
+    "dev": 1684,
+    "per_annotation": 8.42,
+    "cap_spur": 180,
+    "cap_bd": 110,
+    "cap_miss": 15,
+    "rho": 0.9231,
+    "rho_incl": 0.9508,
+    "guard": 1.2115,
+    "cut": 19,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.5809,
+     "qwen3-8b": 0.7898,
+     "llama3.1-8b": 0.5957,
+     "falcon3-7b": 0.4972
+    }
+   },
+   "prospective": {
+    "strict": 0.6425,
+    "lo": 0.6243,
+    "hi": 0.66,
+    "loose": 0.859,
+    "spur": 408,
+    "bd": 758,
+    "miss": 603,
+    "dev": 1769,
+    "per_annotation": 8.85,
+    "cap_spur": 146,
+    "cap_bd": 149,
+    "cap_miss": 22,
+    "rho": 0.869,
+    "rho_incl": 0.9306,
+    "guard": 1.1403,
+    "cut": 28,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.6312,
+     "qwen3-8b": 0.8101,
+     "llama3.1-8b": 0.587,
+     "falcon3-7b": 0.5419
+    }
+   },
+   "cmp": {
+    "i": 1.0,
+    "ii": 0.6425,
+    "iii_p": null,
+    "iv": 1.1403,
+    "rho": 0.869,
+    "lo": 0.6243,
+    "hi": 0.66,
+    "ok": {
+     "i": false,
+     "ii": false,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": false
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.5,
+     "ii_strict": 0.2341,
+     "iv_guard": 0.5115
+    },
+    "se": {
+     "i_eta": 0.0,
+     "ii_strict": 0.010631,
+     "iv_guard": 0.092174,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "gold_demo": {
+   "retro": {
+    "strict": 0.9639,
+    "lo": 0.9538,
+    "hi": 0.9725,
+    "loose": 0.9817,
+    "spur": 32,
+    "bd": 56,
+    "miss": 72,
+    "dev": 160,
+    "per_annotation": 0.8,
+    "cap_spur": 12,
+    "cap_bd": 1,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "rho_incl": 1.0,
+    "guard": 1.0154,
+    "cut": 37,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9778,
+     "qwen3-8b": 0.9708,
+     "llama3.1-8b": 0.9648,
+     "falcon3-7b": 0.9425
+    }
+   },
+   "prospective": {
+    "strict": 0.9683,
+    "lo": 0.9584,
+    "hi": 0.9771,
+    "loose": 0.9837,
+    "spur": 42,
+    "bd": 52,
+    "miss": 62,
+    "dev": 156,
+    "per_annotation": 0.78,
+    "cap_spur": 15,
+    "cap_bd": 0,
+    "cap_miss": 1,
+    "rho": 0.9375,
+    "rho_incl": 0.9375,
+    "guard": 1.0158,
+    "cut": 46,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9788,
+     "qwen3-8b": 0.9807,
+     "llama3.1-8b": 0.9686,
+     "falcon3-7b": 0.9451
+    }
+   },
+   "cmp": {
+    "i": 0.08818541548897682,
+    "ii": 0.9683,
+    "iii_p": null,
+    "iv": 1.0158,
+    "rho": 0.9375,
+    "lo": 0.9584,
+    "hi": 0.9771,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.405,
+     "ii_strict": 0.1139,
+     "iv_guard": 0.3154
+    },
+    "se": {
+     "i_eta": 0.01087,
+     "ii_strict": 0.004836,
+     "iv_guard": 0.018585,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "handwritten": {
+   "retro": {
+    "strict": 0.8404,
+    "lo": 0.827,
+    "hi": 0.853,
+    "loose": 0.9307,
+    "spur": 218,
+    "bd": 278,
+    "miss": 226,
+    "dev": 722,
+    "per_annotation": 3.61,
+    "cap_spur": 37,
+    "cap_bd": 0,
+    "cap_miss": 19,
+    "rho": 0.6607,
+    "rho_incl": 0.6607,
+    "guard": 1.0231,
+    "cut": 21,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.8489,
+     "qwen3-8b": 0.842,
+     "llama3.1-8b": 0.8512,
+     "falcon3-7b": 0.8196
+    }
+   },
+   "prospective": {
+    "strict": 0.8659,
+    "lo": 0.8517,
+    "hi": 0.8778,
+    "loose": 0.9382,
+    "spur": 218,
+    "bd": 249,
+    "miss": 232,
+    "dev": 699,
+    "per_annotation": 3.5,
+    "cap_spur": 50,
+    "cap_bd": 0,
+    "cap_miss": 18,
+    "rho": 0.7353,
+    "rho_incl": 0.7353,
+    "guard": 1.0362,
+    "cut": 36,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.8711,
+     "qwen3-8b": 0.8619,
+     "llama3.1-8b": 0.8968,
+     "falcon3-7b": 0.8339
+    }
+   },
+   "cmp": {
+    "i": 0.3951384963256077,
+    "ii": 0.8659,
+    "iii_p": null,
+    "iv": 1.0362,
+    "rho": 0.7353,
+    "lo": 0.8517,
+    "hi": 0.8778,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.0713,
+     "ii_strict": 0.0096,
+     "iv_guard": 0.3231
+    },
+    "se": {
+     "i_eta": 0.019513,
+     "ii_strict": 0.006662,
+     "iv_guard": 0.050094,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "bootstrap": {
+   "retro": {
+    "strict": 0.9108,
+    "lo": 0.8978,
+    "hi": 0.9215,
+    "loose": 0.9278,
+    "spur": 163,
+    "bd": 55,
+    "miss": 306,
+    "dev": 524,
+    "per_annotation": 2.62,
+    "cap_spur": 75,
+    "cap_bd": 0,
+    "cap_miss": 5,
+    "rho": 0.9375,
+    "rho_incl": 0.9375,
+    "guard": 1.0897,
+    "cut": 54,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9219,
+     "qwen3-8b": 0.9231,
+     "llama3.1-8b": 0.8934,
+     "falcon3-7b": 0.9047
+    }
+   },
+   "prospective": {
+    "strict": 0.9164,
+    "lo": 0.9057,
+    "hi": 0.9273,
+    "loose": 0.932,
+    "spur": 143,
+    "bd": 55,
+    "miss": 355,
+    "dev": 553,
+    "per_annotation": 2.77,
+    "cap_spur": 78,
+    "cap_bd": 0,
+    "cap_miss": 3,
+    "rho": 0.963,
+    "rho_incl": 0.963,
+    "guard": 1.0848,
+    "cut": 52,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9381,
+     "qwen3-8b": 0.9205,
+     "llama3.1-8b": 0.9011,
+     "falcon3-7b": 0.9059
+    }
+   },
+   "cmp": {
+    "i": 0.31260599208592427,
+    "ii": 0.9164,
+    "iii_p": null,
+    "iv": 1.0848,
+    "rho": 0.963,
+    "lo": 0.9057,
+    "hi": 0.9273,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.1888,
+     "ii_strict": 0.0608,
+     "iv_guard": 0.3897
+    },
+    "se": {
+     "i_eta": 0.018069,
+     "ii_strict": 0.00611,
+     "iv_guard": 0.05897,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "mindemo": {
+   "retro": {
+    "strict": 0.9359,
+    "lo": 0.929,
+    "hi": 0.9423,
+    "loose": 0.9505,
+    "spur": 190,
+    "bd": 49,
+    "miss": 134,
+    "dev": 373,
+    "per_annotation": 1.86,
+    "cap_spur": 38,
+    "cap_bd": 0,
+    "cap_miss": 14,
+    "rho": 0.7308,
+    "rho_incl": 0.7308,
+    "guard": 1.0308,
+    "cut": 49,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9577,
+     "qwen3-8b": 0.9611,
+     "llama3.1-8b": 0.9213,
+     "falcon3-7b": 0.9035
+    }
+   },
+   "prospective": {
+    "strict": 0.9301,
+    "lo": 0.9217,
+    "hi": 0.9385,
+    "loose": 0.943,
+    "spur": 215,
+    "bd": 47,
+    "miss": 208,
+    "dev": 470,
+    "per_annotation": 2.35,
+    "cap_spur": 49,
+    "cap_bd": 0,
+    "cap_miss": 20,
+    "rho": 0.7101,
+    "rho_incl": 0.7101,
+    "guard": 1.0328,
+    "cut": 61,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.95,
+     "qwen3-8b": 0.9504,
+     "llama3.1-8b": 0.9262,
+     "falcon3-7b": 0.8939
+    }
+   },
+   "cmp": {
+    "i": 0.26568682871678917,
+    "ii": 0.9301,
+    "iii_p": null,
+    "iv": 1.0328,
+    "rho": 0.7101,
+    "lo": 0.9217,
+    "hi": 0.9385,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.2785,
+     "ii_strict": 0.0859,
+     "iv_guard": 0.3308
+    },
+    "se": {
+     "i_eta": 0.012619,
+     "ii_strict": 0.003322,
+     "iv_guard": 0.039259,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "opro": {
+   "retro": {
+    "strict": 0.3752,
+    "lo": 0.358,
+    "hi": 0.3897,
+    "loose": 0.41,
+    "spur": 797,
+    "bd": 111,
+    "miss": 1901,
+    "dev": 2809,
+    "per_annotation": 14.04,
+    "cap_spur": 289,
+    "cap_bd": 3,
+    "cap_miss": 430,
+    "rho": 0.4019,
+    "rho_incl": 0.4044,
+    "guard": 0.8192,
+    "cut": 61,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.7265,
+     "qwen3-8b": 0.7742,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "prospective": {
+    "strict": 0.3593,
+    "lo": 0.3364,
+    "hi": 0.3807,
+    "loose": 0.3855,
+    "spur": 756,
+    "bd": 86,
+    "miss": 2252,
+    "dev": 3094,
+    "per_annotation": 15.47,
+    "cap_spur": 264,
+    "cap_bd": 0,
+    "cap_miss": 524,
+    "rho": 0.335,
+    "rho_incl": 0.335,
+    "guard": 0.7059,
+    "cut": 61,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.6435,
+     "qwen3-8b": 0.7935,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "cmp": {
+    "i": 1.7490107405313737,
+    "ii": 0.3593,
+    "iii_p": null,
+    "iv": 0.7059,
+    "rho": 0.335,
+    "lo": 0.3364,
+    "hi": 0.3807,
+    "ok": {
+     "i": false,
+     "ii": false,
+     "iii_p": false,
+     "iv": true
+    },
+    "all_pass": false
+   },
+   "borderline": {
+    "borderline": true,
+    "margins": {
+     "i_eta": 1.1681,
+     "ii_strict": 0.4748,
+     "iv_guard": 0.1192
+    },
+    "se": {
+     "i_eta": 0.048214,
+     "ii_strict": 0.007987,
+     "iv_guard": 0.169833,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": true
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "opro_rand": {
+   "retro": {
+    "strict": 0.0225,
+    "lo": 0.0113,
+    "hi": 0.0359,
+    "loose": 0.0242,
+    "spur": 1340,
+    "bd": 4,
+    "miss": 3208,
+    "dev": 4552,
+    "per_annotation": 22.76,
+    "cap_spur": 344,
+    "cap_bd": 0,
+    "cap_miss": 774,
+    "rho": 0.3077,
+    "rho_incl": 0.3077,
+    "guard": 0.4487,
+    "cut": 150,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.0417,
+     "qwen3-8b": 0.0484,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "prospective": {
+    "strict": 0.0233,
+    "lo": 0.0097,
+    "hi": 0.0399,
+    "loose": 0.0246,
+    "spur": 1326,
+    "bd": 4,
+    "miss": 3542,
+    "dev": 4872,
+    "per_annotation": 24.36,
+    "cap_spur": 340,
+    "cap_bd": 0,
+    "cap_miss": 874,
+    "rho": 0.2801,
+    "rho_incl": 0.2801,
+    "guard": 0.3959,
+    "cut": 150,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.044,
+     "qwen3-8b": 0.0491,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "cmp": {
+    "i": 2.7540983606557377,
+    "ii": 0.0233,
+    "iii_p": null,
+    "iv": 0.3959,
+    "rho": 0.2801,
+    "lo": 0.0097,
+    "hi": 0.0399,
+    "ok": {
+     "i": false,
+     "ii": false,
+     "iii_p": false,
+     "iv": false
+    },
+    "all_pass": false
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 2.2031,
+     "ii_strict": 0.8275,
+     "iv_guard": 0.2513
+    },
+    "se": {
+     "i_eta": 0.063331,
+     "ii_strict": 0.006115,
+     "iv_guard": 0.115041,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "gold_demo_rule": {
+   "retro": {
+    "strict": 0.9654,
+    "lo": 0.9555,
+    "hi": 0.9738,
+    "loose": 0.9833,
+    "spur": 24,
+    "bd": 56,
+    "miss": 72,
+    "dev": 152,
+    "per_annotation": 0.76,
+    "cap_spur": 4,
+    "cap_bd": 1,
+    "cap_miss": 0,
+    "rho": 1.0,
+    "rho_incl": 1.0,
+    "guard": 1.0051,
+    "cut": 37,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9778,
+     "qwen3-8b": 0.9717,
+     "llama3.1-8b": 0.967,
+     "falcon3-7b": 0.9453
+    }
+   },
+   "prospective": {
+    "strict": 0.97,
+    "lo": 0.9602,
+    "hi": 0.9784,
+    "loose": 0.9855,
+    "spur": 27,
+    "bd": 52,
+    "miss": 62,
+    "dev": 141,
+    "per_annotation": 0.7,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 1,
+    "rho": 0.0,
+    "rho_incl": 0.0,
+    "guard": 0.9989,
+    "cut": 46,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9792,
+     "qwen3-8b": 0.9814,
+     "llama3.1-8b": 0.9703,
+     "falcon3-7b": 0.9489
+    }
+   },
+   "cmp": {
+    "i": 0.07970604861503675,
+    "ii": 0.97,
+    "iii_p": null,
+    "iv": 0.9989,
+    "rho": 0.0,
+    "lo": 0.9602,
+    "hi": 0.9784,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.4097,
+     "ii_strict": 0.1154,
+     "iv_guard": 0.3051
+    },
+    "se": {
+     "i_eta": 0.010543,
+     "ii_strict": 0.004695,
+     "iv_guard": 0.010236,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "handwritten_rule": {
+   "retro": {
+    "strict": 0.8448,
+    "lo": 0.8303,
+    "hi": 0.8578,
+    "loose": 0.9355,
+    "spur": 181,
+    "bd": 278,
+    "miss": 226,
+    "dev": 685,
+    "per_annotation": 3.42,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 19,
+    "rho": 0.0,
+    "rho_incl": 0.0,
+    "guard": 0.9756,
+    "cut": 21,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.8497,
+     "qwen3-8b": 0.8459,
+     "llama3.1-8b": 0.8539,
+     "falcon3-7b": 0.8297
+    }
+   },
+   "prospective": {
+    "strict": 0.8714,
+    "lo": 0.857,
+    "hi": 0.8837,
+    "loose": 0.9441,
+    "spur": 169,
+    "bd": 249,
+    "miss": 232,
+    "dev": 650,
+    "per_annotation": 3.25,
+    "cap_spur": 1,
+    "cap_bd": 0,
+    "cap_miss": 18,
+    "rho": 0.0526,
+    "rho_incl": 0.0526,
+    "guard": 0.9808,
+    "cut": 36,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.8711,
+     "qwen3-8b": 0.8666,
+     "llama3.1-8b": 0.899,
+     "falcon3-7b": 0.849
+    }
+   },
+   "cmp": {
+    "i": 0.36743923120407007,
+    "ii": 0.8714,
+    "iii_p": null,
+    "iv": 0.9808,
+    "rho": 0.0526,
+    "lo": 0.857,
+    "hi": 0.8837,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": true,
+    "margins": {
+     "i_eta": 0.0932,
+     "ii_strict": 0.0052,
+     "iv_guard": 0.2756
+    },
+    "se": {
+     "i_eta": 0.020108,
+     "ii_strict": 0.00702,
+     "iv_guard": 0.038102,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": true,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "bootstrap_rule": {
+   "retro": {
+    "strict": 0.921,
+    "lo": 0.909,
+    "hi": 0.9314,
+    "loose": 0.9382,
+    "spur": 92,
+    "bd": 55,
+    "miss": 306,
+    "dev": 453,
+    "per_annotation": 2.27,
+    "cap_spur": 4,
+    "cap_bd": 0,
+    "cap_miss": 5,
+    "rho": 0.4444,
+    "rho_incl": 0.4444,
+    "guard": 0.9987,
+    "cut": 54,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9273,
+     "qwen3-8b": 0.9257,
+     "llama3.1-8b": 0.8968,
+     "falcon3-7b": 0.9343
+    }
+   },
+   "prospective": {
+    "strict": 0.9256,
+    "lo": 0.9149,
+    "hi": 0.936,
+    "loose": 0.9413,
+    "spur": 70,
+    "bd": 55,
+    "miss": 355,
+    "dev": 480,
+    "per_annotation": 2.4,
+    "cap_spur": 5,
+    "cap_bd": 0,
+    "cap_miss": 3,
+    "rho": 0.625,
+    "rho_incl": 0.625,
+    "guard": 1.0023,
+    "cut": 52,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9412,
+     "qwen3-8b": 0.9228,
+     "llama3.1-8b": 0.9055,
+     "falcon3-7b": 0.933
+    }
+   },
+   "cmp": {
+    "i": 0.2713397399660825,
+    "ii": 0.9256,
+    "iii_p": null,
+    "iv": 1.0023,
+    "rho": 0.625,
+    "lo": 0.9149,
+    "hi": 0.936,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.231,
+     "ii_strict": 0.071,
+     "iv_guard": 0.2987
+    },
+    "se": {
+     "i_eta": 0.016486,
+     "ii_strict": 0.005713,
+     "iv_guard": 0.015452,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "mindemo_rule": {
+   "retro": {
+    "strict": 0.9404,
+    "lo": 0.9336,
+    "hi": 0.9468,
+    "loose": 0.9551,
+    "spur": 155,
+    "bd": 49,
+    "miss": 134,
+    "dev": 338,
+    "per_annotation": 1.69,
+    "cap_spur": 3,
+    "cap_bd": 0,
+    "cap_miss": 14,
+    "rho": 0.1765,
+    "rho_incl": 0.1765,
+    "guard": 0.9859,
+    "cut": 49,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9585,
+     "qwen3-8b": 0.9618,
+     "llama3.1-8b": 0.9254,
+     "falcon3-7b": 0.9157
+    }
+   },
+   "prospective": {
+    "strict": 0.9352,
+    "lo": 0.9266,
+    "hi": 0.9435,
+    "loose": 0.9482,
+    "spur": 171,
+    "bd": 47,
+    "miss": 208,
+    "dev": 426,
+    "per_annotation": 2.13,
+    "cap_spur": 5,
+    "cap_bd": 0,
+    "cap_miss": 20,
+    "rho": 0.2,
+    "rho_incl": 0.2,
+    "guard": 0.983,
+    "cut": 61,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.9508,
+     "qwen3-8b": 0.9504,
+     "llama3.1-8b": 0.9289,
+     "falcon3-7b": 0.9106
+    }
+   },
+   "cmp": {
+    "i": 0.24081401921989826,
+    "ii": 0.9352,
+    "iii_p": null,
+    "iv": 0.983,
+    "rho": 0.2,
+    "lo": 0.9266,
+    "hi": 0.9435,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.2993,
+     "ii_strict": 0.0904,
+     "iv_guard": 0.2859
+    },
+    "se": {
+     "i_eta": 0.011739,
+     "ii_strict": 0.003371,
+     "iv_guard": 0.022991,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "opro_rule": {
+   "retro": {
+    "strict": 0.3917,
+    "lo": 0.374,
+    "hi": 0.4065,
+    "loose": 0.4279,
+    "spur": 509,
+    "bd": 109,
+    "miss": 1901,
+    "dev": 2519,
+    "per_annotation": 12.6,
+    "cap_spur": 1,
+    "cap_bd": 1,
+    "cap_miss": 430,
+    "rho": 0.0023,
+    "rho_incl": 0.0046,
+    "guard": 0.45,
+    "cut": 61,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.7477,
+     "qwen3-8b": 0.8189,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "prospective": {
+    "strict": 0.3722,
+    "lo": 0.3482,
+    "hi": 0.395,
+    "loose": 0.3996,
+    "spur": 493,
+    "bd": 86,
+    "miss": 2252,
+    "dev": 2831,
+    "per_annotation": 14.15,
+    "cap_spur": 1,
+    "cap_bd": 0,
+    "cap_miss": 524,
+    "rho": 0.0019,
+    "rho_incl": 0.0019,
+    "guard": 0.4084,
+    "cut": 61,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.6582,
+     "qwen3-8b": 0.8307,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "cmp": {
+    "i": 1.6003391746749576,
+    "ii": 0.3722,
+    "iii_p": null,
+    "iv": 0.4084,
+    "rho": 0.0019,
+    "lo": 0.3482,
+    "hi": 0.395,
+    "ok": {
+     "i": false,
+     "ii": false,
+     "iii_p": false,
+     "iv": false
+    },
+    "all_pass": false
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.9958,
+     "ii_strict": 0.4583,
+     "iv_guard": 0.25
+    },
+    "se": {
+     "i_eta": 0.044743,
+     "ii_strict": 0.00814,
+     "iv_guard": 0.068071,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "opro_rand_rule": {
+   "retro": {
+    "strict": 0.0243,
+    "lo": 0.0125,
+    "hi": 0.0385,
+    "loose": 0.0261,
+    "spur": 996,
+    "bd": 4,
+    "miss": 3208,
+    "dev": 4208,
+    "per_annotation": 21.04,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 774,
+    "rho": 0.0,
+    "rho_incl": 0.0,
+    "guard": 0.0077,
+    "cut": 150,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.0449,
+     "qwen3-8b": 0.0521,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "prospective": {
+    "strict": 0.0243,
+    "lo": 0.0103,
+    "hi": 0.0413,
+    "loose": 0.0257,
+    "spur": 986,
+    "bd": 4,
+    "miss": 3542,
+    "dev": 4532,
+    "per_annotation": 22.66,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 874,
+    "rho": 0.0,
+    "rho_incl": 0.0,
+    "guard": 0.0113,
+    "cut": 150,
+    "n_ann": 200,
+    "per_model": {
+     "qwen2.5-7b": 0.046,
+     "qwen3-8b": 0.0513,
+     "llama3.1-8b": 0.0,
+     "falcon3-7b": 0.0
+    }
+   },
+   "cmp": {
+    "i": 2.5618993781797625,
+    "ii": 0.0243,
+    "iii_p": null,
+    "iv": 0.0113,
+    "rho": 0.0,
+    "lo": 0.0103,
+    "hi": 0.0413,
+    "ok": {
+     "i": false,
+     "ii": false,
+     "iii_p": false,
+     "iv": false
+    },
+    "all_pass": false
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 1.9988,
+     "ii_strict": 0.8257,
+     "iv_guard": 0.6923
+    },
+    "se": {
+     "i_eta": 0.057979,
+     "ii_strict": 0.00647,
+     "iv_guard": 0.021685,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  },
+  "deployable": {
+   "retro": {
+    "strict": 0.9832,
+    "lo": 0.9739,
+    "hi": 0.9913,
+    "loose": 0.9958,
+    "spur": 5,
+    "bd": 11,
+    "miss": 2,
+    "dev": 18,
+    "per_annotation": 0.36,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.9832
+    }
+   },
+   "prospective": {
+    "strict": 0.9853,
+    "lo": 0.9766,
+    "hi": 0.9926,
+    "loose": 0.9938,
+    "spur": 10,
+    "bd": 7,
+    "miss": 1,
+    "dev": 18,
+    "per_annotation": 0.36,
+    "cap_spur": 0,
+    "cap_bd": 0,
+    "cap_miss": 0,
+    "rho": null,
+    "rho_incl": null,
+    "guard": 1.0,
+    "cut": 0,
+    "n_ann": 50,
+    "per_model": {
+     "mv": 0.9853
+    }
+   },
+   "cmp": {
+    "i": 0.05825242718446602,
+    "ii": 0.9853,
+    "iii_p": null,
+    "iv": 1.0,
+    "rho": null,
+    "lo": 0.9766,
+    "hi": 0.9926,
+    "ok": {
+     "i": true,
+     "ii": true,
+     "iii_p": true,
+     "iv": true
+    },
+    "all_pass": true
+   },
+   "borderline": {
+    "borderline": false,
+    "margins": {
+     "i_eta": 0.4421,
+     "ii_strict": 0.1332,
+     "iv_guard": 0.3
+    },
+    "se": {
+     "i_eta": 0.0136,
+     "ii_strict": 0.004357,
+     "iv_guard": 0.0,
+     "seed": 20261206
+    },
+    "flags": {
+     "i_eta": false,
+     "ii_strict": false,
+     "iv_guard": false
+    },
+    "n_boot": 10000,
+    "seed": 20261206
+   }
+  }
+ },
+ "deployable_before_retro": {
+  "strict": 0.7752,
+  "lo": 0.7526,
+  "hi": 0.7972,
+  "loose": 0.8899,
+  "spur": 107,
+  "bd": 126,
+  "miss": 78,
+  "dev": 311,
+  "per_annotation": 6.22,
+  "cap_spur": 21,
+  "cap_bd": 2,
+  "cap_miss": 0,
+  "rho": 1.0,
+  "rho_incl": 1.0,
+  "guard": 1.1077,
+  "cut": 0,
+  "n_ann": 50,
+  "per_model": {
+   "mv": 0.7752
+  }
+ },
+ "deployable_before_prospective": {
+  "strict": 0.798,
+  "lo": 0.7745,
+  "hi": 0.8192,
+  "loose": 0.9009,
+  "spur": 98,
+  "bd": 119,
+  "miss": 92,
+  "dev": 309,
+  "per_annotation": 6.18,
+  "cap_spur": 24,
+  "cap_bd": 9,
+  "cap_miss": 2,
+  "rho": 0.9231,
+  "rho_incl": 0.9429,
+  "guard": 1.0995,
+  "cut": 0,
+  "n_ann": 50,
+  "per_model": {
+   "mv": 0.798
+  }
+ },
+ "h1": {
+  "supported": false,
+  "non_borderline_flips": [
+   "handwritten"
+  ],
+  "agreement_n": 12,
+  "of": 14
+ },
+ "h2": {
+  "spearman_rho": 1.0,
+  "threshold": 0.85,
+  "supported": true
+ },
+ "h3": {
+  "final_minus_d0": {
+   "mean": 0.3274,
+   "lo": 0.3075,
+   "hi": 0.3468,
+   "excludes_zero": true
+  },
+  "deployable_minus_mv_d0": {
+   "mean": 0.1873,
+   "lo": 0.1642,
+   "hi": 0.211,
+   "excludes_zero": true
+  }
+ },
+ "truncation": {
+  "d0": {
+   "qwen2.5-7b": 7,
+   "qwen3-8b": 0,
+   "llama3.1-8b": 10,
+   "falcon3-7b": 11
+  },
+  "gold_demo": {
+   "qwen2.5-7b": 2,
+   "qwen3-8b": 14,
+   "llama3.1-8b": 13,
+   "falcon3-7b": 17
+  },
+  "handwritten": {
+   "qwen2.5-7b": 3,
+   "qwen3-8b": 5,
+   "llama3.1-8b": 10,
+   "falcon3-7b": 18
+  },
+  "bootstrap": {
+   "qwen2.5-7b": 6,
+   "qwen3-8b": 17,
+   "llama3.1-8b": 15,
+   "falcon3-7b": 14
+  },
+  "mindemo": {
+   "qwen2.5-7b": 7,
+   "qwen3-8b": 15,
+   "llama3.1-8b": 19,
+   "falcon3-7b": 20
+  },
+  "opro": {
+   "qwen2.5-7b": 5,
+   "qwen3-8b": 6,
+   "llama3.1-8b": 50,
+   "falcon3-7b": 0
+  },
+  "opro_rand": {
+   "qwen2.5-7b": 50,
+   "qwen3-8b": 50,
+   "llama3.1-8b": 50,
+   "falcon3-7b": 0
+  }
+ },
+ "parse_failures": {
+  "d0": [],
+  "gold_demo": [],
+  "handwritten": [],
+  "bootstrap": [],
+  "mindemo": [],
+  "opro": [
+   [
+    "qwen2.5-7b",
+    "CIV-轨道交通调度-001"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-轨道交通调度-003"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-医院信息平台-001"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-民航航班保障-001"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-电信网络运维-001"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-环境监测预警-002"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-智慧农业-003"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-政务服务审批-002"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-高速公路运营-003"
+   ],
+   [
+    "qwen2.5-7b",
+    "CIV-城市运行管理-004"
+   ],
+   [
+    "qwen3-8b",
+    "CIV-医院信息平台-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-智慧农业-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-智慧农业-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-智慧农业-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-高速公路运营-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-高速公路运营-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-高速公路运营-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-004"
+   ]
+  ],
+  "opro_rand": [
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-环境监测预警-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-智慧农业-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-智慧农业-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-智慧农业-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-政务服务审批-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-工业生产监控-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-气象服务保障-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-高速公路运营-001"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-高速公路运营-002"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-高速公路运营-003"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-城市运行管理-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电网调度-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-轨道交通调度-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-医院信息平台-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-民航航班保障-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-应急救援指挥-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-银行支付清算-004"
+   ],
+   [
+    "llama3.1-8b",
+    "CIV-电信网络运维-004"
+   ]
+  ]
+ },
+ "condition_v": "合成参照上不适用（预注册 §3.4），记录为不适用。"
+}

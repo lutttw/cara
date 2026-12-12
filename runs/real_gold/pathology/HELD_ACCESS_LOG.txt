@@ -1,0 +1,2 @@
+2026-12-02T20:51:35.504057 ACCESS tag=r3 purpose=final-scoring n=30
+2026-12-02T20:52:49+08:00 ACCESS tag=r3 purpose=post-verdict-error-analysis (operator reads held gold/text for error taxonomy)

@@ -1,0 +1,60 @@
+{
+ "run": "ND3",
+ "made_at": "2026-12-10 15:27:42",
+ "released_copies": [
+  {
+   "rel": "nd3_pipeline.py",
+   "frozen_sha256": "0366f9b51818c388131184f687b26daff47b53e1577cb0c06fca89f17fc66fc4",
+   "released_sha256": "2f357c7d9e69fa2a7024de1b07ea3b015ee812a7773893842706a4a65f980456",
+   "substitutions": [
+    {
+     "from": "REL = r'(project root)\\<release-tree>'",
+     "to": "REL = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))  # release: repository root",
+     "count": 1
+    },
+    {
+     "from": "LEX_DRAFT = os.path.join(r'(project root)\\experiments\\ND1', 'lexicon', 'doc_lexicon_nd1_sandbox.json')",
+     "to": "LEX_DRAFT = '(internal sandbox path omitted in the blind copy; the sandbox scope is not part of the release)'",
+     "count": 1
+    },
+    {
+     "from": "        return os.path.join(r'(project root)\\experiments\\ND1', 'sandbox', 'batches', 'demo', 'batch.jsonl')",
+     "to": "        return '(internal sandbox path omitted in the blind copy)'  # sandbox scope: not part of the release",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "rel": "logs/ND3_ACCESS_LOG.txt",
+   "frozen_sha256": "621d66a40b3ee57f54705813c24cff11c5f3fa616088ffffef5cf73d6e929474",
+   "released_sha256": "8a49a6ea992ccfa7ac5da3016c50fd1f9bef591f754c823b2c717496147c7ca1",
+   "substitutions": [
+    {
+     "from": "compute-apps process table (multi-line)",
+     "to": "compute-apps: （整机进程表在盲评副本中隐去——含他线进程路径与本机用户名）",
+     "count": 0
+    },
+    {
+     "from": "(absolute project-root paths in logged file names)",
+     "to": "(project root)",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "rel": "ND3_PIPELINE_BUILD.json",
+   "frozen_sha256": "5998eed60088d2946543e1b50c6883144aa1909315db97fc56514ee52795680a",
+   "released_sha256": "f385a5c6daac3835e3e4dd407c1906bfa0935142f3ee3b9acd7fa1b0dba66806"
+  },
+  {
+   "rel": "ND3_PREREG_PINS.json",
+   "frozen_sha256": "2cb3bff23a4c15d21f0e1d0d207c068affaded7a0f957c83037a50697e9f6c32",
+   "released_sha256": "712b4628385552f9487bdee862fdd6dc3702b96fa441cf4fe772d211d460f2f7"
+  }
+ ],
+ "excluded": [
+  "data/docs_hacred_mixed.jsonl（HacRED 原生金标的本地只读拷贝——第三方金标不再分发；sha256 见 PINS 与预注册，真实金标读数按判决行先例记为 record-only）",
+  "refs_real/sample.jsonl（含金标，同上）",
+  "内部运行手册与进度草稿"
+ ]
+}

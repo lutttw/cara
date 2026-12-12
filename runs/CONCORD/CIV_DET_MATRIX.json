@@ -1,0 +1,85 @@
+{
+ "superseded_by": {
+  "consolidated_record": "runs/CONCORD/DETECTOR_STRICT_RECOMPUTE.json",
+  "figure_snapshots": [
+   "figures/ef_heat_matrix_strict.json",
+   "figures/ef_heat_strata_strict.json",
+   "figures/ef_heat_matrix_strict_extra.json"
+  ]
+ },
+ "basis": "Pre-2026-12-05 basis: occurrences are labelled non-correct by the scorer’s one-to-one alignment (on the selection set 195 shared occurrences, 14 of which the 2026-12-05 erratum recognised as gold items). The values printed by the article are the recomputed strict-match readings in the record named by superseded_by; this file is kept for provenance and is not the basis of any printed reading.",
+ "MV": {
+  "name": "MV",
+  "tau": 0.55,
+  "P": 0.6602,
+  "R": 0.83,
+  "F1": 0.7354,
+  "shared": 0.0,
+  "idio": 1.0,
+  "stratum": null
+ },
+ "DS": {
+  "name": "DS",
+  "tau": 0.05,
+  "P": 0.8692,
+  "R": 0.7533,
+  "F1": 0.8071,
+  "shared": 0.0923,
+  "idio": 0.8887,
+  "stratum": null
+ },
+ "GLAD": {
+  "name": "GLAD",
+  "tau": 0.5,
+  "P": 0.8167,
+  "R": 0.6835,
+  "F1": 0.7442,
+  "shared": 0.0,
+  "idio": 0.8235,
+  "stratum": null
+ },
+ "CL": {
+  "name": "CL",
+  "tau": 0.5,
+  "P": 0.7788,
+  "R": 0.7062,
+  "F1": 0.7407,
+  "shared": 0.2462,
+  "idio": 0.8004,
+  "stratum": null
+ },
+ "SC": {
+  "name": "SC (sample disagreement)",
+  "tau": "3-sample",
+  "P": 0.5146,
+  "R": 0.476,
+  "F1": 0.4946,
+  "shared": 0.3436,
+  "idio": 0.5032,
+  "truth_shared": 195,
+  "truth_idio": 952,
+  "stratum": {
+   "shared_recall": 0.3436,
+   "idio_recall": 0.5032,
+   "truth_shared": 195,
+   "truth_idio": 952
+  }
+ },
+ "JUDGE": {
+  "name": "LLM judge",
+  "tau": "judged wrong",
+  "P": 0.91,
+  "R": 0.4935,
+  "F1": 0.6399,
+  "shared": 0.1026,
+  "idio": 0.5735,
+  "truth_shared": 195,
+  "truth_idio": 952,
+  "stratum": {
+   "shared_recall": 0.1026,
+   "idio_recall": 0.5735,
+   "truth_shared": 195,
+   "truth_idio": 952
+  }
+ }
+}

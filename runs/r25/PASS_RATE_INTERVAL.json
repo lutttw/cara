@@ -1,0 +1,12 @@
+{
+ "record": "PASS_RATE_INTERVAL",
+ "passes": 1,
+ "exercises": 8,
+ "definition": "gate exercises = the pre-registered runs of the real-gold program that read the calibration gate (runs 2-6, 8, 9, 10; the screening probe run 7 and the certificate run 11 are not gate exercises)",
+ "method": "exact Clopper-Pearson interval, scipy.stats.beta quantiles at 0.025 / 0.975",
+ "scipy_version": "1.17.1",
+ "interval": [
+  0.0031597235312519063,
+  0.5265096708752065
+ ]
+}

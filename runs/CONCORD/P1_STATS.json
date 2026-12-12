@@ -1,0 +1,215 @@
+{
+ "shared_recall_floor06": {
+  "tau": 0.6,
+  "point": 0.3949,
+  "precision": 0.6311,
+  "ci": [
+   0.2462,
+   0.5243
+  ],
+  "n_boot": 2000
+ },
+ "validation_layer_gain": {
+  "raw": 0.9639,
+  "rules": 0.9654,
+  "mean": 0.0014919099218634858,
+  "lo": 0.0006207526488856452,
+  "hi": 0.0025912759840778497
+ },
+ "scierc_corr": {
+  "pearson": 0.5283,
+  "pearson_ci": [
+   0.4036,
+   0.9439
+  ],
+  "spearman": 0.3217,
+  "spearman_ci": [
+   0.0857,
+   0.6571
+  ],
+  "method": "annotator-cluster bootstrap, 4 clusters, 2000 resamples"
+ },
+ "truncation_census": {
+  "D0 (selection)": {
+   "file": "civ_heldout_d0.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 19,
+   "rate": 0.095,
+   "per_model": {
+    "falcon3-7b": "10/50",
+    "llama3.1-8b": "7/50",
+    "qwen2.5-7b": "1/50",
+    "qwen3-8b": "1/50"
+   }
+  },
+  "D1": {
+   "file": "civ_heldout_d1.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 15,
+   "rate": 0.075,
+   "per_model": {
+    "falcon3-7b": "7/50",
+    "llama3.1-8b": "3/50",
+    "qwen2.5-7b": "2/50",
+    "qwen3-8b": "3/50"
+   }
+  },
+  "D2": {
+   "file": "civ_heldout_d2.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 23,
+   "rate": 0.115,
+   "per_model": {
+    "falcon3-7b": "5/50",
+    "llama3.1-8b": "5/50",
+    "qwen2.5-7b": "6/50",
+    "qwen3-8b": "7/50"
+   }
+  },
+  "D3": {
+   "file": "civ_heldout_d3.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 25,
+   "rate": 0.125,
+   "per_model": {
+    "falcon3-7b": "9/50",
+    "llama3.1-8b": "7/50",
+    "qwen2.5-7b": "7/50",
+    "qwen3-8b": "2/50"
+   }
+  },
+  "D1 repaired": {
+   "file": "civ_heldout_d1r.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 46,
+   "rate": 0.23,
+   "per_model": {
+    "falcon3-7b": "12/50",
+    "llama3.1-8b": "12/50",
+    "qwen2.5-7b": "7/50",
+    "qwen3-8b": "15/50"
+   }
+  },
+  "D2 repaired": {
+   "file": "civ_heldout_d2r.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 38,
+   "rate": 0.19,
+   "per_model": {
+    "falcon3-7b": "13/50",
+    "llama3.1-8b": "10/50",
+    "qwen2.5-7b": "5/50",
+    "qwen3-8b": "10/50"
+   }
+  },
+  "D3 repaired": {
+   "file": "civ_heldout_d3r.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 47,
+   "rate": 0.235,
+   "per_model": {
+    "falcon3-7b": "17/50",
+    "llama3.1-8b": "13/50",
+    "qwen2.5-7b": "10/50",
+    "qwen3-8b": "7/50"
+   }
+  },
+  "V1 (gold demos)": {
+   "file": "civ_heldout_rand.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 37,
+   "rate": 0.185,
+   "per_model": {
+    "falcon3-7b": "13/50",
+    "llama3.1-8b": "10/50",
+    "qwen2.5-7b": "2/50",
+    "qwen3-8b": "12/50"
+   }
+  },
+  "spec arm": {
+   "file": "civ_heldout_opro.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 61,
+   "rate": 0.305,
+   "per_model": {
+    "falcon3-7b": "0/50",
+    "llama3.1-8b": "50/50",
+    "qwen2.5-7b": "2/50",
+    "qwen3-8b": "9/50"
+   }
+  },
+  "spec+demos": {
+   "file": "civ_heldout_opro_rand.jsonl",
+   "limit": 900,
+   "n": 200,
+   "truncated": 150,
+   "rate": 0.75,
+   "per_model": {
+    "falcon3-7b": "0/50",
+    "llama3.1-8b": "50/50",
+    "qwen2.5-7b": "50/50",
+    "qwen3-8b": "50/50"
+   }
+  },
+  "spec, 2000-token": {
+   "file": "civ_heldout_opro_t2000.jsonl",
+   "limit": 2000,
+   "n": 200,
+   "truncated": 58,
+   "rate": 0.29,
+   "per_model": {
+    "falcon3-7b": "0/50",
+    "llama3.1-8b": "50/50",
+    "qwen2.5-7b": "2/50",
+    "qwen3-8b": "6/50"
+   }
+  },
+  "D0 (pool)": {
+   "file": "civ_pool_d0.jsonl",
+   "limit": 900,
+   "n": 720,
+   "truncated": 89,
+   "rate": 0.1236,
+   "per_model": {
+    "falcon3-7b": "30/180",
+    "llama3.1-8b": "29/180",
+    "qwen2.5-7b": "21/180",
+    "qwen3-8b": "9/180"
+   }
+  },
+  "V1 (pool)": {
+   "file": "civ_pool_rand.jsonl",
+   "limit": 900,
+   "n": 720,
+   "truncated": 173,
+   "rate": 0.2403,
+   "per_model": {
+    "falcon3-7b": "75/180",
+    "llama3.1-8b": "44/180",
+    "qwen2.5-7b": "12/180",
+    "qwen3-8b": "42/180"
+   }
+  },
+  "final (pool)": "missing"
+ },
+ "paired_gain_both_nontruncated": {
+  "n_docs": 12,
+  "mean": 0.3522828904866356,
+  "lo": 0.3219602798819379,
+  "hi": 0.38186064233975014,
+  "all_docs": {
+   "lo": 0.3282227095634668,
+   "hi": 0.36949870409830426,
+   "mean": 0.3480508804882843
+  }
+ }
+}

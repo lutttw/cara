@@ -1,0 +1,19 @@
+{
+ "pilot": [
+  {
+   "i": 19,
+   "doc_key": "A00-1024",
+   "sha256_text": "004d190e0400b86ef98fd3871873bc264f159dd4d3f42cbaf5dea2bb624b6683"
+  },
+  {
+   "i": 39,
+   "doc_key": "N04-4028",
+   "sha256_text": "06e53d0b5bd0c014fe17da68eb655e15436fc2355f3b028e0d7aeca9081286e8"
+  },
+  {
+   "i": 11,
+   "doc_key": "CVPR_2010_10_abs",
+   "sha256_text": "0bd37e8a24888afa3415c54b3ff4fde8aa7dcbac8dfbea2670f147bf76c8eac5"
+  }
+ ]
+}

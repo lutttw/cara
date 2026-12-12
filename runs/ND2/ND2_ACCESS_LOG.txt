@@ -1,0 +1,30 @@
+ND2 ACCESS LOG — screen of public datasets of the target genre (experiment ND2, screen stage)
+================================================================================================
+Scope: third-party candidate files only. No held-out gold of this study, no gate material and no
+certificate batch was read during the screen (none is involved in it).
+Opening note: the first downloads and reads (12:42-13:04) were made with ad hoc scripts kept under a
+temporary directory before this log was opened; they are entered below from the download timestamps
+(mtime of the files). Later reads are entered when they are made. Nothing was printed or kept from a
+third-party dataset except counts: the outputs are ND2_SCREEN_COUNTS.json (counts only) and this log.
+Downloads were kept in one temporary directory outside the project tree; the files are untrusted data and
+were read with the interpreter's isolated mode from scripts kept elsewhere.
+
+time (local, 2026-12-09) | files | what was read | purpose
+-------------------------|-------|----------------|--------
+12:42-12:43 | metro/README.md, Metro_Code_Chapters_18_to_22_Data.xlsx, ten *_bio.txt | dataset card, 516-sentence spreadsheet, token-level entity annotation (train and test files) | screening tests on candidate 1 (Metro sentences): label scheme, unit density, integrity, verbatim hit
+12:43 | autofactory/README.md, 01_original_spec.txt, similarity_statistics.txt, Dataset_Overview.md | dataset card and repository auxiliaries | screening tests on candidate 2 (AutoFactory): provenance of the text
+12:49 | autofactory/data/{Train,Valid,Test}_data_with_numeric_tags.xlsx | token-level entity annotation of all three splits | unit density, integrity, separators, label inventory
+12:50 | autofactory/sys01/labeled_Single_Conveyor_Transport.xlsx, 02_augmented_specs_head.txt, 01_original_spec.txt | one system's labelled workbook and its specification files (one original, its reformulations) | document granularity: whether specification boundaries are carried by the released annotation
+12:54 | autofactory/article/PMC12363462.xml | full text of the data article (public, CC BY 4.0) | reported agreement and its scope, annotation procedure, licence, number of source scenarios
+12:57-12:58 | codeaccord/search.json, codeaccord/article.xml | Europe PMC record and full text of the dataset article (public, CC BY 4.0) | reported agreement, annotation procedure, data location, licence
+12:59 | malik/paper.pdf | an HTML error page (HTTP 403), no article content | attempt to read a paper on SRS entity annotation; nothing obtained
+13:01 | codeaccord/data/{entities,relations}_{all,train,test}.csv | entity and relation annotation of all documents | screening tests on candidate 3 (CODE-ACCORD): unit density, integrity, verbatim hit, endpoint consistency, split alignment
+13:02 | codeaccord/data/, the same six files | second read by a first ad hoc script for this candidate | same tests, one output file
+13:04 | aerobert/all_text_annotation_NER.txt | token-level entity annotation (1,432 sentences) | screening tests on candidate 4 (aeroBERT-NER): unit density, integrity, label inventory
+13:09 | all of the above | second read by the consolidated script (first version) | one counts file for the record; SHA-256 of each input registered (23 files)
+about 13:14 | codeaccord/data/entities_all.csv and entities_train.csv, one sentence (identified by its example identifier) | labels compared position by position | cause of an ill-formed tag run seen in the training file; recorded in Section 5.3 of the screen record
+13:16 | none | a run of the consolidated script stopped at a syntax error before any file was opened | no read
+13:17 | all of the above | third read by the corrected consolidated script | final counts (23 input files, SHA-256 registered)
+13:22 | all of the above | fourth read by the final consolidated script | the counts file as released: the same counts, with the script's own hash, the interpreter and the openpyxl version added under `run`
+13:31 | all of the above | fifth read by the same script after its spreadsheet reader was replaced by a standard-library one (so that the released script needs no package outside the standard library), under a second interpreter | the counts file as released: every count equal to the 13:22 file, compared key by key
+13:58 | all of the above | sixth read by the same script after one literal was split in two (the anonymous repository masks URL-shaped text in the files it serves) | the counts file as released: every count equal to the 13:31 file, compared key by key; only the script's own hash under `run` changed

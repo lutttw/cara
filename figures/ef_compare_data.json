@@ -1,0 +1,149 @@
+{
+ "note": "Readings of the comparison table that stood in the main text until 2026-12-06 and now sits in the supplement (tab:poolmain), unchanged: strict accuracy [document-level bootstrap 95% CI] on the 50-document selection set and, where run, on the 180-document replication pool; null = not run on the pool.",
+ "baselines": [
+  {
+   "label": "Unrevised team (D0)",
+   "passes": "1",
+   "sel": [
+    0.616,
+    0.594,
+    0.636
+   ],
+   "pool": [
+    0.627,
+    null,
+    null
+   ]
+  },
+  {
+   "label": "Confidence filter",
+   "passes": "1 + conf.",
+   "sel": [
+    0.611,
+    0.589,
+    0.632
+   ],
+   "pool": null
+  },
+  {
+   "label": "Judge filter",
+   "passes": "1 + judge",
+   "sel": [
+    0.664,
+    0.643,
+    0.683
+   ],
+   "pool": null
+  },
+  {
+   "label": "Self-consistency voting",
+   "passes": "3",
+   "sel": [
+    0.616,
+    0.595,
+    0.635
+   ],
+   "pool": null
+  },
+  {
+   "label": "Dawid–Skene aggregation",
+   "passes": "4",
+   "sel": [
+    0.693,
+    0.661,
+    0.723
+   ],
+   "pool": [
+    0.653,
+    null,
+    null
+   ]
+  },
+  {
+   "label": "GLAD aggregation",
+   "passes": "4",
+   "sel": [
+    0.765,
+    0.738,
+    0.79
+   ],
+   "pool": [
+    0.75,
+    null,
+    null
+   ]
+  },
+  {
+   "label": "Confident learning",
+   "passes": "4",
+   "sel": [
+    0.739,
+    0.722,
+    0.755
+   ],
+   "pool": [
+    0.807,
+    null,
+    null
+   ]
+  },
+  {
+   "label": "Majority-vote aggregation",
+   "passes": "4",
+   "sel": [
+    0.775,
+    0.753,
+    0.797
+   ],
+   "pool": [
+    0.798,
+    0.786,
+    0.809
+   ]
+  }
+ ],
+ "cara": [
+  {
+   "label": "CARA: gold demonstrations",
+   "passes": "1",
+   "sel": [
+    0.964,
+    0.954,
+    0.973
+   ],
+   "pool": [
+    0.969,
+    null,
+    null
+   ]
+  },
+  {
+   "label": "CARA: + validation rule",
+   "passes": "1",
+   "sel": [
+    0.965,
+    0.955,
+    0.974
+   ],
+   "pool": [
+    0.97,
+    null,
+    null
+   ]
+  },
+  {
+   "label": "CARA: + majority-vote fusion",
+   "passes": "4 (fused)",
+   "sel": [
+    0.983,
+    0.974,
+    0.991
+   ],
+   "pool": [
+    0.984,
+    0.979,
+    0.988
+   ]
+  }
+ ]
+}

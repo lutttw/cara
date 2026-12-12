@@ -1,0 +1,294 @@
+{"item_id": "ND1A-C050", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-014", "text": "港口集装箱码头业务", "typ": "Domain", "order": 0}
+{"item_id": "ND1A-I111", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-030", "text": "应完成降级切", "typ": "Metric", "base": ["切换时间不超过2秒", "Metric"], "order": 1}
+{"item_id": "ND1A-G077", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-050", "text": "连续稳定运行不少于24小时", "typ": "Metric", "order": 2}
+{"item_id": "ND1A-I107", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-014", "text": "统协", "typ": "Capability", "base": ["泊位指派", "Capability"], "order": 3}
+{"item_id": "ND1A-G051", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-005", "text": "数据更新周期不超过5秒", "typ": "Metric", "order": 4}
+{"item_id": "ND1A-G050", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-044", "text": "定位误差不超过30米", "typ": "Metric", "order": 5}
+{"item_id": "ND1A-I115", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-004", "text": "应对", "typ": "Object", "base": ["舱单", "Object"], "order": 6}
+{"item_id": "ND1A-G063", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "连续稳定运行不少于48小时", "typ": "Metric", "order": 7}
+{"item_id": "ND1A-I096", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-043", "text": "系统应对上述", "typ": "Metric", "base": ["处理容量不低于500条/秒", "Metric"], "order": 8}
+{"item_id": "ND1A-I029", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-005", "text": "无人值守", "typ": "Metric", "base": ["无人值守", "Condition"], "order": 9}
+{"item_id": "ND1A-G065", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-028", "text": "切换时间不超过2秒", "typ": "Metric", "order": 10}
+{"item_id": "ND1A-G023", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-034", "text": "船期靠离通告", "typ": "Capability", "order": 11}
+{"item_id": "ND1A-G057", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-015", "text": "连续稳定运行不少于24小时", "typ": "Metric", "order": 12}
+{"item_id": "ND1A-I084", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-034", "text": "该能力应完成", "typ": "Platform", "base": ["堆场龙门吊", "Platform"], "order": 13}
+{"item_id": "ND1A-I068", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-006", "text": "供船期靠离通告", "typ": "Capability", "base": ["船期靠离通告", "Capability"], "order": 14}
+{"item_id": "ND1A-C044", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-017", "text": "港口集装箱码头业务", "typ": "Domain", "order": 15}
+{"item_id": "ND1A-G032", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-030", "text": "传感器故障", "typ": "Condition", "order": 16}
+{"item_id": "ND1A-G086", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-050", "text": "泊位", "typ": "Object", "order": 17}
+{"item_id": "ND1A-G103", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-022", "text": "泊位", "typ": "Object", "order": 18}
+{"item_id": "ND1A-I008", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-008", "text": "堆场龙门吊", "typ": "Capability", "base": ["堆场龙门吊", "Platform"], "order": 19}
+{"item_id": "ND1A-C008", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-018", "text": "港口集装箱码头业务", "typ": "Domain", "order": 20}
+{"item_id": "ND1A-I023", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-045", "text": "泊位", "typ": "Capability", "base": ["泊位", "Object"], "order": 21}
+{"item_id": "ND1A-C037", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-023", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 22}
+{"item_id": "ND1A-G113", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-035", "text": "岸电接驳桩", "typ": "Platform", "order": 23}
+{"item_id": "ND1A-G088", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-015", "text": "集装箱", "typ": "Object", "order": 24}
+{"item_id": "ND1A-G017", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "舱单比对", "typ": "Capability", "order": 25}
+{"item_id": "ND1A-I032", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-009", "text": "集卡拖运排队", "typ": "System", "base": ["集卡拖运排队", "Capability"], "order": 26}
+{"item_id": "ND1A-G119", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-011", "text": "码头前沿哨亭", "typ": "Platform", "order": 27}
+{"item_id": "ND1A-I013", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-039", "text": "泊位指派", "typ": "Condition", "base": ["泊位指派", "Capability"], "order": 28}
+{"item_id": "ND1A-I087", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-047", "text": "须与相", "typ": "Object", "base": ["舱单", "Object"], "order": 29}
+{"item_id": "ND1A-G082", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-016", "text": "集装箱", "typ": "Object", "order": 30}
+{"item_id": "ND1A-G117", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-007", "text": "码头前沿哨亭", "typ": "Platform", "order": 31}
+{"item_id": "ND1A-I072", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-020", "text": "集卡拖运排队能", "typ": "Capability", "base": ["集卡拖运排队", "Capability"], "order": 32}
+{"item_id": "ND1A-C032", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-048", "text": "偏远地区环境条件", "typ": "Condition", "order": 33}
+{"item_id": "ND1A-C045", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-004", "text": "港口集装箱码头业务", "typ": "Domain", "order": 34}
+{"item_id": "ND1A-I017", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-018", "text": "岸电接驳桩", "typ": "Metric", "base": ["岸电接驳桩", "Platform"], "order": 35}
+{"item_id": "ND1A-I030", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-007", "text": "数据更新周期不超过2秒", "typ": "Platform", "base": ["数据更新周期不超过2秒", "Metric"], "order": 36}
+{"item_id": "ND1A-I062", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-024", "text": "应支持不少于100个并发处理", "typ": "Metric", "base": ["支持不少于100个并发处理", "Metric"], "order": 37}
+{"item_id": "ND1A-G044", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-014", "text": "港口集装箱码头", "typ": "Domain", "order": 38}
+{"item_id": "ND1A-C034", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-031", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 39}
+{"item_id": "ND1A-I091", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-005", "text": "处理并纳入", "typ": "Capability", "base": ["舱单比对", "Capability"], "order": 40}
+{"item_id": "ND1A-C039", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-048", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 41}
+{"item_id": "ND1A-C027", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-002", "text": "港口集装箱码头业务", "typ": "Domain", "order": 42}
+{"item_id": "ND1A-C038", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-044", "text": "港口集装箱码头业务", "typ": "Domain", "order": 43}
+{"item_id": "ND1A-I088", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-011", "text": "述能", "typ": "Platform", "base": ["码头前沿哨亭", "Platform"], "order": 44}
+{"item_id": "ND1A-G021", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-048", "text": "闸口放行复核", "typ": "Capability", "order": 45}
+{"item_id": "ND1A-G061", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "定位误差不超过5米", "typ": "Metric", "order": 46}
+{"item_id": "ND1A-I109", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-012", "text": "同一数据体", "typ": "Metric", "base": ["支持不少于100个并发处理", "Metric"], "order": 47}
+{"item_id": "ND1A-G071", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-006", "text": "处理容量不低于1000条/秒", "typ": "Metric", "order": 48}
+{"item_id": "ND1A-C040", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-011", "text": "处理时延", "typ": "Metric", "order": 49}
+{"item_id": "ND1A-C043", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-048", "text": "泊位及其关联数据", "typ": "Object", "order": 50}
+{"item_id": "ND1A-G069", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-023", "text": "准确率不低于90%", "typ": "Metric", "order": 51}
+{"item_id": "ND1A-I049", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-030", "text": "足处理时延不超过500毫秒", "typ": "Metric", "base": ["处理时延不超过500毫秒", "Metric"], "order": 52}
+{"item_id": "ND1A-I075", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-039", "text": "集装箱进", "typ": "Object", "base": ["集装箱", "Object"], "order": 53}
+{"item_id": "ND1A-G058", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-030", "text": "切换时间不超过2秒", "typ": "Metric", "order": 54}
+{"item_id": "ND1A-G011", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-023", "text": "船期靠离通告", "typ": "Capability", "order": 55}
+{"item_id": "ND1A-C021", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-038", "text": "港口集装箱码头业务", "typ": "Domain", "order": 56}
+{"item_id": "ND1A-G039", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-015", "text": "港口集装箱码头", "typ": "Domain", "order": 57}
+{"item_id": "ND1A-G043", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-027", "text": "港口集装箱码头", "typ": "Domain", "order": 58}
+{"item_id": "ND1A-I063", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-027", "text": "对岸桥", "typ": "Object", "base": ["岸桥", "Object"], "order": 59}
+{"item_id": "ND1A-I053", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-037", "text": "与集卡", "typ": "Object", "base": ["集卡", "Object"], "order": 60}
+{"item_id": "ND1A-I117", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-041", "text": "上述各项", "typ": "Object", "base": ["舱单", "Object"], "order": 61}
+{"item_id": "ND1A-C020", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-012", "text": "港口集装箱码头业务", "typ": "Domain", "order": 62}
+{"item_id": "ND1A-G116", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "堆场龙门吊", "typ": "Platform", "order": 63}
+{"item_id": "ND1A-G089", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-049", "text": "集卡", "typ": "Object", "order": 64}
+{"item_id": "ND1A-C011", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-040", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 65}
+{"item_id": "ND1A-G092", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-030", "text": "集装箱", "typ": "Object", "order": 66}
+{"item_id": "ND1A-G001", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-019", "text": "舱单比对", "typ": "Capability", "order": 67}
+{"item_id": "ND1A-I118", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-026", "text": "运行", "typ": "Object", "base": ["集装箱", "Object"], "order": 68}
+{"item_id": "ND1A-G105", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-045", "text": "泊位", "typ": "Object", "order": 69}
+{"item_id": "ND1A-I077", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-037", "text": "足处理时延不超过300毫秒", "typ": "Metric", "base": ["处理时延不超过300毫秒", "Metric"], "order": 70}
+{"item_id": "ND1A-G081", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-004", "text": "舱单", "typ": "Object", "order": 71}
+{"item_id": "ND1A-G025", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-018", "text": "冷藏箱插电巡检", "typ": "Capability", "order": 72}
+{"item_id": "ND1A-G083", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-027", "text": "岸桥", "typ": "Object", "order": 73}
+{"item_id": "ND1A-C007", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-025", "text": "舱单及其关联数据", "typ": "Object", "order": 74}
+{"item_id": "ND1A-G070", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-040", "text": "定位误差不超过10米", "typ": "Metric", "order": 75}
+{"item_id": "ND1A-C033", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-043", "text": "港口集装箱码头业务", "typ": "Domain", "order": 76}
+{"item_id": "ND1A-I104", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-014", "text": "能力", "typ": "Platform", "base": ["堆场龙门吊", "Platform"], "order": 77}
+{"item_id": "ND1A-I004", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-008", "text": "准确率不低于98%", "typ": "Condition", "base": ["准确率不低于98%", "Metric"], "order": 78}
+{"item_id": "ND1A-G110", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-039", "text": "堆场龙门吊", "typ": "Platform", "order": 79}
+{"item_id": "ND1A-C025", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-035", "text": "港口集装箱码头业务", "typ": "Domain", "order": 80}
+{"item_id": "ND1A-G085", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-039", "text": "泊位", "typ": "Object", "order": 81}
+{"item_id": "ND1A-G056", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-049", "text": "支持不少于500个并发处理", "typ": "Metric", "order": 82}
+{"item_id": "ND1A-I038", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-049", "text": "码头前沿哨亭", "typ": "Capability", "base": ["码头前沿哨亭", "Platform"], "order": 83}
+{"item_id": "ND1A-G035", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-023", "text": "城市高楼密集环境", "typ": "Condition", "order": 84}
+{"item_id": "ND1A-I074", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-048", "text": "对岸桥", "typ": "Object", "base": ["岸桥", "Object"], "order": 85}
+{"item_id": "ND1A-C001", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-024", "text": "港口集装箱码头业务", "typ": "Domain", "order": 86}
+{"item_id": "ND1A-G009", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-009", "text": "集卡拖运排队", "typ": "Capability", "order": 87}
+{"item_id": "ND1A-I006", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-034", "text": "泊位", "typ": "Capability", "base": ["泊位", "Object"], "order": 88}
+{"item_id": "ND1A-C005", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-007", "text": "港口集装箱码头业务", "typ": "Domain", "order": 89}
+{"item_id": "ND1A-I026", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-016", "text": "切换时间不超过3秒", "typ": "Domain", "base": ["切换时间不超过3秒", "Metric"], "order": 90}
+{"item_id": "ND1A-I036", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-023", "text": "船期靠离通告", "typ": "Object", "base": ["船期靠离通告", "Capability"], "order": 91}
+{"item_id": "ND1A-C018", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-013", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 92}
+{"item_id": "ND1A-G010", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "冷藏箱插电巡检", "typ": "Capability", "order": 93}
+{"item_id": "ND1A-I022", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-044", "text": "处理时延不超过100毫秒", "typ": "Platform", "base": ["处理时延不超过100毫秒", "Metric"], "order": 94}
+{"item_id": "ND1A-I033", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-023", "text": "堆场箱位划定", "typ": "Condition", "base": ["堆场箱位划定", "Capability"], "order": 95}
+{"item_id": "ND1A-I015", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-045", "text": "数据更新周期不超过1秒", "typ": "Domain", "base": ["数据更新周期不超过1秒", "Metric"], "order": 96}
+{"item_id": "ND1A-I020", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-030", "text": "堆场箱位划定", "typ": "Platform", "base": ["堆场箱位划定", "Capability"], "order": 97}
+{"item_id": "ND1A-I079", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-022", "text": "集卡的", "typ": "Object", "base": ["集卡", "Object"], "order": 98}
+{"item_id": "ND1A-G068", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-006", "text": "准确率不低于95%", "typ": "Metric", "order": 99}
+{"item_id": "ND1A-C046", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-025", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 100}
+{"item_id": "ND1A-C054", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-024", "text": "偏远地区环境条件", "typ": "Condition", "order": 101}
+{"item_id": "ND1A-C024", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-030", "text": "系统应具备闸口放行复核", "typ": "Capability", "order": 102}
+{"item_id": "ND1A-G007", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-030", "text": "堆场箱位划定", "typ": "Capability", "order": 103}
+{"item_id": "ND1A-C016", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-030", "text": "港口集装箱码头业务", "typ": "Domain", "order": 104}
+{"item_id": "ND1A-I103", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-022", "text": "理与", "typ": "Platform", "base": ["岸电接驳桩", "Platform"], "order": 105}
+{"item_id": "ND1A-I089", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-028", "text": "系统应支持", "typ": "Object", "base": ["泊位", "Object"], "order": 106}
+{"item_id": "ND1A-I082", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-015", "text": "的运行依", "typ": "Domain", "base": ["港口集装箱码头", "Domain"], "order": 107}
+{"item_id": "ND1A-G096", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-022", "text": "集卡", "typ": "Object", "order": 108}
+{"item_id": "ND1A-I024", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-010", "text": "定位误差不超过50米", "typ": "Object", "base": ["定位误差不超过50米", "Metric"], "order": 109}
+{"item_id": "ND1A-C009", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-003", "text": "港口集装箱码头业务", "typ": "Domain", "order": 110}
+{"item_id": "ND1A-G033", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-042", "text": "服务链路拥塞", "typ": "Condition", "order": 111}
+{"item_id": "ND1A-G118", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-022", "text": "岸电接驳桩", "typ": "Platform", "order": 112}
+{"item_id": "ND1A-G114", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-018", "text": "岸电接驳桩", "typ": "Platform", "order": 113}
+{"item_id": "ND1A-I016", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-001", "text": "港口集装箱码头", "typ": "Capability", "base": ["港口集装箱码头", "Domain"], "order": 114}
+{"item_id": "ND1A-G091", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-023", "text": "集装箱", "typ": "Object", "order": 115}
+{"item_id": "ND1A-I003", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-001", "text": "城市高楼密集环境", "typ": "Metric", "base": ["城市高楼密集环境", "Condition"], "order": 116}
+{"item_id": "ND1A-I052", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-036", "text": "对岸桥", "typ": "Object", "base": ["岸桥", "Object"], "order": 117}
+{"item_id": "ND1A-I092", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-034", "text": "程留存完整日", "typ": "Capability", "base": ["船期靠离通告", "Capability"], "order": 118}
+{"item_id": "ND1A-G062", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-007", "text": "数据更新周期不超过2秒", "typ": "Metric", "order": 119}
+{"item_id": "ND1A-C030", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-031", "text": "集卡与集装箱", "typ": "Object", "order": 120}
+{"item_id": "ND1A-G028", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-009", "text": "闸口放行复核", "typ": "Capability", "order": 121}
+{"item_id": "ND1A-G048", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-029", "text": "准确率不低于92%", "typ": "Metric", "order": 122}
+{"item_id": "ND1A-I112", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-049", "text": "须与相关系", "typ": "Object", "base": ["集卡", "Object"], "order": 123}
+{"item_id": "ND1A-C023", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-011", "text": "准确率", "typ": "Metric", "order": 124}
+{"item_id": "ND1A-I086", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-050", "text": "以支撑事后", "typ": "Metric", "base": ["连续稳定运行不少于24小时", "Metric"], "order": 125}
+{"item_id": "ND1A-G019", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "舱单比对", "typ": "Capability", "order": 126}
+{"item_id": "ND1A-G079", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-026", "text": "集装箱", "typ": "Object", "order": 127}
+{"item_id": "ND1A-I066", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-047", "text": "的处理容量不低于500条/秒", "typ": "Metric", "base": ["处理容量不低于500条/秒", "Metric"], "order": 128}
+{"item_id": "ND1A-I019", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-005", "text": "支持不少于200个并发处理", "typ": "Domain", "base": ["支持不少于200个并发处理", "Metric"], "order": 129}
+{"item_id": "ND1A-I042", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-030", "text": "集卡拖运排队功", "typ": "Capability", "base": ["集卡拖运排队", "Capability"], "order": 130}
+{"item_id": "ND1A-I105", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-019", "text": "关联", "typ": "Capability", "base": ["舱单比对", "Capability"], "order": 131}
+{"item_id": "ND1A-I007", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-001", "text": "连续稳定运行不少于48小时", "typ": "Platform", "base": ["连续稳定运行不少于48小时", "Metric"], "order": 132}
+{"item_id": "ND1A-I035", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-029", "text": "准确率不低于92%", "typ": "Condition", "base": ["准确率不低于92%", "Metric"], "order": 133}
+{"item_id": "ND1A-I031", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-020", "text": "传感器故障", "typ": "Capability", "base": ["传感器故障", "Condition"], "order": 134}
+{"item_id": "ND1A-G038", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "港口集装箱码头", "typ": "Domain", "order": 135}
+{"item_id": "ND1A-I048", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-022", "text": "泊位及", "typ": "Object", "base": ["泊位", "Object"], "order": 136}
+{"item_id": "ND1A-I098", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-006", "text": "应具备", "typ": "Metric", "base": ["处理容量不低于1000条/秒", "Metric"], "order": 137}
+{"item_id": "ND1A-G042", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-013", "text": "港口集装箱码头", "typ": "Domain", "order": 138}
+{"item_id": "ND1A-I041", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-030", "text": "传感器故障时", "typ": "Condition", "base": ["传感器故障", "Condition"], "order": 139}
+{"item_id": "ND1A-I064", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-006", "text": "准确率不低于95%的", "typ": "Metric", "base": ["准确率不低于95%", "Metric"], "order": 140}
+{"item_id": "ND1A-G005", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-030", "text": "集卡拖运排队", "typ": "Capability", "order": 141}
+{"item_id": "ND1A-I009", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-030", "text": "集装箱", "typ": "Metric", "base": ["集装箱", "Object"], "order": 142}
+{"item_id": "ND1A-G041", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "港口集装箱码头", "typ": "Domain", "order": 143}
+{"item_id": "ND1A-G093", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-034", "text": "泊位", "typ": "Object", "order": 144}
+{"item_id": "ND1A-G064", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-047", "text": "处理容量不低于500条/秒", "typ": "Metric", "order": 145}
+{"item_id": "ND1A-G024", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-003", "text": "舱单比对", "typ": "Capability", "order": 146}
+{"item_id": "ND1A-G026", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-039", "text": "泊位指派", "typ": "Capability", "order": 147}
+{"item_id": "ND1A-G099", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-016", "text": "集卡", "typ": "Object", "order": 148}
+{"item_id": "ND1A-I050", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-008", "text": "的处理时延不超过500毫秒", "typ": "Metric", "base": ["处理时延不超过500毫秒", "Metric"], "order": 149}
+{"item_id": "ND1A-C052", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-026", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 150}
+{"item_id": "ND1A-C013", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-032", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 151}
+{"item_id": "ND1A-G030", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-029", "text": "无人值守", "typ": "Condition", "order": 152}
+{"item_id": "ND1A-I057", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-009", "text": "持闸口放行复核", "typ": "Capability", "base": ["闸口放行复核", "Capability"], "order": 153}
+{"item_id": "ND1A-G120", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-015", "text": "岸电接驳桩", "typ": "Platform", "order": 154}
+{"item_id": "ND1A-G055", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-020", "text": "切换时间不超过5秒", "typ": "Metric", "order": 155}
+{"item_id": "ND1A-I012", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-008", "text": "舱单比对", "typ": "Object", "base": ["舱单比对", "Capability"], "order": 156}
+{"item_id": "ND1A-G107", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-006", "text": "岸桥", "typ": "Object", "order": 157}
+{"item_id": "ND1A-G018", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-005", "text": "舱单比对", "typ": "Capability", "order": 158}
+{"item_id": "ND1A-C031", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-033", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 159}
+{"item_id": "ND1A-G027", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-006", "text": "船期靠离通告", "typ": "Capability", "order": 160}
+{"item_id": "ND1A-I059", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-042", "text": "服务链路拥塞时", "typ": "Condition", "base": ["服务链路拥塞", "Condition"], "order": 161}
+{"item_id": "ND1A-I090", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-029", "text": "系统应具", "typ": "Condition", "base": ["无人值守", "Condition"], "order": 162}
+{"item_id": "ND1A-G084", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-025", "text": "集卡", "typ": "Object", "order": 163}
+{"item_id": "ND1A-G100", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-037", "text": "舱单", "typ": "Object", "order": 164}
+{"item_id": "ND1A-G015", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "岸桥装卸派发", "typ": "Capability", "order": 165}
+{"item_id": "ND1A-G013", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-022", "text": "堆场箱位划定", "typ": "Capability", "order": 166}
+{"item_id": "ND1A-C029", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-021", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 167}
+{"item_id": "ND1A-C049", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-008", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 168}
+{"item_id": "ND1A-G115", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-049", "text": "码头前沿哨亭", "typ": "Platform", "order": 169}
+{"item_id": "ND1A-G045", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-030", "text": "处理时延不超过500毫秒", "typ": "Metric", "order": 170}
+{"item_id": "ND1A-I080", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-037", "text": "对舱单", "typ": "Object", "base": ["舱单", "Object"], "order": 171}
+{"item_id": "ND1A-G087", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-035", "text": "岸桥", "typ": "Object", "order": 172}
+{"item_id": "ND1A-I060", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-038", "text": "在高并发峰值环境", "typ": "Condition", "base": ["高并发峰值环境", "Condition"], "order": 173}
+{"item_id": "ND1A-I005", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-015", "text": "连续稳定运行不少于24小时", "typ": "Object", "base": ["连续稳定运行不少于24小时", "Metric"], "order": 174}
+{"item_id": "ND1A-C014", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-005", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 175}
+{"item_id": "ND1A-I110", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-049", "text": "完成", "typ": "Metric", "base": ["支持不少于500个并发处理", "Metric"], "order": 176}
+{"item_id": "ND1A-I034", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-044", "text": "定位误差不超过30米", "typ": "Domain", "base": ["定位误差不超过30米", "Metric"], "order": 177}
+{"item_id": "ND1A-G072", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-024", "text": "支持不少于100个并发处理", "typ": "Metric", "order": 178}
+{"item_id": "ND1A-C036", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-015", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 179}
+{"item_id": "ND1A-C022", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-010", "text": "港口集装箱码头业务", "typ": "Domain", "order": 180}
+{"item_id": "ND1A-G074", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-044", "text": "处理时延不超过100毫秒", "typ": "Metric", "order": 181}
+{"item_id": "ND1A-I001", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-023", "text": "城市高楼密集环境", "typ": "Capability", "base": ["城市高楼密集环境", "Condition"], "order": 182}
+{"item_id": "ND1A-G014", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-049", "text": "冷藏箱插电巡检", "typ": "Capability", "order": 183}
+{"item_id": "ND1A-C026", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-025", "text": "集卡与集装箱", "typ": "Object", "order": 184}
+{"item_id": "ND1A-G012", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-014", "text": "泊位指派", "typ": "Capability", "order": 185}
+{"item_id": "ND1A-I097", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-035", "text": "统一监", "typ": "Object", "base": ["岸桥", "Object"], "order": 186}
+{"item_id": "ND1A-G111", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-034", "text": "堆场龙门吊", "typ": "Platform", "order": 187}
+{"item_id": "ND1A-G046", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "处理时延不超过500毫秒", "typ": "Metric", "order": 188}
+{"item_id": "ND1A-I070", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-027", "text": "于港口集装箱码头", "typ": "Domain", "base": ["港口集装箱码头", "Domain"], "order": 189}
+{"item_id": "ND1A-I051", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-023", "text": "与集装箱", "typ": "Object", "base": ["集装箱", "Object"], "order": 190}
+{"item_id": "ND1A-I106", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-028", "text": "力应满", "typ": "Metric", "base": ["切换时间不超过2秒", "Metric"], "order": 191}
+{"item_id": "ND1A-G016", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-005", "text": "闸口放行复核", "typ": "Capability", "order": 192}
+{"item_id": "ND1A-G059", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-034", "text": "数据更新周期不超过10秒", "typ": "Metric", "order": 193}
+{"item_id": "ND1A-I083", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-024", "text": "主要面向", "typ": "Capability", "base": ["泊位指派", "Capability"], "order": 194}
+{"item_id": "ND1A-I119", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-022", "text": "在线", "typ": "Capability", "base": ["堆场箱位划定", "Capability"], "order": 195}
+{"item_id": "ND1A-I039", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-018", "text": "冷藏箱插电巡检", "typ": "Platform", "base": ["冷藏箱插电巡检", "Capability"], "order": 196}
+{"item_id": "ND1A-I076", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-039", "text": "持泊位", "typ": "Object", "base": ["泊位", "Object"], "order": 197}
+{"item_id": "ND1A-I014", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-023", "text": "准确率不低于90%", "typ": "Object", "base": ["准确率不低于90%", "Metric"], "order": 198}
+{"item_id": "ND1A-G106", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-021", "text": "岸桥", "typ": "Object", "order": 199}
+{"item_id": "ND1A-I058", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-034", "text": "的数据更新周期不超过10秒", "typ": "Metric", "base": ["数据更新周期不超过10秒", "Metric"], "order": 200}
+{"item_id": "ND1A-C042", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-049", "text": "港口集装箱码头业务", "typ": "Domain", "order": 201}
+{"item_id": "ND1A-I071", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-049", "text": "现堆场箱位划定", "typ": "Capability", "base": ["堆场箱位划定", "Capability"], "order": 202}
+{"item_id": "ND1A-G034", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-038", "text": "高并发峰值环境", "typ": "Condition", "order": 203}
+{"item_id": "ND1A-G008", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-049", "text": "堆场箱位划定", "typ": "Capability", "order": 204}
+{"item_id": "ND1A-I002", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-013", "text": "港口集装箱码头", "typ": "Metric", "base": ["港口集装箱码头", "Domain"], "order": 205}
+{"item_id": "ND1A-I095", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-043", "text": "同时系统应", "typ": "Condition", "base": ["城市高楼密集环境", "Condition"], "order": 206}
+{"item_id": "ND1A-G052", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-022", "text": "数据更新周期不超过5秒", "typ": "Metric", "order": 207}
+{"item_id": "ND1A-I101", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-016", "text": "本系", "typ": "Object", "base": ["集装箱", "Object"], "order": 208}
+{"item_id": "ND1A-I054", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-003", "text": "舱单比对能", "typ": "Capability", "base": ["舱单比对", "Capability"], "order": 209}
+{"item_id": "ND1A-G003", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-020", "text": "集卡拖运排队", "typ": "Capability", "order": 210}
+{"item_id": "ND1A-I094", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-006", "text": "系统应提供", "typ": "Object", "base": ["舱单", "Object"], "order": 211}
+{"item_id": "ND1A-C004", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-047", "text": "港口集装箱码头业务", "typ": "Domain", "order": 212}
+{"item_id": "ND1A-G053", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-016", "text": "切换时间不超过3秒", "typ": "Metric", "order": 213}
+{"item_id": "ND1A-I028", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-035", "text": "岸电接驳桩", "typ": "Capability", "base": ["岸电接驳桩", "Platform"], "order": 214}
+{"item_id": "ND1A-G029", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "城市高楼密集环境", "typ": "Condition", "order": 215}
+{"item_id": "ND1A-C041", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-041", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 216}
+{"item_id": "ND1A-I100", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-005", "text": "同一数据", "typ": "Capability", "base": ["闸口放行复核", "Capability"], "order": 217}
+{"item_id": "ND1A-I065", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-050", "text": "泊位及", "typ": "Object", "base": ["泊位", "Object"], "order": 218}
+{"item_id": "ND1A-C015", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-025", "text": "泊位与集装箱", "typ": "Object", "order": 219}
+{"item_id": "ND1A-C047", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-050", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 220}
+{"item_id": "ND1A-I093", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-006", "text": "统协同运行", "typ": "Object", "base": ["岸桥", "Object"], "order": 221}
+{"item_id": "ND1A-C012", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-020", "text": "偏远地区环境条件", "typ": "Condition", "order": 222}
+{"item_id": "ND1A-G054", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-043", "text": "处理容量不低于500条/秒", "typ": "Metric", "order": 223}
+{"item_id": "ND1A-G112", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-014", "text": "堆场龙门吊", "typ": "Platform", "order": 224}
+{"item_id": "ND1A-I113", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-049", "text": "进行统", "typ": "Capability", "base": ["冷藏箱插电巡检", "Capability"], "order": 225}
+{"item_id": "ND1A-I078", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-015", "text": "对集装箱", "typ": "Object", "base": ["集装箱", "Object"], "order": 226}
+{"item_id": "ND1A-I099", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-046", "text": "对前述能", "typ": "Object", "base": ["舱单", "Object"], "order": 227}
+{"item_id": "ND1A-I047", "arm": "inj", "defect": "D2", "rule": "truncate_right", "qid": "ND1-港口集装箱码头-040", "text": "定位误差不超过10", "typ": "Metric", "base": ["定位误差不超过10米", "Metric"], "order": 228}
+{"item_id": "ND1A-C048", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-043", "text": "关联数据", "typ": "Object", "order": 229}
+{"item_id": "ND1A-I069", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-044", "text": "现堆场箱位划定", "typ": "Capability", "base": ["堆场箱位划定", "Capability"], "order": 230}
+{"item_id": "ND1A-I010", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-025", "text": "集卡", "typ": "Capability", "base": ["集卡", "Object"], "order": 231}
+{"item_id": "ND1A-I027", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-035", "text": "集卡拖运排队", "typ": "Condition", "base": ["集卡拖运排队", "Capability"], "order": 232}
+{"item_id": "ND1A-G036", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-005", "text": "无人值守", "typ": "Condition", "order": 233}
+{"item_id": "ND1A-G101", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-028", "text": "泊位", "typ": "Object", "order": 234}
+{"item_id": "ND1A-G078", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-047", "text": "舱单", "typ": "Object", "order": 235}
+{"item_id": "ND1A-I011", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-008", "text": "岸电接驳桩", "typ": "Capability", "base": ["岸电接驳桩", "Platform"], "order": 236}
+{"item_id": "ND1A-G076", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "准确率不低于98%", "typ": "Metric", "order": 237}
+{"item_id": "ND1A-C003", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-010", "text": "系统应具备冷藏箱插电巡检", "typ": "Capability", "order": 238}
+{"item_id": "ND1A-I073", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-015", "text": "岸电接驳桩完", "typ": "Platform", "base": ["岸电接驳桩", "Platform"], "order": 239}
+{"item_id": "ND1A-G031", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-043", "text": "城市高楼密集环境", "typ": "Condition", "order": 240}
+{"item_id": "ND1A-I055", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-016", "text": "对集卡", "typ": "Object", "base": ["集卡", "Object"], "order": 241}
+{"item_id": "ND1A-C002", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-042", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 242}
+{"item_id": "ND1A-G020", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-044", "text": "堆场箱位划定", "typ": "Capability", "order": 243}
+{"item_id": "ND1A-C006", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-037", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 244}
+{"item_id": "ND1A-I043", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-037", "text": "现集卡拖运排队", "typ": "Capability", "base": ["集卡拖运排队", "Capability"], "order": 245}
+{"item_id": "ND1A-G094", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-037", "text": "集卡", "typ": "Object", "order": 246}
+{"item_id": "ND1A-G075", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-012", "text": "支持不少于100个并发处理", "typ": "Metric", "order": 247}
+{"item_id": "ND1A-C051", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-011", "text": "港口集装箱码头业务", "typ": "Domain", "order": 248}
+{"item_id": "ND1A-G067", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-019", "text": "数据更新周期不超过1秒", "typ": "Metric", "order": 249}
+{"item_id": "ND1A-C019", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-019", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 250}
+{"item_id": "ND1A-C028", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-020", "text": "港口集装箱码头业务", "typ": "Domain", "order": 251}
+{"item_id": "ND1A-I081", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-020", "text": "该能", "typ": "Metric", "base": ["切换时间不超过5秒", "Metric"], "order": 252}
+{"item_id": "ND1A-I120", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-014", "text": "程保持在", "typ": "Domain", "base": ["港口集装箱码头", "Domain"], "order": 253}
+{"item_id": "ND1A-G037", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-020", "text": "传感器故障", "typ": "Condition", "order": 254}
+{"item_id": "ND1A-G002", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-024", "text": "泊位指派", "typ": "Capability", "order": 255}
+{"item_id": "ND1A-G022", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-023", "text": "堆场箱位划定", "typ": "Capability", "order": 256}
+{"item_id": "ND1A-G098", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-046", "text": "舱单", "typ": "Object", "order": 257}
+{"item_id": "ND1A-G109", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-008", "text": "岸电接驳桩", "typ": "Platform", "order": 258}
+{"item_id": "ND1A-G049", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-001", "text": "数据更新周期不超过5秒", "typ": "Metric", "order": 259}
+{"item_id": "ND1A-C035", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-042", "text": "准确率", "typ": "Metric", "order": 260}
+{"item_id": "ND1A-G047", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-037", "text": "处理时延不超过300毫秒", "typ": "Metric", "order": 261}
+{"item_id": "ND1A-G097", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-036", "text": "岸桥", "typ": "Object", "order": 262}
+{"item_id": "ND1A-C053", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-046", "text": "港口集装箱码头业务场景", "typ": "Domain", "order": 263}
+{"item_id": "ND1A-I085", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-039", "text": "力应完成降", "typ": "Platform", "base": ["堆场龙门吊", "Platform"], "order": 264}
+{"item_id": "ND1A-G095", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-039", "text": "集装箱", "typ": "Object", "order": 265}
+{"item_id": "ND1A-G080", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-048", "text": "岸桥", "typ": "Object", "order": 266}
+{"item_id": "ND1A-G090", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-041", "text": "舱单", "typ": "Object", "order": 267}
+{"item_id": "ND1A-I116", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-001", "text": "应对", "typ": "Capability", "base": ["冷藏箱插电巡检", "Capability"], "order": 268}
+{"item_id": "ND1A-I056", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-050", "text": "港口集装箱码头业", "typ": "Domain", "base": ["港口集装箱码头", "Domain"], "order": 269}
+{"item_id": "ND1A-I018", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-008", "text": "岸桥装卸派发", "typ": "Object", "base": ["岸桥装卸派发", "Capability"], "order": 270}
+{"item_id": "ND1A-G108", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-006", "text": "舱单", "typ": "Object", "order": 271}
+{"item_id": "ND1A-G060", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-010", "text": "定位误差不超过50米", "typ": "Metric", "order": 272}
+{"item_id": "ND1A-I025", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-001", "text": "定位误差不超过5米", "typ": "Condition", "base": ["定位误差不超过5米", "Metric"], "order": 273}
+{"item_id": "ND1A-I067", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-008", "text": "于港口集装箱码头", "typ": "Domain", "base": ["港口集装箱码头", "Domain"], "order": 274}
+{"item_id": "ND1A-G004", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-035", "text": "集卡拖运排队", "typ": "Capability", "order": 275}
+{"item_id": "ND1A-I061", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-048", "text": "闸口放行复核能", "typ": "Capability", "base": ["闸口放行复核", "Capability"], "order": 276}
+{"item_id": "ND1A-G104", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-029", "text": "集装箱", "typ": "Object", "order": 277}
+{"item_id": "ND1A-G006", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-037", "text": "集卡拖运排队", "typ": "Capability", "order": 278}
+{"item_id": "ND1A-G102", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-043", "text": "泊位", "typ": "Object", "order": 279}
+{"item_id": "ND1A-I102", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-001", "text": "统应对上", "typ": "Metric", "base": ["数据更新周期不超过5秒", "Metric"], "order": 280}
+{"item_id": "ND1A-I037", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-043", "text": "泊位", "typ": "Capability", "base": ["泊位", "Object"], "order": 281}
+{"item_id": "ND1A-I108", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-021", "text": "纳入同一数", "typ": "Object", "base": ["岸桥", "Object"], "order": 282}
+{"item_id": "ND1A-I044", "arm": "inj", "defect": "D2", "rule": "extend_right", "qid": "ND1-港口集装箱码头-022", "text": "数据更新周期不超过5秒的", "typ": "Metric", "base": ["数据更新周期不超过5秒", "Metric"], "order": 283}
+{"item_id": "ND1A-C017", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-006", "text": "港口集装箱码头业务", "typ": "Domain", "order": 284}
+{"item_id": "ND1A-I040", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-029", "text": "集装箱", "typ": "Metric", "base": ["集装箱", "Object"], "order": 285}
+{"item_id": "ND1A-G073", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-045", "text": "数据更新周期不超过1秒", "typ": "Metric", "order": 286}
+{"item_id": "ND1A-I021", "arm": "inj", "defect": "D1", "rule": "type_swap", "qid": "ND1-港口集装箱码头-005", "text": "数据更新周期不超过5秒", "typ": "Object", "base": ["数据更新周期不超过5秒", "Metric"], "order": 287}
+{"item_id": "ND1A-I046", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-001", "text": "备舱单比对", "typ": "Capability", "base": ["舱单比对", "Capability"], "order": 288}
+{"item_id": "ND1A-I114", "arm": "inj", "defect": "D3", "rule": "spurious_span", "qid": "ND1-港口集装箱码头-007", "text": "项能力的", "typ": "Platform", "base": ["码头前沿哨亭", "Platform"], "order": 289}
+{"item_id": "ND1A-C010", "arm": "ctrl", "defect": null, "rule": "consensus_nongold", "qid": "ND1-港口集装箱码头-045", "text": "港口集装箱码头业务", "typ": "Domain", "order": 290}
+{"item_id": "ND1A-I045", "arm": "inj", "defect": "D2", "rule": "extend_left", "qid": "ND1-港口集装箱码头-019", "text": "足数据更新周期不超过1秒", "typ": "Metric", "base": ["数据更新周期不超过1秒", "Metric"], "order": 291}
+{"item_id": "ND1A-G040", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-050", "text": "港口集装箱码头", "typ": "Domain", "order": 292}
+{"item_id": "ND1A-G066", "arm": "gold", "defect": null, "rule": "intact", "qid": "ND1-港口集装箱码头-005", "text": "支持不少于200个并发处理", "typ": "Metric", "order": 293}

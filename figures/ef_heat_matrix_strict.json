@@ -1,0 +1,47 @@
+{
+ "note": "Detector matrix of the heat map (best-F1 operating points) on the strict-match wrongness rule: an extracted occurrence is incorrect iff its (normalised text, type) is not a gold item of its document. Supersedes CIV_DET_MATRIX.json (legacy alignment labels; 195 shared occurrences of which 14 are alignment artefacts). Source: <scratch>/R8-010/detector_181.json (recompute_181.py, 2026-12-05). Operating points frozen as originally selected.",
+ "matrix": {
+  "MV": {
+   "P": 0.6602,
+   "R": 0.8402,
+   "F1": 0.7394,
+   "shared": 0.0,
+   "idio": 1.0
+  },
+  "DS": {
+   "P": 0.8692,
+   "R": 0.7626,
+   "F1": 0.8124,
+   "shared": 0.0994,
+   "idio": 0.8887
+  },
+  "GLAD": {
+   "P": 0.8167,
+   "R": 0.692,
+   "F1": 0.7492,
+   "shared": 0.0,
+   "idio": 0.8235
+  },
+  "CL": {
+   "P": 0.7788,
+   "R": 0.7149,
+   "F1": 0.7455,
+   "shared": 0.2652,
+   "idio": 0.8004
+  },
+  "SC": {
+   "P": 0.5108,
+   "R": 0.4784,
+   "F1": 0.4941,
+   "shared": 0.3481,
+   "idio": 0.5032
+  },
+  "JUDGE": {
+   "P": 0.91,
+   "R": 0.4996,
+   "F1": 0.645,
+   "shared": 0.1105,
+   "idio": 0.5735
+  }
+ }
+}

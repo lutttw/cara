@@ -1,0 +1,1659 @@
+{
+ "record": "DETECTOR_STRICT_RECOMPUTE.json",
+ "role": "consolidated release record for every detector reading the article and its supplement print (Fig. 2 detection panels, Table S11, Table S12 with caption and notes, Table S37, and the Section-5.1 sentences); assembled from the stored recomputation artifacts and the figure snapshots",
+ "basis": {
+  "wrongness_rule": "an extracted occurrence is incorrect iff its (normalised text, type) is not a gold item of its document (per-document gold deduplicated); a shared error is an occurrence extracted by at least three of the four annotators; occurrence = one annotator’s deduplicated extraction on one document (per_doc_counts convention)",
+  "date_of_recomputation": "2026-12-05 (R8-010 recompute_181.py 17:00:38, recompute_strata.py 16:21:10, conf_181.py); record assembled 2026-12-06",
+  "operating_points": "frozen exactly as originally selected on the pre-erratum alignment-label basis; detector flags are gold-blind and identical under both rules, only the truth classification moved",
+  "erratum": "the pre-erratum prints (1147 incorrect and 195 shared occurrences on the selection set; 44/23 in the 3/4-vote strata) counted gold items the one-to-one alignment had labelled incorrect; the release copies of CIV_DET_MATRIX.json, CIV_DETECT_EXTRA.json and the selection/pool blocks of P19_JUDGE_EVAL.json still hold that superseded basis and carry an in-place superseded_by/basis label pointing here"
+ },
+ "operands": {
+  "heldout": {
+   "extracted": 3141,
+   "incorrect": 1133,
+   "shared": 181,
+   "idiosyncratic": 952,
+   "omitted_gold": 537,
+   "n_docs": 50,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.heldout.truth.strict"
+  },
+  "pool": {
+   "extracted": 12348,
+   "incorrect": 4247,
+   "shared": 576,
+   "idiosyncratic": 3671,
+   "omitted_gold": 2259,
+   "n_docs": 180,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.pool.truth.strict"
+  }
+ },
+ "table_s12_rows": [
+  {
+   "row": "Majority-vote posterior",
+   "detector": "MV",
+   "reads": "votes",
+   "tau": 0.55,
+   "tau_printed": 0.55,
+   "precision": 0.6602,
+   "recall": 0.8402,
+   "f1": 0.7394,
+   "shared_recall": 0.0,
+   "shared_recall_ci_95": [
+    0.0,
+    0.0
+   ],
+   "source": "batches.heldout.detectors.MV.points.best.strict (tau = CIV_PR_CURVES best.tau, frozen)"
+  },
+  {
+   "row": "Dawid--Skene posterior",
+   "detector": "DS",
+   "reads": "votes",
+   "tau": 0.05,
+   "tau_printed": 0.05,
+   "precision": 0.8692,
+   "recall": 0.7626,
+   "f1": 0.8124,
+   "shared_recall": 0.0994,
+   "shared_recall_ci_95": [
+    0.0,
+    0.2239
+   ],
+   "source": "batches.heldout.detectors.DS.points.best.strict"
+  },
+  {
+   "row": "GLAD posterior",
+   "detector": "GLAD",
+   "reads": "votes",
+   "tau": 0.5,
+   "tau_printed": 0.5,
+   "precision": 0.8167,
+   "recall": 0.692,
+   "f1": 0.7492,
+   "shared_recall": 0.0,
+   "shared_recall_ci_95": [
+    0.0,
+    0.0
+   ],
+   "source": "batches.heldout.detectors.GLAD.points.best.strict"
+  },
+  {
+   "row": "Confident learning",
+   "detector": "CL",
+   "reads": "annotator outputs",
+   "tau": 0.5,
+   "tau_printed": 0.5,
+   "precision": 0.7788,
+   "recall": 0.7149,
+   "f1": 0.7455,
+   "shared_recall": 0.2652,
+   "shared_recall_ci_95": [
+    0.1286,
+    0.3913
+   ],
+   "source": "batches.heldout.detectors.CL.points.best.strict",
+   "notes": "environment note: confident-learning out-of-fold probabilities are scikit-learn-version sensitive; see environment_note"
+  },
+  {
+   "row": "under a precision floor of 0.6",
+   "detector": "CL floor 0.6",
+   "reads": "annotator outputs",
+   "tau": 0.6,
+   "tau_printed": 0.6,
+   "precision": 0.6297,
+   "recall": 0.8376,
+   "f1": 0.7189,
+   "shared_recall": 0.4144,
+   "shared_recall_ci_95": [
+    0.2532,
+    0.5593
+   ],
+   "source": "batches.heldout.detectors.CL.points.floor06.strict (tau = frozen precision-floor 0.6 point)",
+   "notes": "environment note: see environment_note"
+  },
+  {
+   "row": "Self-consistency (three samples)",
+   "detector": "SC",
+   "reads": "repeated samples",
+   "tau": null,
+   "tau_printed": "---",
+   "precision": 0.5108,
+   "recall": 0.4784,
+   "f1": 0.4941,
+   "shared_recall": 0.3481,
+   "shared_recall_ci_95": null,
+   "source": "batches.heldout.detectors.SC.points.detector.strict (3-sample disagreement, civ_heldout_d0_sc.jsonl)"
+  },
+  {
+   "row": "Verbalised confidence",
+   "detector": "VC",
+   "reads": "the model's own score",
+   "tau": 90,
+   "tau_printed": 90,
+   "precision": 0.4231,
+   "recall": 0.1553,
+   "f1": 0.2272,
+   "shared_recall": 0.0552,
+   "shared_recall_ci_95": null,
+   "source": "conf_detector_181.json strict (verbalised confidence, flags = self-assessed score < 90 on civ_heldout_d0_conf.jsonl; tau = recorded best-F1 point of CIV_R4_ARMS.json conf_d0, authors’ record)"
+  },
+  {
+   "row": "LLM judge, guideline only",
+   "detector": "JUDGE",
+   "reads": "prose guideline",
+   "tau": null,
+   "tau_printed": "---",
+   "precision": 0.91,
+   "recall": 0.4996,
+   "f1": 0.645,
+   "shared_recall": 0.1105,
+   "shared_recall_ci_95": null,
+   "source": "batches.heldout.detectors.JUDGE.points.detector.strict (DeepSeek judge, flags from civ_judge_d0_ds.jsonl)",
+   "notes": "shared recall: exact value 20/181 = 0.1105 (4 decimals); Table S12 prints 0.111, the half-up rounding of the stored 4-decimal value"
+  },
+  {
+   "row": "LLM judge with gold demonstrations",
+   "detector": "P19J",
+   "reads": "guideline and demonstrations",
+   "tau": 60,
+   "tau_printed": 60,
+   "precision": 0.791,
+   "recall": 0.8888,
+   "f1": 0.8371,
+   "shared_recall": 0.6354,
+   "shared_recall_ci_95": null,
+   "source": "batches.heldout.detectors.P19J.points.at_P06.strict (GLM-4.6 judge with the two gold demonstrations, decisions P19_JUDGE_DETECTOR.jsonl selection records; tau = frozen precision-floor point)"
+  },
+  {
+   "row": "Gold-supervised classifier (not label-free)",
+   "detector": "GL",
+   "reads": "constructive gold",
+   "tau": 0.65,
+   "tau_printed": 0.65,
+   "precision": 0.991,
+   "recall": 0.9753,
+   "f1": 0.9831,
+   "shared_recall": 1.0,
+   "shared_recall_ci_95": [
+    1.0,
+    1.0
+   ],
+   "source": "batches.heldout.detectors.GL.points.best.strict (gold-supervised classifier, tau frozen)"
+  },
+  {
+   "row": "Reconciliation on the references (oracle)",
+   "detector": "oracle",
+   "reads": "gold of the references",
+   "tau": null,
+   "tau_printed": "---",
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "shared_recall": 1.0,
+   "shared_recall_ci_95": null,
+   "source": "by construction: the reconciliation reads every deviation on the reference documents, so its shared recall is 1.000 on the references"
+  }
+ ],
+ "table_s11": {
+  "strata": [
+   {
+    "stratum": "1 vote",
+    "votes": 1,
+    "items": 738,
+    "wrong": 666,
+    "spurious": 253,
+    "boundary": 413,
+    "wrong_rate": 0.9024
+   },
+   {
+    "stratum": "2 votes",
+    "votes": 2,
+    "items": 352,
+    "wrong": 143,
+    "spurious": 36,
+    "boundary": 107,
+    "wrong_rate": 0.4062
+   },
+   {
+    "stratum": "3 votes",
+    "votes": 3,
+    "items": 277,
+    "wrong": 43,
+    "spurious": 7,
+    "boundary": 36,
+    "wrong_rate": 0.1552
+   },
+   {
+    "stratum": "4 votes",
+    "votes": 4,
+    "items": 217,
+    "wrong": 13,
+    "spurious": 1,
+    "boundary": 12,
+    "wrong_rate": 0.0599
+   },
+   {
+    "stratum": "All extracted",
+    "votes": null,
+    "items": 1584,
+    "wrong": 865,
+    "spurious": 297,
+    "boundary": 568,
+    "wrong_rate": 0.5461
+   }
+  ],
+  "source": {
+   "items_and_wrong": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): strata_recall.json universe.items_by_votes + STRICT.wrong_by_votes (universe 1584 distinct pairs reproduces CIV_DETECT_EXTRA.json items)",
+   "spurious_boundary": "authors' workspace artifact r8010_table_out.json recomputed[k].B_affix (spurious = wrong with no containment relation to a same-type gold item after affix stripping; boundary = the remaining wrong items), same wrongness rule"
+  }
+ },
+ "stratum_recall_fig2": {
+  "MV": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "DS": {
+   "1": 1.0,
+   "2": 0.6294,
+   "3": 0.1395,
+   "4": 0.0
+  },
+  "GLAD": {
+   "1": 1.0,
+   "2": 0.4126,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "CL": {
+   "1": 0.8498,
+   "2": 0.6853,
+   "3": 0.3721,
+   "4": 0.0
+  },
+  "denominators_wrong_by_votes": {
+   "1": 666,
+   "2": 143,
+   "3": 43,
+   "4": 13
+  },
+  "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): strata_recall.json STRICT.stratum_recall (numerators/denominators stored per cell)",
+  "figure_snapshot": "figure snapshot shipped in this release under figures/ef_heat_strata_strict.json (reviewer-checked cell by cell against the printed panels)",
+  "note": "denominators under the strict rule are 666/143/43/13; the superseded legacy cells (44 in the 3-vote and 23 in the 4-vote stratum) counted gold items a greedy alignment mislabels"
+ },
+ "table_s37_judge_rows": [
+  {
+   "row": "Selection set, best F1",
+   "n_docs": 50,
+   "wrong_items": 1133,
+   "shared": 181,
+   "idiosyncratic": 952,
+   "tau": 75,
+   "precision": 0.8228,
+   "recall": 0.8729,
+   "f1": 0.8471,
+   "shared_recall": 0.5801,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.heldout.detectors.P19J.points.best_F1.strict (decisions: P19_JUDGE_DETECTOR.jsonl selection records, released under outputs/CONCORD/)"
+  },
+  {
+   "row": "Selection set, precision floor 0.6",
+   "n_docs": 50,
+   "wrong_items": 1133,
+   "shared": 181,
+   "idiosyncratic": 952,
+   "tau": 60,
+   "precision": 0.791,
+   "recall": 0.8888,
+   "f1": 0.8371,
+   "shared_recall": 0.6354,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.heldout.detectors.P19J.points.at_P06.strict"
+  },
+  {
+   "row": "Replication pool, best F1",
+   "n_docs": 180,
+   "wrong_items": 4247,
+   "shared": 576,
+   "idiosyncratic": 3671,
+   "tau": 85,
+   "precision": 0.8763,
+   "recall": 0.8505,
+   "f1": 0.8632,
+   "shared_recall": 0.4896,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.pool.detectors.P19J.points.best_F1.strict (decisions: P19_JUDGE_DETECTOR.jsonl pool records, released)"
+  },
+  {
+   "row": "Replication pool, precision floor 0.6",
+   "n_docs": 180,
+   "wrong_items": 4247,
+   "shared": 576,
+   "idiosyncratic": 3671,
+   "tau": 1,
+   "precision": 0.7936,
+   "recall": 0.9091,
+   "f1": 0.8475,
+   "shared_recall": 0.6354,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.pool.detectors.P19J.points.at_P06.strict"
+  },
+  {
+   "row": "HacRED, real documents (best F1 = precision floor 0.6)",
+   "n_docs": 40,
+   "wrong_items": 830,
+   "shared": 134,
+   "idiosyncratic": 696,
+   "tau": 55,
+   "precision": 0.6724351050679852,
+   "recall": 0.655421686746988,
+   "f1": 0.6638194020744356,
+   "shared_recall": 0.27611940298507465,
+   "source": "runs/CONCORD/P19_JUDGE_EVAL.json hacred block (released record; scored against the HacRED gold itself, so the CONCORD wrongness erratum does not touch it); per-candidate HacRED judge decisions are not part of the release",
+   "exact_values": {
+    "precision": 0.6724351050679852,
+    "recall": 0.655421686746988,
+    "f1": 0.6638194020744356,
+    "shared_recall": 0.27611940298507465
+   }
+  }
+ ],
+ "section_5_1_readings": [
+  {
+   "reading": "MV above the vote-share ceiling (tau = 0.80) flags 95% of the wrong extractions at a precision of 0.48",
+   "tau": 0.8,
+   "recall": 0.9541,
+   "precision": 0.4756,
+   "source": "R8-010 recomputation artifacts (authors’ workspace; recompute_181.py / recompute_strata.py / conf_181.py, 2026-12-05): detector_181.json batches.heldout.detectors.MV.curve strict point at tau 0.8"
+  },
+  {
+   "reading": "confident learning reaches 0.265 at its best-F1 point",
+   "value": 0.2652,
+   "source": "batches.heldout.detectors.CL.points.best.strict",
+   "environment_note": "see environment_note (scikit-learn-version sensitive)"
+  },
+  {
+   "reading": "and 0.414 under a precision floor of 0.6",
+   "value": 0.4144,
+   "source": "batches.heldout.detectors.CL.points.floor06.strict (tau = frozen precision-floor 0.6 point)",
+   "environment_note": "see environment_note"
+  },
+  {
+   "reading": "self-consistency reaches about a third of the shared stratum",
+   "value": 0.3481,
+   "source": "batches.heldout.detectors.SC.points.detector.strict (3-sample disagreement, civ_heldout_d0_sc.jsonl)"
+  },
+  {
+   "reading": "a judge reading the guideline alone reaches about a tenth",
+   "value": 0.1105,
+   "source": "batches.heldout.detectors.JUDGE.points.detector.strict (DeepSeek judge, flags from civ_judge_d0_ds.jsonl)",
+   "note": "exact value 20/181 = 0.1105; printed 0.111 is the half-up rounding of the stored 4-decimal value"
+  },
+  {
+   "reading": "no label-free detector recalls more than 41% of the shared stratum",
+   "value": 0.4144,
+   "source": "maximum over the label-free rows of Table S12 = confident learning at the precision floor (batches.heldout.detectors.CL.points.floor06.strict (tau = frozen precision-floor 0.6 point))",
+   "environment_note": "see environment_note"
+  },
+  {
+   "reading": "90% of the pairs extracted by a single annotator are wrong (666/738)",
+   "value": 0.9024,
+   "source": "Table S11 sources (strata_recall.json + r8010_table_out.json)"
+  },
+  {
+   "reading": "only 6% of those extracted by all four are wrong (13/217)",
+   "value": 0.0599,
+   "source": "Table S11 sources"
+  },
+  {
+   "reading": "the unanimous stratum contains 13 wrong items out of 217",
+   "wrong": 13,
+   "items": 217,
+   "source": "Table S11 sources"
+  },
+  {
+   "reading": "none of the unanimous (4-vote) wrong items is flagged by the posterior/vote-based detectors",
+   "values": 0.0,
+   "source": "stratum_recall_fig2 (all four detectors read 0.0 in the 4-vote stratum)"
+  },
+  {
+   "reading": "handing the constructive-gold demonstrations to a frontier judge lifts the shared recall to 0.635 at a precision of 0.791",
+   "value": 0.6354,
+   "precision": 0.791,
+   "source": "batches.heldout.detectors.P19J.points.at_P06.strict (GLM-4.6 judge with the two gold demonstrations, decisions P19_JUDGE_DETECTOR.jsonl selection records; tau = frozen precision-floor point)"
+  },
+  {
+   "reading": "the judge shared-error recall falls from 0.635 on the generator’s home distribution to 0.276 on HacRED",
+   "value": 0.27611940298507465,
+   "source": "runs/CONCORD/P19_JUDGE_EVAL.json hacred block (released record; scored against the HacRED gold itself, so the CONCORD wrongness erratum does not touch it); per-candidate HacRED judge decisions are not part of the release"
+  }
+ ],
+ "equality_checks_with_frozen_tex": [
+  {
+   "cell": "S12 \"Majority-vote posterior\": tau",
+   "printed": "0.55",
+   "record_value": 0.55,
+   "record_path": "table_s12_rows[0].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Majority-vote posterior\": Precision",
+   "printed": "0.660",
+   "record_value": 0.6602,
+   "record_path": "table_s12_rows[0].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Majority-vote posterior\": Recall",
+   "printed": "0.840",
+   "record_value": 0.8402,
+   "record_path": "table_s12_rows[0].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Majority-vote posterior\": F1",
+   "printed": "0.739",
+   "record_value": 0.7394,
+   "record_path": "table_s12_rows[0].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Majority-vote posterior\": Shared recall",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[0].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Majority-vote posterior\": Shared recall CI lo",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[0].shared_recall_ci_95[0]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Majority-vote posterior\": Shared recall CI hi",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[0].shared_recall_ci_95[1]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": tau",
+   "printed": "0.05",
+   "record_value": 0.05,
+   "record_path": "table_s12_rows[1].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": Precision",
+   "printed": "0.869",
+   "record_value": 0.8692,
+   "record_path": "table_s12_rows[1].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": Recall",
+   "printed": "0.763",
+   "record_value": 0.7626,
+   "record_path": "table_s12_rows[1].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": F1",
+   "printed": "0.812",
+   "record_value": 0.8124,
+   "record_path": "table_s12_rows[1].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": Shared recall",
+   "printed": "0.099",
+   "record_value": 0.0994,
+   "record_path": "table_s12_rows[1].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": Shared recall CI lo",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[1].shared_recall_ci_95[0]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Dawid--Skene posterior\": Shared recall CI hi",
+   "printed": "0.224",
+   "record_value": 0.2239,
+   "record_path": "table_s12_rows[1].shared_recall_ci_95[1]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": tau",
+   "printed": "0.50",
+   "record_value": 0.5,
+   "record_path": "table_s12_rows[2].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": Precision",
+   "printed": "0.817",
+   "record_value": 0.8167,
+   "record_path": "table_s12_rows[2].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": Recall",
+   "printed": "0.692",
+   "record_value": 0.692,
+   "record_path": "table_s12_rows[2].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": F1",
+   "printed": "0.749",
+   "record_value": 0.7492,
+   "record_path": "table_s12_rows[2].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": Shared recall",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[2].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": Shared recall CI lo",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[2].shared_recall_ci_95[0]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"GLAD posterior\": Shared recall CI hi",
+   "printed": "0.000",
+   "record_value": 0.0,
+   "record_path": "table_s12_rows[2].shared_recall_ci_95[1]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": tau",
+   "printed": "0.50",
+   "record_value": 0.5,
+   "record_path": "table_s12_rows[3].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": Precision",
+   "printed": "0.779",
+   "record_value": 0.7788,
+   "record_path": "table_s12_rows[3].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": Recall",
+   "printed": "0.715",
+   "record_value": 0.7149,
+   "record_path": "table_s12_rows[3].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": F1",
+   "printed": "0.746",
+   "record_value": 0.7455,
+   "record_path": "table_s12_rows[3].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": Shared recall",
+   "printed": "0.265",
+   "record_value": 0.2652,
+   "record_path": "table_s12_rows[3].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": Shared recall CI lo",
+   "printed": "0.129",
+   "record_value": 0.1286,
+   "record_path": "table_s12_rows[3].shared_recall_ci_95[0]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Confident learning\": Shared recall CI hi",
+   "printed": "0.391",
+   "record_value": 0.3913,
+   "record_path": "table_s12_rows[3].shared_recall_ci_95[1]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": tau",
+   "printed": "0.60",
+   "record_value": 0.6,
+   "record_path": "table_s12_rows[4].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": Precision",
+   "printed": "0.630",
+   "record_value": 0.6297,
+   "record_path": "table_s12_rows[4].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": Recall",
+   "printed": "0.838",
+   "record_value": 0.8376,
+   "record_path": "table_s12_rows[4].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": F1",
+   "printed": "0.719",
+   "record_value": 0.7189,
+   "record_path": "table_s12_rows[4].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": Shared recall",
+   "printed": "0.414",
+   "record_value": 0.4144,
+   "record_path": "table_s12_rows[4].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": Shared recall CI lo",
+   "printed": "0.253",
+   "record_value": 0.2532,
+   "record_path": "table_s12_rows[4].shared_recall_ci_95[0]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"\\quad under a precision floor of 0.6\": Shared recall CI hi",
+   "printed": "0.559",
+   "record_value": 0.5593,
+   "record_path": "table_s12_rows[4].shared_recall_ci_95[1]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Self-consistency (three samples)\": Precision",
+   "printed": "0.511",
+   "record_value": 0.5108,
+   "record_path": "table_s12_rows[5].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Self-consistency (three samples)\": Recall",
+   "printed": "0.478",
+   "record_value": 0.4784,
+   "record_path": "table_s12_rows[5].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Self-consistency (three samples)\": F1",
+   "printed": "0.494",
+   "record_value": 0.4941,
+   "record_path": "table_s12_rows[5].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Self-consistency (three samples)\": Shared recall",
+   "printed": "0.348",
+   "record_value": 0.3481,
+   "record_path": "table_s12_rows[5].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Verbalised confidence\": tau",
+   "printed": "90",
+   "record_value": 90,
+   "record_path": "table_s12_rows[6].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Verbalised confidence\": Precision",
+   "printed": "0.423",
+   "record_value": 0.4231,
+   "record_path": "table_s12_rows[6].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Verbalised confidence\": Recall",
+   "printed": "0.155",
+   "record_value": 0.1553,
+   "record_path": "table_s12_rows[6].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Verbalised confidence\": F1",
+   "printed": "0.227",
+   "record_value": 0.2272,
+   "record_path": "table_s12_rows[6].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Verbalised confidence\": Shared recall",
+   "printed": "0.055",
+   "record_value": 0.0552,
+   "record_path": "table_s12_rows[6].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge, guideline only\": Precision",
+   "printed": "0.910",
+   "record_value": 0.91,
+   "record_path": "table_s12_rows[7].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge, guideline only\": Recall",
+   "printed": "0.500",
+   "record_value": 0.4996,
+   "record_path": "table_s12_rows[7].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge, guideline only\": F1",
+   "printed": "0.645",
+   "record_value": 0.645,
+   "record_path": "table_s12_rows[7].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge, guideline only\": Shared recall",
+   "printed": "0.111",
+   "record_value": 0.1105,
+   "record_path": "table_s12_rows[7].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge with gold demonstrations\": tau",
+   "printed": "60",
+   "record_value": 60,
+   "record_path": "table_s12_rows[8].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge with gold demonstrations\": Precision",
+   "printed": "0.791",
+   "record_value": 0.791,
+   "record_path": "table_s12_rows[8].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge with gold demonstrations\": Recall",
+   "printed": "0.889",
+   "record_value": 0.8888,
+   "record_path": "table_s12_rows[8].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge with gold demonstrations\": F1",
+   "printed": "0.837",
+   "record_value": 0.8371,
+   "record_path": "table_s12_rows[8].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"LLM judge with gold demonstrations\": Shared recall",
+   "printed": "0.635",
+   "record_value": 0.6354,
+   "record_path": "table_s12_rows[8].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": tau",
+   "printed": "0.65",
+   "record_value": 0.65,
+   "record_path": "table_s12_rows[9].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": Precision",
+   "printed": "0.991",
+   "record_value": 0.991,
+   "record_path": "table_s12_rows[9].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": Recall",
+   "printed": "0.975",
+   "record_value": 0.9753,
+   "record_path": "table_s12_rows[9].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": F1",
+   "printed": "0.983",
+   "record_value": 0.9831,
+   "record_path": "table_s12_rows[9].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": Shared recall",
+   "printed": "1.000",
+   "record_value": 1.0,
+   "record_path": "table_s12_rows[9].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": Shared recall CI lo",
+   "printed": "1.000",
+   "record_value": 1.0,
+   "record_path": "table_s12_rows[9].shared_recall_ci_95[0]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Gold-supervised classifier (not label-free)\": Shared recall CI hi",
+   "printed": "1.000",
+   "record_value": 1.0,
+   "record_path": "table_s12_rows[9].shared_recall_ci_95[1]",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Reconciliation on the references (oracle)\": Precision",
+   "printed": "---",
+   "record_value": null,
+   "record_path": "table_s12_rows[10].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Reconciliation on the references (oracle)\": Recall",
+   "printed": "---",
+   "record_value": null,
+   "record_path": "table_s12_rows[10].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Reconciliation on the references (oracle)\": F1",
+   "printed": "---",
+   "record_value": null,
+   "record_path": "table_s12_rows[10].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 \"Reconciliation on the references (oracle)\": Shared recall",
+   "printed": "1.000",
+   "record_value": 1.0,
+   "record_path": "table_s12_rows[10].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 caption: extracted items",
+   "printed": 3141,
+   "record_value": 3141,
+   "record_path": "operands.heldout.extracted",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 caption: incorrect",
+   "printed": 1133,
+   "record_value": 1133,
+   "record_path": "operands.heldout.incorrect",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 caption: shared errors",
+   "printed": 181,
+   "record_value": 181,
+   "record_path": "operands.heldout.shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S12 caption: idiosyncratic errors",
+   "printed": 952,
+   "record_value": 952,
+   "record_path": "operands.heldout.idiosyncratic",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"1 vote\": Items",
+   "printed": 738,
+   "record_value": 738,
+   "record_path": "table_s11.strata[0].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"1 vote\": Wrong",
+   "printed": 666,
+   "record_value": 666,
+   "record_path": "table_s11.strata[0].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"1 vote\": Spurious",
+   "printed": 253,
+   "record_value": 253,
+   "record_path": "table_s11.strata[0].spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"1 vote\": Boundary",
+   "printed": 413,
+   "record_value": 413,
+   "record_path": "table_s11.strata[0].boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"1 vote\": Wrong rate",
+   "printed": 0.902,
+   "record_value": 0.9024,
+   "record_path": "table_s11.strata[0].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"2 votes\": Items",
+   "printed": 352,
+   "record_value": 352,
+   "record_path": "table_s11.strata[1].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"2 votes\": Wrong",
+   "printed": 143,
+   "record_value": 143,
+   "record_path": "table_s11.strata[1].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"2 votes\": Spurious",
+   "printed": 36,
+   "record_value": 36,
+   "record_path": "table_s11.strata[1].spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"2 votes\": Boundary",
+   "printed": 107,
+   "record_value": 107,
+   "record_path": "table_s11.strata[1].boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"2 votes\": Wrong rate",
+   "printed": 0.406,
+   "record_value": 0.4062,
+   "record_path": "table_s11.strata[1].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"3 votes\": Items",
+   "printed": 277,
+   "record_value": 277,
+   "record_path": "table_s11.strata[2].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"3 votes\": Wrong",
+   "printed": 43,
+   "record_value": 43,
+   "record_path": "table_s11.strata[2].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"3 votes\": Spurious",
+   "printed": 7,
+   "record_value": 7,
+   "record_path": "table_s11.strata[2].spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"3 votes\": Boundary",
+   "printed": 36,
+   "record_value": 36,
+   "record_path": "table_s11.strata[2].boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"3 votes\": Wrong rate",
+   "printed": 0.155,
+   "record_value": 0.1552,
+   "record_path": "table_s11.strata[2].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"4 votes\": Items",
+   "printed": 217,
+   "record_value": 217,
+   "record_path": "table_s11.strata[3].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"4 votes\": Wrong",
+   "printed": 13,
+   "record_value": 13,
+   "record_path": "table_s11.strata[3].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"4 votes\": Spurious",
+   "printed": 1,
+   "record_value": 1,
+   "record_path": "table_s11.strata[3].spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"4 votes\": Boundary",
+   "printed": 12,
+   "record_value": 12,
+   "record_path": "table_s11.strata[3].boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"4 votes\": Wrong rate",
+   "printed": 0.06,
+   "record_value": 0.0599,
+   "record_path": "table_s11.strata[3].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"All extracted\": Items",
+   "printed": 1584,
+   "record_value": 1584,
+   "record_path": "table_s11.strata[4].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"All extracted\": Wrong",
+   "printed": 865,
+   "record_value": 865,
+   "record_path": "table_s11.strata[4].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"All extracted\": Spurious",
+   "printed": 297,
+   "record_value": 297,
+   "record_path": "table_s11.strata[4].spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"All extracted\": Boundary",
+   "printed": 568,
+   "record_value": 568,
+   "record_path": "table_s11.strata[4].boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 \"All extracted\": Wrong rate",
+   "printed": 0.546,
+   "record_value": 0.5461,
+   "record_path": "table_s11.strata[4].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes: extracted items",
+   "printed": 3141,
+   "record_value": 3141,
+   "record_path": "operands.heldout.extracted",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes: incorrect",
+   "printed": 1133,
+   "record_value": 1133,
+   "record_path": "operands.heldout.incorrect",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes: shared",
+   "printed": 181,
+   "record_value": 181,
+   "record_path": "operands.heldout.shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 3-vote wrong",
+   "printed": 44,
+   "record_value": 44,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.3.wrong (superseded basis)",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 4-vote wrong",
+   "printed": 23,
+   "record_value": 23,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.4.wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): unique wrong",
+   "printed": 876,
+   "record_value": 876,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json wrong_unique",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 1-vote spurious",
+   "printed": 291,
+   "record_value": 291,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.1.spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 1-vote boundary",
+   "printed": 375,
+   "record_value": 375,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.1.boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 2-vote spurious",
+   "printed": 41,
+   "record_value": 41,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.2.spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 2-vote boundary",
+   "printed": 102,
+   "record_value": 102,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.2.boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 3-vote spurious",
+   "printed": 8,
+   "record_value": 8,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.3.spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 3-vote boundary",
+   "printed": 36,
+   "record_value": 36,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.3.boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 4-vote spurious",
+   "printed": 3,
+   "record_value": 3,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.4.spurious",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): 4-vote boundary",
+   "printed": 12,
+   "record_value": 12,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json votes.4.boundary",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): per-annotation incorrect",
+   "printed": 1147,
+   "record_value": 1147,
+   "record_path": "legacy record CIV_DETECT_EXTRA.json wrong_per_ann (superseded basis)",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S11 notes (pre-erratum): per-annotation shared",
+   "printed": 195,
+   "record_value": 195,
+   "record_path": "legacy basis (superseded; stated in the erratum note)",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Documents",
+   "printed": 50,
+   "record_value": 50,
+   "record_path": "table_s37_judge_rows[0].n_docs",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Wrong items",
+   "printed": 1133,
+   "record_value": 1133,
+   "record_path": "table_s37_judge_rows[0].wrong_items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Shared",
+   "printed": 181,
+   "record_value": 181,
+   "record_path": "table_s37_judge_rows[0].shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Idiosyncratic",
+   "printed": 952,
+   "record_value": 952,
+   "record_path": "table_s37_judge_rows[0].idiosyncratic",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": tau",
+   "printed": "75",
+   "record_value": 75,
+   "record_path": "table_s37_judge_rows[0].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Precision",
+   "printed": "0.823",
+   "record_value": 0.8228,
+   "record_path": "table_s37_judge_rows[0].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Recall",
+   "printed": "0.873",
+   "record_value": 0.8729,
+   "record_path": "table_s37_judge_rows[0].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": F1",
+   "printed": "0.847",
+   "record_value": 0.8471,
+   "record_path": "table_s37_judge_rows[0].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, best F1\": Shared recall",
+   "printed": "0.580",
+   "record_value": 0.5801,
+   "record_path": "table_s37_judge_rows[0].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Documents",
+   "printed": 50,
+   "record_value": 50,
+   "record_path": "table_s37_judge_rows[1].n_docs",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Wrong items",
+   "printed": 1133,
+   "record_value": 1133,
+   "record_path": "table_s37_judge_rows[1].wrong_items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Shared",
+   "printed": 181,
+   "record_value": 181,
+   "record_path": "table_s37_judge_rows[1].shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Idiosyncratic",
+   "printed": 952,
+   "record_value": 952,
+   "record_path": "table_s37_judge_rows[1].idiosyncratic",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": tau",
+   "printed": "60",
+   "record_value": 60,
+   "record_path": "table_s37_judge_rows[1].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Precision",
+   "printed": "0.791",
+   "record_value": 0.791,
+   "record_path": "table_s37_judge_rows[1].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Recall",
+   "printed": "0.889",
+   "record_value": 0.8888,
+   "record_path": "table_s37_judge_rows[1].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": F1",
+   "printed": "0.837",
+   "record_value": 0.8371,
+   "record_path": "table_s37_judge_rows[1].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Selection set, precision floor 0.6\": Shared recall",
+   "printed": "0.635",
+   "record_value": 0.6354,
+   "record_path": "table_s37_judge_rows[1].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Documents",
+   "printed": 180,
+   "record_value": 180,
+   "record_path": "table_s37_judge_rows[2].n_docs",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Wrong items",
+   "printed": 4247,
+   "record_value": 4247,
+   "record_path": "table_s37_judge_rows[2].wrong_items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Shared",
+   "printed": 576,
+   "record_value": 576,
+   "record_path": "table_s37_judge_rows[2].shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Idiosyncratic",
+   "printed": 3671,
+   "record_value": 3671,
+   "record_path": "table_s37_judge_rows[2].idiosyncratic",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": tau",
+   "printed": "85",
+   "record_value": 85,
+   "record_path": "table_s37_judge_rows[2].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Precision",
+   "printed": "0.876",
+   "record_value": 0.8763,
+   "record_path": "table_s37_judge_rows[2].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Recall",
+   "printed": "0.851",
+   "record_value": 0.8505,
+   "record_path": "table_s37_judge_rows[2].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": F1",
+   "printed": "0.863",
+   "record_value": 0.8632,
+   "record_path": "table_s37_judge_rows[2].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, best F1\": Shared recall",
+   "printed": "0.490",
+   "record_value": 0.4896,
+   "record_path": "table_s37_judge_rows[2].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Documents",
+   "printed": 180,
+   "record_value": 180,
+   "record_path": "table_s37_judge_rows[3].n_docs",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Wrong items",
+   "printed": 4247,
+   "record_value": 4247,
+   "record_path": "table_s37_judge_rows[3].wrong_items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Shared",
+   "printed": 576,
+   "record_value": 576,
+   "record_path": "table_s37_judge_rows[3].shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Idiosyncratic",
+   "printed": 3671,
+   "record_value": 3671,
+   "record_path": "table_s37_judge_rows[3].idiosyncratic",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": tau",
+   "printed": "1",
+   "record_value": 1,
+   "record_path": "table_s37_judge_rows[3].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Precision",
+   "printed": "0.794",
+   "record_value": 0.7936,
+   "record_path": "table_s37_judge_rows[3].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Recall",
+   "printed": "0.909",
+   "record_value": 0.9091,
+   "record_path": "table_s37_judge_rows[3].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": F1",
+   "printed": "0.848",
+   "record_value": 0.8475,
+   "record_path": "table_s37_judge_rows[3].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"Replication pool, precision floor 0.6\": Shared recall",
+   "printed": "0.635",
+   "record_value": 0.6354,
+   "record_path": "table_s37_judge_rows[3].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Documents",
+   "printed": 40,
+   "record_value": 40,
+   "record_path": "table_s37_judge_rows[4].n_docs",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Wrong items",
+   "printed": 830,
+   "record_value": 830,
+   "record_path": "table_s37_judge_rows[4].wrong_items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Shared",
+   "printed": 134,
+   "record_value": 134,
+   "record_path": "table_s37_judge_rows[4].shared",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Idiosyncratic",
+   "printed": 696,
+   "record_value": 696,
+   "record_path": "table_s37_judge_rows[4].idiosyncratic",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": tau",
+   "printed": "55",
+   "record_value": 55,
+   "record_path": "table_s37_judge_rows[4].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Precision",
+   "printed": "0.672",
+   "record_value": 0.6724351050679852,
+   "record_path": "table_s37_judge_rows[4].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Recall",
+   "printed": "0.655",
+   "record_value": 0.655421686746988,
+   "record_path": "table_s37_judge_rows[4].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": F1",
+   "printed": "0.664",
+   "record_value": 0.6638194020744356,
+   "record_path": "table_s37_judge_rows[4].f1",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S37 \"HacRED, real documents (best F1 = precision floor 0.6)\": Shared recall",
+   "printed": "0.276",
+   "record_value": 0.27611940298507465,
+   "record_path": "table_s37_judge_rows[4].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: CL best shared recall",
+   "printed": "0.265",
+   "record_value": 0.2652,
+   "record_path": "table_s12_rows[3].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: CL floor shared recall",
+   "printed": "0.414",
+   "record_value": 0.4144,
+   "record_path": "table_s12_rows[4].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: max label-free shared recall (percent)",
+   "printed": 41,
+   "record_value": 41,
+   "record_path": "table_s12_rows[4].shared_recall (maximum over the label-free rows)",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: 4-vote wrong rate (percent)",
+   "printed": 6,
+   "record_value": 6,
+   "record_path": "table_s11.strata[3].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: 1-vote wrong rate (percent)",
+   "printed": 90,
+   "record_value": 90,
+   "record_path": "table_s11.strata[0].wrong_rate",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: unanimous wrong items",
+   "printed": 13,
+   "record_value": 13,
+   "record_path": "table_s11.strata[3].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: unanimous stratum items",
+   "printed": 217,
+   "record_value": 217,
+   "record_path": "table_s11.strata[3].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: MV tau",
+   "printed": "0.80",
+   "record_value": 0.8,
+   "record_path": "section_5_1_readings[0].tau",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: MV tau=0.80 recall (percent)",
+   "printed": 95,
+   "record_value": 95,
+   "record_path": "section_5_1_readings[0].recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: MV tau=0.80 precision",
+   "printed": "0.48",
+   "record_value": 0.4756,
+   "record_path": "section_5_1_readings[0].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: judge-with-demos shared recall",
+   "printed": "0.635",
+   "record_value": 0.6354,
+   "record_path": "table_s12_rows[8].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1: judge-with-demos precision",
+   "printed": "0.791",
+   "record_value": 0.791,
+   "record_path": "table_s12_rows[8].precision",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1 (why-baselines): unanimous wrong items",
+   "printed": 13,
+   "record_value": 13,
+   "record_path": "table_s11.strata[3].wrong",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.1 (why-baselines): unanimous stratum items",
+   "printed": 217,
+   "record_value": 217,
+   "record_path": "table_s11.strata[3].items",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.4: judge shared recall on the selection set",
+   "printed": "0.635",
+   "record_value": 0.6354,
+   "record_path": "table_s37_judge_rows[1].shared_recall",
+   "equal_at_printed_precision": true
+  },
+  {
+   "cell": "S5.4: judge shared recall on HacRED",
+   "printed": "0.276",
+   "record_value": 0.27611940298507465,
+   "record_path": "table_s37_judge_rows[4].shared_recall",
+   "equal_at_printed_precision": true
+  }
+ ],
+ "environment_note": {
+  "confident_learning": "The CL rows recompute deterministically inside a fixed environment (verified: two runs identical), but the out-of-fold probabilities of scoring/cl_baseline.oof_probs shift across scikit-learn versions. The printed values come from the stored R8-010 recomputation; under the pinned scikit-learn 1.8.0 they do not reproduce exactly (e.g. CL best shared recall 0.265 printed vs 0.315 recomputed under 1.8.0). This is the same, already-documented cause as the FINAL_CIV cl-arm difference recorded in VERIFY.md. verify_readings.py therefore lists the CL rows with this reason instead of failing.",
+  "all_other_rows": "MV/DS/GLAD (exact posterior arithmetic), SC, the DeepSeek judge, the released GLM-4.6 judge decisions, the gold-supervised classifier (retrained) and all strata operands reproduce exactly under the pinned environment.",
+  "display_rounding": "Three printed cells (Table S12 judge-guideline-only shared recall 0.111; Table S37 pool best-F1 recall 0.851 and pool precision-floor F1 0.848) are the half-up roundings of stored 4-decimal values (0.1105, 0.8505, 0.8475) whose exact values round to 0.110 / 0.850 / 0.847 at 3 decimals. The stored 4-decimal values are reproduced exactly (see equality_checks_with_frozen_tex notes)."
+ },
+ "judge_decisions": {
+  "file": "outputs/CONCORD/P19_JUDGE_DETECTOR.jsonl",
+  "what": "per-item decisions of the \"LLM judge with gold demonstrations\" detector row (GLM-4.6, thinking disabled, system prompt carrying the two gold demonstrations of the final configuration): for every document, the union of the four annotators’ extractions with the judge’s verdict (flag 1 = should not be extracted) and its confidence",
+  "released_scope": "the selection-set records (50) and replication-pool records (180) of the authors’ file, line-for-line identical",
+  "omitted": "the 40 HacRED records (candidates anchor in real benchmark documents; the same boundary that keeps the HacRED annotation outputs out of outputs/) and the 32 records of the corpus withdrawn before submission",
+  "residue_scan": "no local paths, no names, no internal directory names, no withdrawn-corpus traces (token scan on the released copy); longest candidate text 33 characters",
+  "sha256": "c405f20e59eef34dc800cf2508d42752017503b1a9571cf8ee67612a2e8df05a",
+  "reproducibility": "the four selection/pool judge rows of Table S37 and the corresponding Section-5.1 readings recompute exactly from this file with the released scoring code (verify_readings.py); the HacRED judge row is reproduced against the released record runs/CONCORD/P19_JUDGE_EVAL.json",
+  "source": "authors' workspace results/P19_JUDGE_DETECTOR.jsonl (p19_judge_detector.py, 2026-12-01 approved API judge)"
+ },
+ "provenance": {
+  "stored_artifacts": {
+   "detector_181.json": "2f017b6d67b5eb77b3c7b7d9037e676efe901d647ce3d2ae1fe493485e703c08",
+   "strata_recall.json": "20970c5ef18242c5e30cff7429cf37badf431e39fd5747851a379a2c0b5b2f9b",
+   "conf_detector_181.json": "16fe36864cc5a7cbee97165d7114f8623106b015afeb49d7dbee4d95bd59c166",
+   "r8010_table_out.json": "9941a093ef93ab4628448a0180c298e1bde9d0e077d2b8a81cdb304688f46a5f",
+   "DETECTOR_181_REPORT.md": "1e7e98dea1b6b200884b9d62c7e36cadd4a7867817e93aa411f02d2ff424062d",
+   "STRATA_RECALL_REPORT.md": "a00723f0126c9d47e6a11ea1f3e071146776040f2e7909cfd28f52f3480fce74"
+  },
+  "figure_snapshots_released": {
+   "figures/ef_heat_matrix_strict.json": "cd2ff22338cabb806035646c92c2cafb8ebfb5ab16be9aa332e4206236c29574",
+   "figures/ef_heat_strata_strict.json": "e2ee0f677b7fae9b61cd234414558911bf8b3d09a17b5704fab8284f99881d7a",
+   "figures/ef_heat_matrix_strict_extra.json": "9fce0e04744e4749ac7114847485aa7036605b49fdd522fff017f4c9d60014ba"
+  },
+  "legacy_records_labelled_superseded": {
+   "runs/CONCORD/CIV_DET_MATRIX.json": "release copy of the authors’ record; pre-erratum basis (truth_shared 195 era)",
+   "runs/CONCORD/CIV_DETECT_EXTRA.json": "release copy of the authors’ record; pre-erratum basis (wrong_per_ann 1147 era)",
+   "runs/CONCORD/P19_JUDGE_EVAL.json": "filtered release copy (withdrawn corpus removed); selection/pool blocks pre-erratum basis (195 / 645 shared era); hacred block unaffected by the erratum"
+  },
+  "printed_tex_checked": {
+   "supplementary_eswa.tex": "7df021b2e8c5e0c4c9cd93d78008416aa913a5d4b7424cd930b36ae8c4910ff8",
+   "manuscript_eswa.tex": "00e9b8aa54167ab339fbdcc9291bc4bfba94638a0f1a0c6f917ba37821701547"
+  },
+  "note": "every value in this record is copied from the stored artifacts above or the released snapshots; nothing is recomputed or re-estimated here"
+ }
+}

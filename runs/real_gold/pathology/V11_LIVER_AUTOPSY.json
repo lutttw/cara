@@ -1,0 +1,199 @@
+{
+ "classes": {
+  "UNDERFILL+AMB": 2,
+  "VALUE+AMB": 7,
+  "VALUE": 5,
+  "OVERFILL+AMB": 1,
+  "OVERFILL": 4
+ },
+ "by_field": {
+  "tumor_site": {
+   "UNDERFILL+AMB": 2,
+   "OVERFILL+AMB": 1,
+   "VALUE": 1
+  },
+  "histology": {
+   "VALUE": 1,
+   "OVERFILL": 1
+  },
+  "grade": {
+   "VALUE+AMB": 2,
+   "VALUE": 1
+  },
+  "tumor_size": {
+   "VALUE+AMB": 1
+  },
+  "tumor_focality": {},
+  "pt_category": {
+   "VALUE+AMB": 4
+  },
+  "pm_category": {
+   "VALUE": 2,
+   "OVERFILL": 3
+  }
+ },
+ "ambiguous_on_gate": {
+  "tumor_site": 13,
+  "grade": 14,
+  "tumor_size": 20,
+  "pt_category": 19,
+  "tumor_focality": 10,
+  "pn_category": 20,
+  "procedure": 7
+ },
+ "model_side_errors": 9,
+ "rows": [
+  [
+   "tcga5_178",
+   "tumor_site",
+   "UNDERFILL",
+   true,
+   "others",
+   null
+  ],
+  [
+   "tcga5_185",
+   "grade",
+   "VALUE",
+   true,
+   "3",
+   "2"
+  ],
+  [
+   "tcga5_185",
+   "pt_category",
+   "VALUE",
+   true,
+   "t1b",
+   "t2"
+  ],
+  [
+   "tcga5_189",
+   "grade",
+   "VALUE",
+   true,
+   "3",
+   "2"
+  ],
+  [
+   "tcga5_189",
+   "pt_category",
+   "VALUE",
+   true,
+   "t4",
+   "t1b"
+  ],
+  [
+   "tcga5_201",
+   "histology",
+   "VALUE",
+   false,
+   "hepatocellular_carcinoma_clear_cell",
+   "hepatocellular_carcinoma"
+  ],
+  [
+   "tcga5_201",
+   "grade",
+   "VALUE",
+   false,
+   "3",
+   "4"
+  ],
+  [
+   "tcga5_233",
+   "pm_category",
+   "VALUE",
+   false,
+   "mx",
+   "m0"
+  ],
+  [
+   "tcga5_238",
+   "tumor_site",
+   "OVERFILL",
+   true,
+   null,
+   "others"
+  ],
+  [
+   "tcga5_238",
+   "pt_category",
+   "VALUE",
+   true,
+   "t4",
+   "t2"
+  ],
+  [
+   "tcga5_251",
+   "pm_category",
+   "OVERFILL",
+   false,
+   null,
+   "mx"
+  ],
+  [
+   "tcga5_262",
+   "pm_category",
+   "VALUE",
+   false,
+   "m0",
+   "mx"
+  ],
+  [
+   "tcga5_267",
+   "tumor_site",
+   "VALUE",
+   false,
+   "right_lobe",
+   "left_lobe"
+  ],
+  [
+   "tcga5_272",
+   "histology",
+   "OVERFILL",
+   false,
+   null,
+   "clear_cell_hepatocellular_carcinoma"
+  ],
+  [
+   "tcga5_272",
+   "pm_category",
+   "OVERFILL",
+   false,
+   null,
+   "mx"
+  ],
+  [
+   "tcga5_299",
+   "tumor_site",
+   "UNDERFILL",
+   true,
+   "others",
+   null
+  ],
+  [
+   "tcga5_299",
+   "tumor_size",
+   "VALUE",
+   true,
+   "25",
+   "23"
+  ],
+  [
+   "tcga5_299",
+   "pt_category",
+   "VALUE",
+   true,
+   "t4",
+   "t1b"
+  ],
+  [
+   "tcga5_299",
+   "pm_category",
+   "OVERFILL",
+   false,
+   null,
+   "mx"
+  ]
+ ]
+}

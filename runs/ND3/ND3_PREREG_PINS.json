@@ -1,0 +1,35 @@
+{
+ "pinned_at": "2026-12-09T18:37:10",
+ "prereg": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "ba2b5009bcf718ce0810eee3469bdc3f98c9294e00b905afcbbbb958f3583a5c"
+ },
+ "pipeline": {
+  "path": "nd3_pipeline.py",
+  "sha256": "10eb20d55cf413e9a19fb951b90b6a520e1a9b605d4bf6615473db43d62d5991",
+  "build_record_sha256": "1633b50f0a18466207a41f100dfabfd228fc50fbac28542b16e59167e2183412"
+ },
+ "generator_copy": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "fe8cc3bf5382fa72844c4ae63df169697d783388c389d8a0dd4f72560bd73266"
+ },
+ "lexicon_civilian": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "75c5af56132d91b456cc44620746618352be4a510fe29a8e4045b8233bde89b2"
+ },
+ "guideline_A0_text_lf": "bbd8d993cd28a3a70aeb222a330b28355502cc638f03f9e3e723903da678efe4",
+ "public_batch": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2"
+ },
+ "hacred_source_copy": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "sha256": "f285e789d5cd6e96297fe7a115b6f691c7f41555de7e05129d11056266b82e4e"
+ },
+ "sandbox_report_dir": {
+  "path": "(path omitted in the blind copy; sha256 below)",
+  "note": "GPU 沙盘全链产物；读数无记录效力",
+  "optimizer_summary_sha256": "1c1a59cb396f77a5f6b6952ef8188edca54579b66b5014d5bc780a4345f64c36",
+  "verdict_sha256": "74dcc839203d137a3489b9f915f36d4dcb589d0fa1b2c5dc3e0a3ab456678d1f"
+ }
+}

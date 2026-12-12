@@ -1,0 +1,200 @@
+{"qid": "CIV-气象服务保障-018", "model": "qwen2.5-7b", "n": 8, "bad": [], "ok": true}
+{"qid": "CIV-环境监测预警-010", "model": "qwen2.5-7b", "n": 19, "bad": [1, 2, 9, 10, 18], "ok": true}
+{"qid": "CIV-高速公路运营-018", "model": "qwen2.5-7b", "n": 11, "bad": [0, 5], "ok": true}
+{"qid": "CIV-应急救援指挥-007", "model": "qwen2.5-7b", "n": 18, "bad": [1, 2, 8, 13, 14, 17], "ok": true}
+{"qid": "CIV-工业生产监控-013", "model": "qwen2.5-7b", "n": 12, "bad": [0, 6, 9], "ok": true}
+{"qid": "CIV-医院信息平台-018", "model": "qwen2.5-7b", "n": 33, "bad": [4, 5, 12, 13, 19, 20, 27], "ok": true}
+{"qid": "CIV-智慧农业-010", "model": "qwen2.5-7b", "n": 14, "bad": [13], "ok": true}
+{"qid": "CIV-环境监测预警-013", "model": "qwen2.5-7b", "n": 17, "bad": [], "ok": true}
+{"qid": "CIV-民航航班保障-019", "model": "qwen2.5-7b", "n": 28, "bad": [21, 22, 23, 26], "ok": true}
+{"qid": "CIV-银行支付清算-012", "model": "qwen2.5-7b", "n": 24, "bad": [4, 5, 6, 7, 9, 10, 11, 12, 23], "ok": true}
+{"qid": "CIV-电信网络运维-009", "model": "qwen2.5-7b", "n": 19, "bad": [], "ok": true}
+{"qid": "CIV-电网调度-018", "model": "qwen2.5-7b", "n": 9, "bad": [], "ok": true}
+{"qid": "CIV-城市运行管理-009", "model": "qwen2.5-7b", "n": 6, "bad": [0], "ok": true}
+{"qid": "CIV-电信网络运维-012", "model": "qwen2.5-7b", "n": 18, "bad": [4, 6, 9, 10, 15, 17], "ok": true}
+{"qid": "CIV-电网调度-006", "model": "qwen2.5-7b", "n": 8, "bad": [], "ok": true}
+{"qid": "CIV-工业生产监控-003", "model": "qwen2.5-7b", "n": 9, "bad": [0, 4], "ok": true}
+{"qid": "CIV-城市运行管理-011", "model": "qwen2.5-7b", "n": 10, "bad": [0, 6], "ok": true}
+{"qid": "CIV-城市运行管理-005", "model": "qwen2.5-7b", "n": 13, "bad": [12], "ok": true}
+{"qid": "CIV-工业生产监控-015", "model": "qwen2.5-7b", "n": 20, "bad": [4, 5, 7, 15, 16], "ok": true}
+{"qid": "CIV-政务服务审批-006", "model": "qwen2.5-7b", "n": 10, "bad": [0], "ok": true}
+{"qid": "CIV-轨道交通调度-006", "model": "qwen2.5-7b", "n": 20, "bad": [0, 4, 6, 14, 16], "ok": true}
+{"qid": "CIV-工业生产监控-014", "model": "qwen2.5-7b", "n": 16, "bad": [0, 4], "ok": true}
+{"qid": "CIV-医院信息平台-008", "model": "qwen2.5-7b", "n": 16, "bad": [14, 15], "ok": true}
+{"qid": "CIV-政务服务审批-003", "model": "qwen2.5-7b", "n": 8, "bad": [], "ok": true}
+{"qid": "CIV-应急救援指挥-008", "model": "qwen2.5-7b", "n": 11, "bad": [10], "ok": true}
+{"qid": "CIV-气象服务保障-017", "model": "qwen2.5-7b", "n": 14, "bad": [0, 5, 6, 8, 12], "ok": true}
+{"qid": "CIV-气象服务保障-004", "model": "qwen2.5-7b", "n": 22, "bad": [], "ok": true}
+{"qid": "CIV-应急救援指挥-011", "model": "qwen2.5-7b", "n": 13, "bad": [0, 9], "ok": true}
+{"qid": "CIV-银行支付清算-019", "model": "qwen2.5-7b", "n": 32, "bad": [4, 5, 12, 13, 24, 25], "ok": true}
+{"qid": "CIV-电信网络运维-019", "model": "qwen2.5-7b", "n": 18, "bad": [6, 7, 8, 9, 11, 12, 16], "ok": true}
+{"qid": "CIV-环境监测预警-008", "model": "qwen2.5-7b", "n": 8, "bad": [0, 7], "ok": true}
+{"qid": "CIV-电网调度-010", "model": "qwen2.5-7b", "n": 19, "bad": [0, 5, 7, 10, 15, 17], "ok": true}
+{"qid": "CIV-城市运行管理-013", "model": "qwen2.5-7b", "n": 14, "bad": [2, 3, 5, 6], "ok": true}
+{"qid": "CIV-民航航班保障-001", "model": "qwen2.5-7b", "n": 11, "bad": [0, 7], "ok": true}
+{"qid": "CIV-轨道交通调度-014", "model": "qwen2.5-7b", "n": 10, "bad": [0, 7], "ok": true}
+{"qid": "CIV-医院信息平台-009", "model": "qwen2.5-7b", "n": 12, "bad": [], "ok": true}
+{"qid": "CIV-智慧农业-013", "model": "qwen2.5-7b", "n": 18, "bad": [17], "ok": true}
+{"qid": "CIV-智慧农业-012", "model": "qwen2.5-7b", "n": 20, "bad": [18], "ok": true}
+{"qid": "CIV-民航航班保障-017", "model": "qwen2.5-7b", "n": 18, "bad": [4, 5, 11, 12, 13, 16], "ok": true}
+{"qid": "CIV-医院信息平台-015", "model": "qwen2.5-7b", "n": 10, "bad": [5], "ok": true}
+{"qid": "CIV-高速公路运营-010", "model": "qwen2.5-7b", "n": 22, "bad": [0, 8, 11, 17, 19], "ok": true}
+{"qid": "CIV-民航航班保障-004", "model": "qwen2.5-7b", "n": 27, "bad": [0, 7, 9, 11, 14, 19, 21, 24, 25, 26], "ok": true}
+{"qid": "CIV-政务服务审批-014", "model": "qwen2.5-7b", "n": 9, "bad": [3, 4, 8], "ok": true}
+{"qid": "CIV-轨道交通调度-011", "model": "qwen2.5-7b", "n": 20, "bad": [4, 5, 6, 7, 16, 17, 18], "ok": true}
+{"qid": "CIV-智慧农业-002", "model": "qwen2.5-7b", "n": 20, "bad": [4, 5, 7, 10, 14], "ok": true}
+{"qid": "CIV-银行支付清算-020", "model": "qwen2.5-7b", "n": 10, "bad": [4, 5], "ok": true}
+{"qid": "CIV-高速公路运营-019", "model": "qwen2.5-7b", "n": 23, "bad": [5, 6, 14, 15, 17], "ok": true}
+{"qid": "CIV-应急救援指挥-013", "model": "qwen2.5-7b", "n": 13, "bad": [], "ok": true}
+{"qid": "CIV-政务服务审批-018", "model": "qwen2.5-7b", "n": 12, "bad": [4, 5], "ok": true}
+{"qid": "CIV-气象服务保障-003", "model": "qwen2.5-7b", "n": 7, "bad": [], "ok": true}
+{"qid": "CIV-气象服务保障-018", "model": "qwen3-8b", "n": 11, "bad": [6, 10], "ok": true}
+{"qid": "CIV-环境监测预警-010", "model": "qwen3-8b", "n": 21, "bad": [4, 5, 11, 12, 19, 20], "ok": true}
+{"qid": "CIV-高速公路运营-018", "model": "qwen3-8b", "n": 21, "bad": [20], "ok": true}
+{"qid": "CIV-应急救援指挥-007", "model": "qwen3-8b", "n": 31, "bad": [15, 30], "ok": true}
+{"qid": "CIV-工业生产监控-013", "model": "qwen3-8b", "n": 15, "bad": [13, 14], "ok": true}
+{"qid": "CIV-医院信息平台-018", "model": "qwen3-8b", "n": 33, "bad": [4, 5], "ok": true}
+{"qid": "CIV-智慧农业-010", "model": "qwen3-8b", "n": 19, "bad": [18], "ok": true}
+{"qid": "CIV-环境监测预警-013", "model": "qwen3-8b", "n": 20, "bad": [15, 18, 19], "ok": true}
+{"qid": "CIV-民航航班保障-019", "model": "qwen3-8b", "n": 28, "bad": [21, 26, 27], "ok": true}
+{"qid": "CIV-银行支付清算-012", "model": "qwen3-8b", "n": 17, "bad": [16], "ok": true}
+{"qid": "CIV-电信网络运维-009", "model": "qwen3-8b", "n": 22, "bad": [21], "ok": true}
+{"qid": "CIV-电网调度-018", "model": "qwen3-8b", "n": 14, "bad": [12, 13], "ok": true}
+{"qid": "CIV-城市运行管理-009", "model": "qwen3-8b", "n": 10, "bad": [7, 8], "ok": true}
+{"qid": "CIV-电信网络运维-012", "model": "qwen3-8b", "n": 12, "bad": [11], "ok": true}
+{"qid": "CIV-电网调度-006", "model": "qwen3-8b", "n": 16, "bad": [13, 14, 15], "ok": true}
+{"qid": "CIV-工业生产监控-003", "model": "qwen3-8b", "n": 13, "bad": [4, 5, 12], "ok": true}
+{"qid": "CIV-城市运行管理-011", "model": "qwen3-8b", "n": 12, "bad": [10, 11], "ok": true}
+{"qid": "CIV-城市运行管理-005", "model": "qwen3-8b", "n": 27, "bad": [15, 16], "ok": true}
+{"qid": "CIV-工业生产监控-015", "model": "qwen3-8b", "n": 20, "bad": [4, 5, 14, 15], "ok": true}
+{"qid": "CIV-政务服务审批-006", "model": "qwen3-8b", "n": 13, "bad": [12], "ok": true}
+{"qid": "CIV-轨道交通调度-006", "model": "qwen3-8b", "n": 25, "bad": [21, 24], "ok": true}
+{"qid": "CIV-工业生产监控-014", "model": "qwen3-8b", "n": 25, "bad": [24], "ok": true}
+{"qid": "CIV-医院信息平台-008", "model": "qwen3-8b", "n": 17, "bad": [6, 14], "ok": true}
+{"qid": "CIV-政务服务审批-003", "model": "qwen3-8b", "n": 13, "bad": [12], "ok": true}
+{"qid": "CIV-应急救援指挥-008", "model": "qwen3-8b", "n": 14, "bad": [13], "ok": true}
+{"qid": "CIV-气象服务保障-017", "model": "qwen3-8b", "n": 24, "bad": [23], "ok": true}
+{"qid": "CIV-气象服务保障-004", "model": "qwen3-8b", "n": 23, "bad": [21, 22], "ok": true}
+{"qid": "CIV-应急救援指挥-011", "model": "qwen3-8b", "n": 21, "bad": [19, 20], "ok": true}
+{"qid": "CIV-银行支付清算-019", "model": "qwen3-8b", "n": 34, "bad": [33], "ok": true}
+{"qid": "CIV-电信网络运维-019", "model": "qwen3-8b", "n": 11, "bad": [10], "ok": true}
+{"qid": "CIV-环境监测预警-008", "model": "qwen3-8b", "n": 11, "bad": [8, 10], "ok": true}
+{"qid": "CIV-电网调度-010", "model": "qwen3-8b", "n": 21, "bad": [10], "ok": true}
+{"qid": "CIV-城市运行管理-013", "model": "qwen3-8b", "n": 18, "bad": [13], "ok": true}
+{"qid": "CIV-民航航班保障-001", "model": "qwen3-8b", "n": 12, "bad": [11], "ok": true}
+{"qid": "CIV-轨道交通调度-014", "model": "qwen3-8b", "n": 16, "bad": [13], "ok": true}
+{"qid": "CIV-医院信息平台-009", "model": "qwen3-8b", "n": 13, "bad": [12], "ok": true}
+{"qid": "CIV-智慧农业-013", "model": "qwen3-8b", "n": 28, "bad": [27], "ok": true}
+{"qid": "CIV-智慧农业-012", "model": "qwen3-8b", "n": 20, "bad": [18, 19], "ok": true}
+{"qid": "CIV-民航航班保障-017", "model": "qwen3-8b", "n": 20, "bad": [19], "ok": true}
+{"qid": "CIV-医院信息平台-015", "model": "qwen3-8b", "n": 13, "bad": [7, 10, 11, 12], "ok": true}
+{"qid": "CIV-高速公路运营-010", "model": "qwen3-8b", "n": 24, "bad": [23], "ok": true}
+{"qid": "CIV-民航航班保障-004", "model": "qwen3-8b", "n": 25, "bad": [24], "ok": true}
+{"qid": "CIV-政务服务审批-014", "model": "qwen3-8b", "n": 9, "bad": [8], "ok": true}
+{"qid": "CIV-轨道交通调度-011", "model": "qwen3-8b", "n": 16, "bad": [], "ok": true}
+{"qid": "CIV-智慧农业-002", "model": "qwen3-8b", "n": 20, "bad": [19], "ok": true}
+{"qid": "CIV-银行支付清算-020", "model": "qwen3-8b", "n": 11, "bad": [10], "ok": true}
+{"qid": "CIV-高速公路运营-019", "model": "qwen3-8b", "n": 24, "bad": [22], "ok": true}
+{"qid": "CIV-应急救援指挥-013", "model": "qwen3-8b", "n": 18, "bad": [13, 15, 17], "ok": true}
+{"qid": "CIV-政务服务审批-018", "model": "qwen3-8b", "n": 13, "bad": [4, 5], "ok": true}
+{"qid": "CIV-气象服务保障-003", "model": "qwen3-8b", "n": 10, "bad": [], "ok": true}
+{"qid": "CIV-气象服务保障-018", "model": "llama3.1-8b", "n": 14, "bad": [4, 5, 7, 13], "ok": true}
+{"qid": "CIV-环境监测预警-010", "model": "llama3.1-8b", "n": 25, "bad": [4, 5, 6, 7, 8, 9, 14, 15, 21, 23], "ok": true}
+{"qid": "CIV-高速公路运营-018", "model": "llama3.1-8b", "n": 22, "bad": [4, 5, 14, 15, 21], "ok": true}
+{"qid": "CIV-应急救援指挥-007", "model": "llama3.1-8b", "n": 30, "bad": [3, 4, 7, 16, 17, 24, 25, 28, 29], "ok": true}
+{"qid": "CIV-工业生产监控-013", "model": "llama3.1-8b", "n": 13, "bad": [4, 5, 6], "ok": true}
+{"qid": "CIV-医院信息平台-018", "model": "llama3.1-8b", "n": 36, "bad": [4, 5, 6, 8, 16, 17, 19, 28, 29], "ok": true}
+{"qid": "CIV-智慧农业-010", "model": "llama3.1-8b", "n": 20, "bad": [4, 5, 14, 15, 18, 19], "ok": true}
+{"qid": "CIV-环境监测预警-013", "model": "llama3.1-8b", "n": 21, "bad": [4, 5, 8, 13, 18, 19, 20], "ok": true}
+{"qid": "CIV-民航航班保障-019", "model": "llama3.1-8b", "n": 26, "bad": [4, 5, 12, 13, 18, 23], "ok": true}
+{"qid": "CIV-银行支付清算-012", "model": "llama3.1-8b", "n": 20, "bad": [4, 5, 15, 16, 19], "ok": true}
+{"qid": "CIV-电信网络运维-009", "model": "llama3.1-8b", "n": 23, "bad": [4, 5, 14, 15], "ok": true}
+{"qid": "CIV-电网调度-018", "model": "llama3.1-8b", "n": 12, "bad": [4, 5, 9, 10], "ok": true}
+{"qid": "CIV-城市运行管理-009", "model": "llama3.1-8b", "n": 8, "bad": [4, 5], "ok": true}
+{"qid": "CIV-电信网络运维-012", "model": "llama3.1-8b", "n": 15, "bad": [4, 5, 8, 10, 14], "ok": true}
+{"qid": "CIV-电网调度-006", "model": "llama3.1-8b", "n": 14, "bad": [4, 5, 7, 13], "ok": true}
+{"qid": "CIV-工业生产监控-003", "model": "llama3.1-8b", "n": 16, "bad": [4, 5, 6, 9, 10, 15], "ok": true}
+{"qid": "CIV-城市运行管理-011", "model": "llama3.1-8b", "n": 13, "bad": [4, 5, 6, 7, 12], "ok": true}
+{"qid": "CIV-城市运行管理-005", "model": "llama3.1-8b", "n": 21, "bad": [19], "ok": true}
+{"qid": "CIV-工业生产监控-015", "model": "llama3.1-8b", "n": 17, "bad": [4, 5, 7], "ok": true}
+{"qid": "CIV-政务服务审批-006", "model": "llama3.1-8b", "n": 15, "bad": [4, 5, 12, 13, 14], "ok": true}
+{"qid": "CIV-轨道交通调度-006", "model": "llama3.1-8b", "n": 29, "bad": [4, 5, 7, 15, 16, 18, 23, 24, 27, 28], "ok": true}
+{"qid": "CIV-工业生产监控-014", "model": "llama3.1-8b", "n": 29, "bad": [4, 6, 10, 23], "ok": true}
+{"qid": "CIV-医院信息平台-008", "model": "llama3.1-8b", "n": 17, "bad": [4, 5, 10, 11], "ok": true}
+{"qid": "CIV-政务服务审批-003", "model": "llama3.1-8b", "n": 46, "bad": [5, 7, 11, 19, 21, 25, 27, 31, 33, 37, 39, 43, 45], "ok": true}
+{"qid": "CIV-应急救援指挥-008", "model": "llama3.1-8b", "n": 15, "bad": [5, 6, 12, 13, 14], "ok": true}
+{"qid": "CIV-气象服务保障-017", "model": "llama3.1-8b", "n": 39, "bad": [4, 5, 6, 7, 8, 9, 14, 15, 16, 17, 21, 23, 24, 25, 26, 27, 32, 33, 34, 35], "ok": true}
+{"qid": "CIV-气象服务保障-004", "model": "llama3.1-8b", "n": 26, "bad": [4, 5, 14, 15, 20, 21, 24, 25], "ok": true}
+{"qid": "CIV-应急救援指挥-011", "model": "llama3.1-8b", "n": 15, "bad": [8, 9, 10, 11, 14], "ok": true}
+{"qid": "CIV-银行支付清算-019", "model": "llama3.1-8b", "n": 34, "bad": [3, 14, 25, 32, 33], "ok": true}
+{"qid": "CIV-电信网络运维-019", "model": "llama3.1-8b", "n": 11, "bad": [4, 5, 6, 10], "ok": true}
+{"qid": "CIV-环境监测预警-008", "model": "llama3.1-8b", "n": 10, "bad": [4, 5, 6, 8], "ok": true}
+{"qid": "CIV-电网调度-010", "model": "llama3.1-8b", "n": 26, "bad": [4, 5, 7, 19, 20], "ok": true}
+{"qid": "CIV-城市运行管理-013", "model": "llama3.1-8b", "n": 45, "bad": [4, 5, 6, 7, 11, 12, 13, 14, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44], "ok": true}
+{"qid": "CIV-民航航班保障-001", "model": "llama3.1-8b", "n": 17, "bad": [4, 5, 9, 15], "ok": true}
+{"qid": "CIV-轨道交通调度-014", "model": "llama3.1-8b", "n": 20, "bad": [5, 6, 8, 19], "ok": true}
+{"qid": "CIV-医院信息平台-009", "model": "llama3.1-8b", "n": 17, "bad": [4, 5, 7, 13, 14, 15], "ok": true}
+{"qid": "CIV-智慧农业-013", "model": "llama3.1-8b", "n": 30, "bad": [0, 4, 5, 9, 10, 22, 23, 28, 29], "ok": true}
+{"qid": "CIV-智慧农业-012", "model": "llama3.1-8b", "n": 22, "bad": [4, 5, 10, 11, 16, 17, 21], "ok": true}
+{"qid": "CIV-民航航班保障-017", "model": "llama3.1-8b", "n": 20, "bad": [4, 5, 13, 14, 15, 19], "ok": true}
+{"qid": "CIV-医院信息平台-015", "model": "llama3.1-8b", "n": 12, "bad": [4, 5, 6], "ok": true}
+{"qid": "CIV-高速公路运营-010", "model": "llama3.1-8b", "n": 26, "bad": [4, 5, 7, 8, 17, 18], "ok": true}
+{"qid": "CIV-民航航班保障-004", "model": "llama3.1-8b", "n": 29, "bad": [4, 5, 7, 20, 26, 28], "ok": true}
+{"qid": "CIV-政务服务审批-014", "model": "llama3.1-8b", "n": 11, "bad": [4, 5, 8, 9, 10], "ok": true}
+{"qid": "CIV-轨道交通调度-011", "model": "llama3.1-8b", "n": 20, "bad": [5, 6], "ok": true}
+{"qid": "CIV-智慧农业-002", "model": "llama3.1-8b", "n": 22, "bad": [4, 5, 6, 13, 14, 15, 20, 21], "ok": true}
+{"qid": "CIV-银行支付清算-020", "model": "llama3.1-8b", "n": 12, "bad": [4, 5, 10, 11], "ok": true}
+{"qid": "CIV-高速公路运营-019", "model": "llama3.1-8b", "n": 27, "bad": [4, 5, 6, 7, 8, 9, 22, 23, 24, 25], "ok": true}
+{"qid": "CIV-应急救援指挥-013", "model": "llama3.1-8b", "n": 14, "bad": [4, 5, 10, 11, 12], "ok": true}
+{"qid": "CIV-政务服务审批-018", "model": "llama3.1-8b", "n": 15, "bad": [4, 5, 7, 12, 14], "ok": true}
+{"qid": "CIV-气象服务保障-003", "model": "llama3.1-8b", "n": 13, "bad": [4, 5, 8, 10, 11], "ok": true}
+{"qid": "CIV-气象服务保障-018", "model": "falcon3-7b", "n": 10, "bad": [0, 6, 9], "ok": true}
+{"qid": "CIV-环境监测预警-010", "model": "falcon3-7b", "n": 19, "bad": [5, 11, 18], "ok": true}
+{"qid": "CIV-高速公路运营-018", "model": "falcon3-7b", "n": 21, "bad": [18, 20], "ok": true}
+{"qid": "CIV-应急救援指挥-007", "model": "falcon3-7b", "n": 28, "bad": [0, 6, 8, 10, 17, 23, 25, 27], "ok": true}
+{"qid": "CIV-工业生产监控-013", "model": "falcon3-7b", "n": 10, "bad": [], "ok": true}
+{"qid": "CIV-医院信息平台-018", "model": "falcon3-7b", "n": 26, "bad": [12], "ok": true}
+{"qid": "CIV-智慧农业-010", "model": "falcon3-7b", "n": 12, "bad": [5, 9, 11], "ok": true}
+{"qid": "CIV-环境监测预警-013", "model": "falcon3-7b", "n": 16, "bad": [10, 11, 12, 13, 14, 15], "ok": true}
+{"qid": "CIV-民航航班保障-019", "model": "falcon3-7b", "n": 20, "bad": [5, 6, 10, 17], "ok": true}
+{"qid": "CIV-银行支付清算-012", "model": "falcon3-7b", "n": 15, "bad": [0, 1, 4, 5, 7, 8, 11, 14], "ok": true}
+{"qid": "CIV-电信网络运维-009", "model": "falcon3-7b", "n": 20, "bad": [1, 6, 10], "ok": true}
+{"qid": "CIV-电网调度-018", "model": "falcon3-7b", "n": 10, "bad": [], "ok": true}
+{"qid": "CIV-城市运行管理-009", "model": "falcon3-7b", "n": 9, "bad": [6, 7, 8], "ok": true}
+{"qid": "CIV-电信网络运维-012", "model": "falcon3-7b", "n": 46, "bad": [0, 1, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45], "ok": true}
+{"qid": "CIV-电网调度-006", "model": "falcon3-7b", "n": 12, "bad": [0, 6, 8, 11], "ok": true}
+{"qid": "CIV-工业生产监控-003", "model": "falcon3-7b", "n": 9, "bad": [8], "ok": true}
+{"qid": "CIV-城市运行管理-011", "model": "falcon3-7b", "n": 9, "bad": [0, 1, 5, 8], "ok": true}
+{"qid": "CIV-城市运行管理-005", "model": "falcon3-7b", "n": 11, "bad": [6, 7], "ok": true}
+{"qid": "CIV-工业生产监控-015", "model": "falcon3-7b", "n": 12, "bad": [2, 8], "ok": true}
+{"qid": "CIV-政务服务审批-006", "model": "falcon3-7b", "n": 13, "bad": [0, 10, 11, 12], "ok": true}
+{"qid": "CIV-轨道交通调度-006", "model": "falcon3-7b", "n": 19, "bad": [1, 2, 3, 4, 9, 13, 14, 15], "ok": true}
+{"qid": "CIV-工业生产监控-014", "model": "falcon3-7b", "n": 18, "bad": [17], "ok": true}
+{"qid": "CIV-医院信息平台-008", "model": "falcon3-7b", "n": 13, "bad": [5, 7], "ok": true}
+{"qid": "CIV-政务服务审批-003", "model": "falcon3-7b", "n": 11, "bad": [0, 6, 10], "ok": true}
+{"qid": "CIV-应急救援指挥-008", "model": "falcon3-7b", "n": 12, "bad": [0, 1, 9, 10], "ok": true}
+{"qid": "CIV-气象服务保障-017", "model": "falcon3-7b", "n": 14, "bad": [3, 11, 12, 13], "ok": true}
+{"qid": "CIV-气象服务保障-004", "model": "falcon3-7b", "n": 18, "bad": [4, 5, 13], "ok": true}
+{"qid": "CIV-应急救援指挥-011", "model": "falcon3-7b", "n": 11, "bad": [0, 4, 6, 10], "ok": true}
+{"qid": "CIV-银行支付清算-019", "model": "falcon3-7b", "n": 27, "bad": [3, 4, 10, 11, 21, 22], "ok": true}
+{"qid": "CIV-电信网络运维-019", "model": "falcon3-7b", "n": 11, "bad": [7, 9, 10], "ok": true}
+{"qid": "CIV-环境监测预警-008", "model": "falcon3-7b", "n": 8, "bad": [7], "ok": true}
+{"qid": "CIV-电网调度-010", "model": "falcon3-7b", "n": 19, "bad": [0, 4, 6, 8, 14, 16], "ok": true}
+{"qid": "CIV-城市运行管理-013", "model": "falcon3-7b", "n": 16, "bad": [3, 12], "ok": true}
+{"qid": "CIV-民航航班保障-001", "model": "falcon3-7b", "n": 11, "bad": [10], "ok": true}
+{"qid": "CIV-轨道交通调度-014", "model": "falcon3-7b", "n": 11, "bad": [0, 1, 10], "ok": true}
+{"qid": "CIV-医院信息平台-009", "model": "falcon3-7b", "n": 12, "bad": [5], "ok": true}
+{"qid": "CIV-智慧农业-013", "model": "falcon3-7b", "n": 26, "bad": [0, 1, 6, 8, 9, 18, 25], "ok": true}
+{"qid": "CIV-智慧农业-012", "model": "falcon3-7b", "n": 20, "bad": [0, 1, 5, 12, 17, 19], "ok": true}
+{"qid": "CIV-民航航班保障-017", "model": "falcon3-7b", "n": 14, "bad": [0, 4, 10, 13], "ok": true}
+{"qid": "CIV-医院信息平台-015", "model": "falcon3-7b", "n": 10, "bad": [4], "ok": true}
+{"qid": "CIV-高速公路运营-010", "model": "falcon3-7b", "n": 16, "bad": [], "ok": true}
+{"qid": "CIV-民航航班保障-004", "model": "falcon3-7b", "n": 18, "bad": [1, 6, 8, 10, 13, 17], "ok": true}
+{"qid": "CIV-政务服务审批-014", "model": "falcon3-7b", "n": 10, "bad": [0, 7, 8, 9], "ok": true}
+{"qid": "CIV-轨道交通调度-011", "model": "falcon3-7b", "n": 12, "bad": [5, 10], "ok": true}
+{"qid": "CIV-智慧农业-002", "model": "falcon3-7b", "n": 18, "bad": [0, 6], "ok": true}
+{"qid": "CIV-银行支付清算-020", "model": "falcon3-7b", "n": 10, "bad": [0, 1, 9], "ok": true}
+{"qid": "CIV-高速公路运营-019", "model": "falcon3-7b", "n": 14, "bad": [13], "ok": true}
+{"qid": "CIV-应急救援指挥-013", "model": "falcon3-7b", "n": 13, "bad": [0, 11], "ok": true}
+{"qid": "CIV-政务服务审批-018", "model": "falcon3-7b", "n": 13, "bad": [10, 12], "ok": true}
+{"qid": "CIV-气象服务保障-003", "model": "falcon3-7b", "n": 9, "bad": [0, 1, 5, 6, 8], "ok": true}

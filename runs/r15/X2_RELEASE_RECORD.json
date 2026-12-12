@@ -1,0 +1,42 @@
+{
+ "record": "X2_RELEASE_RECORD",
+ "note": "The pre-registration and two scripts are released with one word of the task label substituted, because the word used at freeze time is on the release list of withheld terms; there it named the blind adjudication of two candidate spans by two local models (task X2b). Reversing the substitution on a released copy reproduces the frozen file, whose SHA-256 is given here and, for the pre-registration, in X2_PREREG.sha256.frozen.txt. The other frozen files are released byte-identically.",
+ "frozen_prereg_sha256": "b8ec5d66770e358529424b84072f534e1374ee482ecc6859032616fa899efc11",
+ "substituted": [
+  {
+   "file": "x2_prompts.py",
+   "substitution": "one word of the task label (see note)",
+   "occurrences": 1,
+   "frozen_sha256": "4b7c47acd31b82e0d284bf2d8d451a5167d13dbf86346927a75090686379cfdd",
+   "released_sha256": "f2c8676ff2b565cce634b226e3a12618187e3627160239862bb315e967e13eba"
+  },
+  {
+   "file": "x2_analyze.py",
+   "substitution": "one word of the task label (see note)",
+   "occurrences": 1,
+   "frozen_sha256": "3aab3171a6dd22cfb8c33361c5c30ee20d438aa5a3380aa4dc5c5bde94cafd50",
+   "released_sha256": "67e7daf1369a5155194edd2a0be1c31ec8428344958d9168779363f78174e726"
+  },
+  {
+   "file": "X2_PREREG.md",
+   "substitution": "one word of the task label (see note)",
+   "occurrences": 2,
+   "frozen_sha256": "b8ec5d66770e358529424b84072f534e1374ee482ecc6859032616fa899efc11",
+   "released_sha256": "4e4c29bfed9422cd0ebb92c4fb90a9c2acd96e68912725edf00caa385fe4d829"
+  }
+ ],
+ "byte_identical": [
+  {
+   "file": "items.json",
+   "sha256": "9aec18afdd3c88f357f31871d3865db38ed82057af3834541eb0087bc561408d"
+  },
+  {
+   "file": "build_items.py",
+   "sha256": "e8b19a515b630f2313e23e4f9020688fcdd442b27cd790fd03a0c23674fcb168"
+  },
+  {
+   "file": "x2_run.py",
+   "sha256": "5cb823c888ab5c8ced2a3370ea912cb10579360c58e723d9dc9e33cadcd7c1e1"
+  }
+ ]
+}

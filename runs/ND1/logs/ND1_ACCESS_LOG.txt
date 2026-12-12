@@ -1,0 +1,13 @@
+[2026-12-09T14:47:21+08:00] invoke[formal]:  cmd=gate
+[2026-12-09T14:47:23+08:00] gate: all_pass=True（必需 94 项，失败 0）
+[2026-12-09T14:47:24+08:00] invoke[formal]:  cmd=selfcheck
+[2026-12-09T14:47:24+08:00] selfcheck: guideline renderer reproduces the released g_civ_rand.md: True
+[2026-12-09T14:50:41+08:00] invoke[formal]: pool=demo cmd=prepare
+[2026-12-09T14:50:41+08:00] invoke[formal]: pool=dev cmd=prepare
+[2026-12-09T14:50:47+08:00] invoke[formal]: pool=dev cmd=prepare
+[2026-12-09T14:51:21+08:00] invoke[formal]: pool=demo cmd=prepare
+[2026-12-09T14:51:21+08:00] prepare[demo]: seed=20261214 n=10 prefix=ND1D | sha(batch)=c26be276123e… | exact duplicates 0 | max sentence Jaccard 0.3077
+[2026-12-09T14:51:21+08:00] invoke[formal]: pool=dev cmd=prepare
+[2026-12-09T14:51:21+08:00] prepare[dev]: seed=20261210 n=50 prefix=ND1 | sha(batch)=e878730c3789… | exact duplicates 0 | max sentence Jaccard 0.3077
+[2026-12-09T14:51:35+08:00] invoke[formal]: arm=A0 batch=dev cmd=run
+[2026-12-09T14:51:35+08:00] gpu_preflight: used=274 MiB (阈值 <4000) | compute-apps: （整机进程表在盲评副本中隐去——含他线进程路径与本机用户名）

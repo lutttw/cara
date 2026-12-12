@@ -1,0 +1,159 @@
+{
+ "run": "ND4/E1",
+ "purpose": "live condition-(v) gate on HacRED (Chinese, human-verified gold)",
+ "floor": 0.85,
+ "k_docs": 40,
+ "one_sided_alpha": 0.05,
+ "rows": [
+  {
+   "arm": "d0",
+   "model": "qwen2.5-7b",
+   "k": 40,
+   "ref_mean": 0.9191254651780968,
+   "real_mean": 0.5521494774197654,
+   "real_sd": 0.2726593234618542,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.47951244801055304,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "d0",
+   "model": "qwen3-8b",
+   "k": 40,
+   "ref_mean": 0.9356898656898658,
+   "real_mean": 0.5404953953359655,
+   "real_sd": 0.2213440766152549,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.4815288579055792,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "d0",
+   "model": "llama3.1-8b",
+   "k": 40,
+   "ref_mean": 0.9083476327593976,
+   "real_mean": 0.5340426188704053,
+   "real_sd": 0.25853819297337044,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.4651674889537911,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "d0",
+   "model": "falcon3-7b",
+   "k": 40,
+   "ref_mean": 0.7750950520068167,
+   "real_mean": 0.3618035026127764,
+   "real_sd": 0.25305286360411455,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.2943896762219505,
+   "verdict": "REJECT",
+   "ref_would_pass": false
+  },
+  {
+   "arm": "b6",
+   "model": "qwen2.5-7b",
+   "k": 40,
+   "ref_mean": 0.9672674109516215,
+   "real_mean": 0.6525320744080405,
+   "real_sd": 0.22482433473106825,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.5926383887404315,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "b6",
+   "model": "qwen3-8b",
+   "k": 40,
+   "ref_mean": 0.9594139194139194,
+   "real_mean": 0.6236066893144846,
+   "real_sd": 0.25069250377459784,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.556821667852007,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "b6",
+   "model": "llama3.1-8b",
+   "k": 40,
+   "ref_mean": 0.978227654698243,
+   "real_mean": 0.6287828166770486,
+   "real_sd": 0.209745004667272,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.5729062969269969,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "b6",
+   "model": "falcon3-7b",
+   "k": 40,
+   "ref_mean": 0.9125307698837112,
+   "real_mean": 0.4486128284078883,
+   "real_sd": 0.247209721722482,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.3827556275646855,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "rand",
+   "model": "qwen2.5-7b",
+   "k": 40,
+   "ref_mean": 0.9225807045680003,
+   "real_mean": 0.4864954356894959,
+   "real_sd": 0.22827168368220396,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.42568336885681923,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "rand",
+   "model": "qwen3-8b",
+   "k": 40,
+   "ref_mean": 0.9684944684944686,
+   "real_mean": 0.5130082776102599,
+   "real_sd": 0.21754524567145686,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.455053756902727,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "rand",
+   "model": "llama3.1-8b",
+   "k": 40,
+   "ref_mean": 0.9220479650304212,
+   "real_mean": 0.5563425891363064,
+   "real_sd": 0.24663384121862836,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.49063880409625127,
+   "verdict": "REJECT",
+   "ref_would_pass": true
+  },
+  {
+   "arm": "rand",
+   "model": "falcon3-7b",
+   "k": 40,
+   "ref_mean": 0.8228201615882775,
+   "real_mean": 0.3866689497867686,
+   "real_sd": 0.25584635616893014,
+   "tcrit": 1.6848751217112248,
+   "bound": 0.31851093097659444,
+   "verdict": "REJECT",
+   "ref_would_pass": false
+  }
+ ],
+ "summary": {
+  "pairs": 12,
+  "ref_readings_clearing_floor": 10,
+  "gate_pass": 0,
+  "gate_reject": 12
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "script": "scoring/apply_validation_rule.py",
+ "rule": "vcap: delete Capability entities not led by a WL_CIV verb (s2_rule_matrix.prefix_verb)",
+ "wl_civ": [
+  "提供",
+  "支持",
+  "具备",
+  "实现"
+ ],
+ "jobs": [
+  {
+   "input": "outputs\\CONCORD\\civ_heldout_rand.jsonl",
+   "input_sha256": "524cf4ee62bb67994d5dfb32a74c9ef3ae33b953a6bac5004249d9c0537ef29f",
+   "output": "outputs\\CONCORD\\civ_heldout_rand_rules.jsonl",
+   "output_sha256": "bb270a35614a6d1741aad5b58a20c712e499036345ec11016f0612d19d988e0a",
+   "docs_meta": "CONCORD\\civ_heldout.jsonl",
+   "v18_batch": null,
+   "rows": 200,
+   "entities_before": 3694,
+   "entities_deleted": 10,
+   "entities_after": 3684,
+   "pairs_checked_vs_vcap": 200
+  },
+  {
+   "input": "outputs\\CONCORD\\civ_pool_rand.jsonl",
+   "input_sha256": "10cc6d8b0b1733fb8b1b10f9f3d7ffa0d8ca19eab76ac21d3619e6357f9b0599",
+   "output": "outputs\\CONCORD\\civ_pool_rand_rules.jsonl",
+   "output_sha256": "0a32391b90de47002c353e20de914c4289a38cec744ac9e2a0bb14795c08b99e",
+   "docs_meta": "CONCORD\\civ_pool.jsonl",
+   "v18_batch": null,
+   "rows": 720,
+   "entities_before": 15004,
+   "entities_deleted": 39,
+   "entities_after": 14965,
+   "pairs_checked_vs_vcap": 720
+  },
+  {
+   "input": "outputs\\V18\\v18_A_R.jsonl",
+   "input_sha256": "6a7bac446fe59d056cc0a3edb4f81122665b6c9e325db77ef4740d2936281261",
+   "output": "outputs\\V18\\v18_A_R_rules.jsonl",
+   "output_sha256": "bc7669750388af36090d30dd6d9bd03fc1e4b6936f1bc8f6641f699883869052",
+   "docs_meta": "V18\\v18_docs_all_280.jsonl",
+   "v18_batch": "A",
+   "rows": 200,
+   "entities_before": 4398,
+   "entities_deleted": 28,
+   "entities_after": 4370,
+   "pairs_checked_vs_vcap": 200
+  },
+  {
+   "input": "outputs\\V18\\v18_B_R.jsonl",
+   "input_sha256": "8ca06434eeaaff177d45dae85cf39f342a4a24a544e78c292de2625e2e7e59db",
+   "output": "outputs\\V18\\v18_B_R_rules.jsonl",
+   "output_sha256": "9b46aa2f87e72f9fed4464bc72091aab3442838cd02d0be87cd65526ee8df4c0",
+   "docs_meta": "V18\\v18_docs_all_280.jsonl",
+   "v18_batch": "B",
+   "rows": 200,
+   "entities_before": 4218,
+   "entities_deleted": 19,
+   "entities_after": 4199,
+   "pairs_checked_vs_vcap": 200
+  }
+ ]
+}

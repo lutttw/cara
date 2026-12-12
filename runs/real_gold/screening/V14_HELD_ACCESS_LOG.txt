@@ -1,0 +1,3 @@
+2026-12-03T12:48:13.326078 ACCESS split=gate purpose=blind-audit (integrity + keyword screen)
+2026-12-03T12:48:34.518514 ACCESS split=gate purpose=final-scoring statistic=doc-strict-setF1
+2026-12-03T18:14:48.179959 ACCESS split=gate purpose=post-verdict recomputation of run-9 verdict for review preparation (author side; verdict unchanged: 0.176827/0.106778/LB 0.135545)

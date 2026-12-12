@@ -1,0 +1,562 @@
+{
+ "toggles": {
+  "PROC_MATERIAL": true
+ },
+ "strict": {
+  "k": 20,
+  "mean": 0.8279,
+  "sd": 0.1109,
+  "lb95": 0.7851,
+  "pass": false,
+  "p_boot": 0.006
+ },
+ "per_doc": {
+  "tcga4_23": 0.778,
+  "tcga4_24": 0.778,
+  "tcga4_25": 0.889,
+  "tcga4_26": 0.889,
+  "tcga4_27": 0.778,
+  "tcga4_28": 0.778,
+  "tcga4_29": 1,
+  "tcga4_30": 0.778,
+  "tcga4_31": 1,
+  "tcga4_32": 1,
+  "tcga4_33": 0.667,
+  "tcga4_34": 0.889,
+  "tcga4_35": 0.667,
+  "tcga4_36": 0.889,
+  "tcga4_37": 0.667,
+  "tcga4_38": 0.667,
+  "tcga4_39": 0.778,
+  "tcga4_40": 0.889,
+  "tcga4_41": 0.889,
+  "tcga4_42": 0.889
+ },
+ "per_field": {
+  "procedure": 0.9,
+  "surgical_technique": 1.0,
+  "cancer_primary_site": 0.9,
+  "histology": 0.5,
+  "grade": 1.0,
+  "tumor_extent": 0.8,
+  "pt_category": 0.85,
+  "pn_category": 0.9,
+  "pm_category": 0.6
+ },
+ "errors": [
+  {
+   "doc": "tcga4_23",
+   "field": "histology",
+   "gold": "mixed_tubular_poorly_cohesive",
+   "pred": "tubular_adenocarcinoma",
+   "fld": "tubular_adenocarcinoma",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "15",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_23",
+   "field": "pt_category",
+   "gold": "t4a",
+   "pred": "t3",
+   "fld": "t4a",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "15",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_24",
+   "field": "procedure",
+   "gold": "partial_gastrectomy",
+   "pred": "total_gastrectomy",
+   "fld": "total_gastrectomy",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G2",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_24",
+   "field": "pt_category",
+   "gold": "t3",
+   "pred": "t2",
+   "fld": "t3",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G2",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_25",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "4",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G2",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_26",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_27",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "mucinous_adenocarcinoma",
+   "fld": "mucinous_adenocarcinoma",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "11",
+    "stated_pn": "n3a",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_27",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "11",
+    "stated_pn": "n3a",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_28",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "mixed_tubular_poorly_cohesive",
+   "fld": "mixed_tubular_poorly_cohesive",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "2",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_28",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "2",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_30",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "mucinous_adenocarcinoma",
+   "fld": "mucinous_adenocarcinoma",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "7",
+    "stated_pn": "n3a",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_30",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "7",
+    "stated_pn": "n3a",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_33",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "mixed_tubular_poorly_cohesive",
+   "fld": "mixed_tubular_poorly_cohesive",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "14",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_33",
+   "field": "tumor_extent",
+   "gold": "muscularis_mucosae",
+   "pred": "muscularis_propria",
+   "fld": "muscularis_propria",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "14",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_33",
+   "field": "pn_category",
+   "gold": "n2",
+   "pred": "n3a",
+   "fld": null,
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "14",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_34",
+   "field": "histology",
+   "gold": "mixed_tubular_poorly_cohesive",
+   "pred": "tubular_adenocarcinoma",
+   "fld": "tubular_adenocarcinoma",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "3",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_35",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "mixed_tubular_poorly_cohesive",
+   "fld": "mixed_tubular_poorly_cohesive",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "13",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_35",
+   "field": "tumor_extent",
+   "gold": "muscularis_propria",
+   "pred": "penetrate_subserosal_connective_tissue_no_serosa",
+   "fld": "penetrate_subserosal_connective_tissue_no_serosa",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "13",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_35",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "13",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_36",
+   "field": "pn_category",
+   "gold": "n2",
+   "pred": "n1",
+   "fld": "n1",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "2",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_37",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "papillary_adenocarcinoma",
+   "fld": "papillary_adenocarcinoma",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_37",
+   "field": "tumor_extent",
+   "gold": "penetrate_subserosal_connective_tissue_no_serosa",
+   "pred": "invades_serosa_without_adjacent_structure_invasion",
+   "fld": "invades_serosa_without_adjacent_structure_invasion",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_37",
+   "field": "pt_category",
+   "gold": "t3",
+   "pred": "t2",
+   "fld": "t4a",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_38",
+   "field": "cancer_primary_site",
+   "gold": "body",
+   "pred": "others",
+   "fld": "others",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_38",
+   "field": "histology",
+   "gold": "tubular_adenocarcinoma",
+   "pred": "mixed_tubular_poorly_cohesive",
+   "fld": "mixed_tubular_poorly_cohesive",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_38",
+   "field": "tumor_extent",
+   "gold": "penetrate_subserosal_connective_tissue_no_serosa",
+   "pred": "invades_serosa_without_adjacent_structure_invasion",
+   "fld": "invades_serosa_without_adjacent_structure_invasion",
+   "raw": {
+    "stated_pt": "t2",
+    "nodes_positive_total": "0",
+    "stated_pn": "n0",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_39",
+   "field": "cancer_primary_site",
+   "gold": "antrum",
+   "pred": "pylorus",
+   "fld": "pylorus",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "2",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_39",
+   "field": "pm_category",
+   "gold": "m0",
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "2",
+    "stated_pn": "n1",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_40",
+   "field": "histology",
+   "gold": "poorly_cohesive_carcinoma",
+   "pred": "mucinous_adenocarcinoma",
+   "fld": "mucinous_adenocarcinoma",
+   "raw": {
+    "stated_pt": "t4a",
+    "nodes_positive_total": "12",
+    "stated_pn": "n3a",
+    "stated_pm": "mx",
+    "pm_statement_present": "true",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_41",
+   "field": "procedure",
+   "gold": "partial_gastrectomy",
+   "pred": "total_gastrectomy",
+   "fld": "total_gastrectomy",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "4",
+    "stated_pn": "n2",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G2",
+    "surgical_approach": "not_stated"
+   }
+  },
+  {
+   "doc": "tcga4_42",
+   "field": "pm_category",
+   "gold": "m0",
+   "pred": "mx",
+   "fld": "mx",
+   "raw": {
+    "stated_pt": "t3",
+    "nodes_positive_total": "11",
+    "stated_pn": "n3",
+    "stated_pm": "null",
+    "pm_statement_present": "false",
+    "grade_words": "G3",
+    "surgical_approach": "not_stated"
+   }
+  }
+ ],
+ "frozen_sha": {
+  "guide": "b1b627963865aa87cc5aceed65f16c8b1e90ce22456efbec9761ebeae0e41d49",
+  "coder": "7b435acb997fe2046f3dfc4ba72b721b1998a7e1680f649e2fa3e0aad31bd63f",
+  "runner": "6303b9a78575a29782a59398b90604d16ebddf642dbc48373ee2bf7967667522",
+  "scorer": "fde77f8b969ec172b9faa8a75ed7a651144367bfb080e4317c16687ae4b5d1a1",
+  "audit": "6adc2b58847c5afe0eff4daab78795498c438c268a2494df7384e355cba91570"
+ },
+ "verdict_strict": "REJECT",
+ "filtered": {
+  "k": 20,
+  "mean": 0.8675,
+  "sd": 0.171,
+  "lb95": 0.8014,
+  "pass": false,
+  "p_boot": 0.152,
+  "excluded_units": 99
+ },
+ "verdict_filtered": "REJECT"
+}

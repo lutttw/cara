@@ -1,0 +1,565 @@
+{
+ "record": "STABILITY",
+ "created": "2026-12-08 13:05:35",
+ "prereg_sha256": "4cc12b45962412c1717ef22b394f5ae974b80c7f5f3d0e3fcef7e8e1c5f7ebf6",
+ "k": 2.0,
+ "clause": "(vi) Stability. A verdict is issued only where every acceptance operand's margin to its threshold exceeds twice that operand's bootstrap standard error; within that band the verdict is recorded as sample-dependent and no certificate is issued.",
+ "note": "post hoc evaluation on released operands; the clause was added on 2026-12-08 after the readings and changes no issued certificate",
+ "samples": {
+  "selection_set": {
+   "source": "runs/r16/A1_SELECTION_SE.json",
+   "operands_evaluated": [
+    "ii_strict"
+   ],
+   "arms": {
+    "d0": {
+     "strict": 0.616,
+     "margin_ii": -0.234,
+     "se_ii": 0.01022,
+     "ratio_ii": 22.8963,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "rand_raw": {
+     "strict": 0.964,
+     "margin_ii": 0.114,
+     "se_ii": 0.004955,
+     "ratio_ii": 23.0071,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "rand_rules": {
+     "strict": 0.965,
+     "margin_ii": 0.115,
+     "se_ii": 0.004812,
+     "ratio_ii": 23.8986,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "b6_raw": {
+     "strict": 0.84,
+     "margin_ii": -0.01,
+     "se_ii": 0.006757,
+     "ratio_ii": 1.4799,
+     "verdict_revised": null,
+     "stability": "sample_dependent"
+    },
+    "b6_rules": {
+     "strict": 0.845,
+     "margin_ii": -0.005,
+     "se_ii": 0.007126,
+     "ratio_ii": 0.7017,
+     "verdict_revised": null,
+     "stability": "sample_dependent"
+    },
+    "boot_raw": {
+     "strict": 0.911,
+     "margin_ii": 0.061,
+     "se_ii": 0.005947,
+     "ratio_ii": 10.2573,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "boot_rules": {
+     "strict": 0.921,
+     "margin_ii": 0.071,
+     "se_ii": 0.005542,
+     "ratio_ii": 12.8113,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "zo_raw": {
+     "strict": 0.936,
+     "margin_ii": 0.086,
+     "se_ii": 0.003309,
+     "ratio_ii": 25.9897,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "zo_rules": {
+     "strict": 0.94,
+     "margin_ii": 0.09,
+     "se_ii": 0.003373,
+     "ratio_ii": 26.6825,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "opro_raw": {
+     "strict": 0.375,
+     "margin_ii": -0.475,
+     "se_ii": 0.008017,
+     "ratio_ii": 59.2491,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "opro_rules": {
+     "strict": 0.392,
+     "margin_ii": -0.458,
+     "se_ii": 0.008148,
+     "ratio_ii": 56.2101,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "opro_rand_raw": {
+     "strict": 0.022,
+     "margin_ii": -0.828,
+     "se_ii": 0.006106,
+     "ratio_ii": 135.6043,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "opro_rand_rules": {
+     "strict": 0.024,
+     "margin_ii": -0.826,
+     "se_ii": 0.006463,
+     "ratio_ii": 127.8044,
+     "verdict_revised": null,
+     "stability": "stable"
+    },
+    "fused": {
+     "strict": 0.983,
+     "margin_ii": 0.133,
+     "se_ii": 0.004356,
+     "ratio_ii": 30.5326,
+     "verdict_revised": null,
+     "stability": "stable"
+    }
+   }
+  },
+  "e9": {
+   "source": "runs/E9/E9_OPERANDS.json",
+   "operands_evaluated": [
+    "i_eta",
+    "ii_strict",
+    "iv_guard"
+   ],
+   "arms": {
+    "d0": {
+     "prospective_strict": 0.6425,
+     "operands": {
+      "i_eta": {
+       "margin": 0.5,
+       "se": 0.0,
+       "ratio": null
+      },
+      "ii_strict": {
+       "margin": 0.2341,
+       "se": 0.010631,
+       "ratio": 22.0205
+      },
+      "iv_guard": {
+       "margin": 0.5115,
+       "se": 0.092174,
+       "ratio": 5.5493
+      }
+     },
+     "min_ratio": 5.5493,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "gold_demo": {
+     "prospective_strict": 0.9683,
+     "operands": {
+      "i_eta": {
+       "margin": 0.405,
+       "se": 0.01087,
+       "ratio": 37.2585
+      },
+      "ii_strict": {
+       "margin": 0.1139,
+       "se": 0.004836,
+       "ratio": 23.5525
+      },
+      "iv_guard": {
+       "margin": 0.3154,
+       "se": 0.018585,
+       "ratio": 16.9707
+      }
+     },
+     "min_ratio": 16.9707,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "handwritten": {
+     "prospective_strict": 0.8659,
+     "operands": {
+      "i_eta": {
+       "margin": 0.0713,
+       "se": 0.019513,
+       "ratio": 3.654
+      },
+      "ii_strict": {
+       "margin": 0.0096,
+       "se": 0.006662,
+       "ratio": 1.441
+      },
+      "iv_guard": {
+       "margin": 0.3231,
+       "se": 0.050094,
+       "ratio": 6.4499
+      }
+     },
+     "min_ratio": 1.441,
+     "borderline_prereg": false,
+     "stability": "sample_dependent"
+    },
+    "bootstrap": {
+     "prospective_strict": 0.9164,
+     "operands": {
+      "i_eta": {
+       "margin": 0.1888,
+       "se": 0.018069,
+       "ratio": 10.4488
+      },
+      "ii_strict": {
+       "margin": 0.0608,
+       "se": 0.00611,
+       "ratio": 9.9509
+      },
+      "iv_guard": {
+       "margin": 0.3897,
+       "se": 0.05897,
+       "ratio": 6.6084
+      }
+     },
+     "min_ratio": 6.6084,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "mindemo": {
+     "prospective_strict": 0.9301,
+     "operands": {
+      "i_eta": {
+       "margin": 0.2785,
+       "se": 0.012619,
+       "ratio": 22.0699
+      },
+      "ii_strict": {
+       "margin": 0.0859,
+       "se": 0.003322,
+       "ratio": 25.8579
+      },
+      "iv_guard": {
+       "margin": 0.3308,
+       "se": 0.039259,
+       "ratio": 8.4261
+      }
+     },
+     "min_ratio": 8.4261,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "opro": {
+     "prospective_strict": 0.3593,
+     "operands": {
+      "i_eta": {
+       "margin": 1.1681,
+       "se": 0.048214,
+       "ratio": 24.2274
+      },
+      "ii_strict": {
+       "margin": 0.4748,
+       "se": 0.007987,
+       "ratio": 59.4466
+      },
+      "iv_guard": {
+       "margin": 0.1192,
+       "se": 0.169833,
+       "ratio": 0.7019
+      }
+     },
+     "min_ratio": 0.7019,
+     "borderline_prereg": true,
+     "stability": "sample_dependent"
+    },
+    "opro_rand": {
+     "prospective_strict": 0.0233,
+     "operands": {
+      "i_eta": {
+       "margin": 2.2031,
+       "se": 0.063331,
+       "ratio": 34.7871
+      },
+      "ii_strict": {
+       "margin": 0.8275,
+       "se": 0.006115,
+       "ratio": 135.323
+      },
+      "iv_guard": {
+       "margin": 0.2513,
+       "se": 0.115041,
+       "ratio": 2.1844
+      }
+     },
+     "min_ratio": 2.1844,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "gold_demo_rule": {
+     "prospective_strict": 0.97,
+     "operands": {
+      "i_eta": {
+       "margin": 0.4097,
+       "se": 0.010543,
+       "ratio": 38.8599
+      },
+      "ii_strict": {
+       "margin": 0.1154,
+       "se": 0.004695,
+       "ratio": 24.5793
+      },
+      "iv_guard": {
+       "margin": 0.3051,
+       "se": 0.010236,
+       "ratio": 29.8066
+      }
+     },
+     "min_ratio": 24.5793,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "handwritten_rule": {
+     "prospective_strict": 0.8714,
+     "operands": {
+      "i_eta": {
+       "margin": 0.0932,
+       "se": 0.020108,
+       "ratio": 4.635
+      },
+      "ii_strict": {
+       "margin": 0.0052,
+       "se": 0.00702,
+       "ratio": 0.7407
+      },
+      "iv_guard": {
+       "margin": 0.2756,
+       "se": 0.038102,
+       "ratio": 7.2332
+      }
+     },
+     "min_ratio": 0.7407,
+     "borderline_prereg": true,
+     "stability": "sample_dependent"
+    },
+    "bootstrap_rule": {
+     "prospective_strict": 0.9256,
+     "operands": {
+      "i_eta": {
+       "margin": 0.231,
+       "se": 0.016486,
+       "ratio": 14.0119
+      },
+      "ii_strict": {
+       "margin": 0.071,
+       "se": 0.005713,
+       "ratio": 12.4278
+      },
+      "iv_guard": {
+       "margin": 0.2987,
+       "se": 0.015452,
+       "ratio": 19.3308
+      }
+     },
+     "min_ratio": 12.4278,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "mindemo_rule": {
+     "prospective_strict": 0.9352,
+     "operands": {
+      "i_eta": {
+       "margin": 0.2993,
+       "se": 0.011739,
+       "ratio": 25.4962
+      },
+      "ii_strict": {
+       "margin": 0.0904,
+       "se": 0.003371,
+       "ratio": 26.817
+      },
+      "iv_guard": {
+       "margin": 0.2859,
+       "se": 0.022991,
+       "ratio": 12.4353
+      }
+     },
+     "min_ratio": 12.4353,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "opro_rule": {
+     "prospective_strict": 0.3722,
+     "operands": {
+      "i_eta": {
+       "margin": 0.9958,
+       "se": 0.044743,
+       "ratio": 22.256
+      },
+      "ii_strict": {
+       "margin": 0.4583,
+       "se": 0.00814,
+       "ratio": 56.3022
+      },
+      "iv_guard": {
+       "margin": 0.25,
+       "se": 0.068071,
+       "ratio": 3.6726
+      }
+     },
+     "min_ratio": 3.6726,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "opro_rand_rule": {
+     "prospective_strict": 0.0243,
+     "operands": {
+      "i_eta": {
+       "margin": 1.9988,
+       "se": 0.057979,
+       "ratio": 34.4746
+      },
+      "ii_strict": {
+       "margin": 0.8257,
+       "se": 0.00647,
+       "ratio": 127.6198
+      },
+      "iv_guard": {
+       "margin": 0.6923,
+       "se": 0.021685,
+       "ratio": 31.9253
+      }
+     },
+     "min_ratio": 31.9253,
+     "borderline_prereg": false,
+     "stability": "stable"
+    },
+    "deployable": {
+     "prospective_strict": 0.9853,
+     "operands": {
+      "i_eta": {
+       "margin": 0.4421,
+       "se": 0.0136,
+       "ratio": 32.5074
+      },
+      "ii_strict": {
+       "margin": 0.1332,
+       "se": 0.004357,
+       "ratio": 30.5715
+      },
+      "iv_guard": {
+       "margin": 0.3,
+       "se": 0.0,
+       "ratio": null
+      }
+     },
+     "min_ratio": 30.5715,
+     "borderline_prereg": false,
+     "stability": "stable"
+    }
+   }
+  },
+  "v18": {
+   "source": "runs/V18/V18_OPERANDS.json",
+   "operands_evaluated": [
+    "ii_strict (SE derived from the recorded 95% interval)"
+   ],
+   "arms": {
+    "A:unrevised": {
+     "strict": 0.6333,
+     "margin_ii": -0.2167,
+     "se_ii_derived": 0.009235,
+     "ratio_ii": 23.465,
+     "stability": "stable"
+    },
+    "A:final": {
+     "strict": 0.9787,
+     "margin_ii": 0.1287,
+     "se_ii_derived": 0.002883,
+     "ratio_ii": 44.646,
+     "stability": "stable"
+    },
+    "A:final_rule": {
+     "strict": 0.9909,
+     "margin_ii": 0.1409,
+     "se_ii_derived": 0.002602,
+     "ratio_ii": 54.149,
+     "stability": "stable"
+    },
+    "A:fused": {
+     "strict": 0.7955,
+     "margin_ii": -0.0545,
+     "se_ii_derived": 0.012755,
+     "ratio_ii": 4.273,
+     "stability": "stable"
+    },
+    "B:unrevised": {
+     "strict": 0.6317,
+     "margin_ii": -0.2183,
+     "se_ii_derived": 0.010995,
+     "ratio_ii": 19.854,
+     "stability": "stable"
+    },
+    "B:final": {
+     "strict": 0.9701,
+     "margin_ii": 0.1201,
+     "se_ii_derived": 0.00449,
+     "ratio_ii": 26.749,
+     "stability": "stable"
+    },
+    "B:final_rule": {
+     "strict": 0.9897,
+     "margin_ii": 0.1397,
+     "se_ii_derived": 0.004082,
+     "ratio_ii": 34.226,
+     "stability": "stable"
+    },
+    "B:fused": {
+     "strict": 0.799,
+     "margin_ii": -0.051,
+     "se_ii_derived": 0.011582,
+     "ratio_ii": 4.403,
+     "stability": "stable"
+    }
+   }
+  },
+  "run11_gate": {
+   "source": "runs/real_gold/screening/V17_VERDICT.json",
+   "operand": "v_gate_mean",
+   "mean": 0.9264,
+   "sd": 0.1056,
+   "k": 100,
+   "se": 0.01056,
+   "margin": 0.0764,
+   "ratio": 7.235,
+   "stability": "stable"
+  }
+ },
+ "summary": {
+  "selection_set": {
+   "n": 14,
+   "stable": 12,
+   "sample_dependent": [
+    "b6_raw",
+    "b6_rules"
+   ],
+   "not_evaluated": []
+  },
+  "e9": {
+   "n": 14,
+   "stable": 11,
+   "sample_dependent": [
+    "handwritten",
+    "handwritten_rule",
+    "opro"
+   ],
+   "not_evaluated": []
+  },
+  "v18": {
+   "n": 8,
+   "stable": 8,
+   "sample_dependent": [],
+   "not_evaluated": []
+  },
+  "run11_gate": "stable"
+ }
+}

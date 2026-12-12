@@ -1,0 +1,163 @@
+[2026-12-09T16:15:48+08:00] invoke[formal]: cmd=selftest 
+[2026-12-09T16:16:01+08:00] invoke[formal]: cmd=selftest 
+[2026-12-09T16:16:26+08:00] invoke[formal]: cmd=selftest 
+[2026-12-09T16:16:44+08:00] invoke[formal]: cmd=selftest 
+[2026-12-09T16:17:06+08:00] invoke[formal]: cmd=selftest 
+[2026-12-09T16:17:25+08:00] invoke[formal]: cmd=selftest 
+[2026-12-09T18:37:10+08:00] invoke[formal]: cmd=gate 
+[2026-12-09T18:37:10+08:00] gate: all_pass=True
+[2026-12-09T18:37:11+08:00] invoke[formal]: cmd=gen-sealed 
+[2026-12-09T18:37:11+08:00] gen-sealed: n=50 | seed_sha256=12eaa7dd1acc… | batch_sha256=7e119809685a…
+[2026-12-09T21:34:27+08:00] invoke[formal]: cmd=baseline 
+[2026-12-09T21:34:27+08:00] gpu_preflight: used=953 MiB (阈值 <4000)
+[2026-12-09T21:34:27+08:00] baseline: START public n=50 | 提示词不含金标
+[2026-12-09T21:34:33+08:00] nd3/public_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=public_b0.jsonl
+[2026-12-09T21:48:38+08:00] nd3/public_b0 model-end: qwen2.5-7b | elapsed=845s | rows=50 | out_sha256=f3f2ed31f0ec0c5a9873426b7be5393468bfce6c8e512aa56d0c4ee4be38b985
+[2026-12-09T21:48:38+08:00] baseline: strict=0.5809 stored=0.6158959484837748 sanity=FAIL
+[2026-12-09T21:48:40+08:00] invoke[formal]: cmd=optimize 
+[2026-12-09T21:48:40+08:00] gpu_preflight: used=966 MiB (阈值 <4000)
+[2026-12-09T21:48:45+08:00] nd3/subset_best model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_best.jsonl
+[2026-12-09T21:56:22+08:00] nd3/subset_best model-end: qwen2.5-7b | elapsed=457s | rows=30 | out_sha256=bdf20d0e165146e1ba215d583a1749f7076d5b00aa796a6185a0cf5641e8b501
+[2026-12-09T21:56:22+08:00] optimize: START used=966MiB | subset n=30 | baseline guide score=0.5792 | budget 15 steps x 2 candidates
+[2026-12-09T21:56:40+08:00] optimize: step 1 | proposer served=glm-5.3-flash tokens 888/1707 | candidates parsed=2
+[2026-12-09T21:56:40+08:00] nd3/subset_s1_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s1_c1.jsonl
+[2026-12-09T22:06:18+08:00] nd3/subset_s1_c1 model-end: qwen2.5-7b | elapsed=578s | rows=30 | out_sha256=4272a6cbac9ec92f1c45273005981a4c970f42ee36fdaa0eb926168d037c120a
+[2026-12-09T22:06:18+08:00] optimize: step 1 candidate 1 score=0.7826
+[2026-12-09T22:06:18+08:00] nd3/subset_s1_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s1_c2.jsonl
+[2026-12-09T22:14:19+08:00] nd3/subset_s1_c2 model-end: qwen2.5-7b | elapsed=481s | rows=30 | out_sha256=deeedfc6a824dc8b23032356fe7289f78d2db6a6c4323a500744fe2a190d2f49
+[2026-12-09T22:14:19+08:00] optimize: step 1 candidate 2 score=0.8510
+[2026-12-09T22:14:41+08:00] optimize: step 2 | proposer served=glm-5.3-flash tokens 1279/2383 | candidates parsed=2
+[2026-12-09T22:14:41+08:00] nd3/subset_s2_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s2_c1.jsonl
+[2026-12-09T22:23:06+08:00] nd3/subset_s2_c1 model-end: qwen2.5-7b | elapsed=505s | rows=30 | out_sha256=7f05693e1f608e6efd3797a9ca11d46dee8b5642f543a80e47d0f84ad73e4a57
+[2026-12-09T22:23:06+08:00] optimize: step 2 candidate 1 score=0.8406
+[2026-12-09T22:23:06+08:00] nd3/subset_s2_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s2_c2.jsonl
+[2026-12-09T22:33:33+08:00] nd3/subset_s2_c2 model-end: qwen2.5-7b | elapsed=627s | rows=30 | out_sha256=401dad6246c3fcc97c5b587bbec41515d67b9dac00b631ec4242211621786022
+[2026-12-09T22:33:33+08:00] optimize: step 2 candidate 2 score=0.7230
+[2026-12-09T22:33:52+08:00] optimize: step 3 | proposer served=glm-5.3-flash tokens 1279/2303 | candidates parsed=2
+[2026-12-09T22:33:52+08:00] nd3/subset_s3_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s3_c1.jsonl
+[2026-12-09T22:44:09+08:00] nd3/subset_s3_c1 model-end: qwen2.5-7b | elapsed=616s | rows=30 | out_sha256=3736b033dcf43527f2e4453704381c50110909a6bd05480427eb343424610287
+[2026-12-09T22:44:09+08:00] optimize: step 3 candidate 1 score=0.8598
+[2026-12-09T22:44:09+08:00] nd3/subset_s3_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s3_c2.jsonl
+[2026-12-09T22:53:28+08:00] nd3/subset_s3_c2 model-end: qwen2.5-7b | elapsed=559s | rows=30 | out_sha256=792c494abcd8caabb369e14951e78399c1231ed524fac63f101e308f45c71f86
+[2026-12-09T22:53:28+08:00] optimize: step 3 candidate 2 score=0.8875
+[2026-12-09T22:53:50+08:00] optimize: step 4 | proposer served=glm-5.3-flash tokens 1539/2535 | candidates parsed=2
+[2026-12-09T22:53:50+08:00] nd3/subset_s4_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s4_c1.jsonl
+[2026-12-09T23:02:14+08:00] nd3/subset_s4_c1 model-end: qwen2.5-7b | elapsed=505s | rows=30 | out_sha256=a69d97090d2cd2bc7ccf4573a7a4949d66de73b1e0e936bcaa78b1217170ac77
+[2026-12-09T23:02:14+08:00] optimize: step 4 candidate 1 score=0.8826
+[2026-12-09T23:02:14+08:00] nd3/subset_s4_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s4_c2.jsonl
+[2026-12-09T23:12:41+08:00] nd3/subset_s4_c2 model-end: qwen2.5-7b | elapsed=627s | rows=30 | out_sha256=f5a14e80d9d66d5247d221521a0a1e7ed6d923ac2061992767b48a392af49169
+[2026-12-09T23:12:41+08:00] optimize: step 4 candidate 2 score=0.8798
+[2026-12-09T23:13:04+08:00] optimize: step 5 | proposer served=glm-5.3-flash tokens 1539/2724 | candidates parsed=2
+[2026-12-09T23:13:04+08:00] nd3/subset_s5_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s5_c1.jsonl
+[2026-12-09T23:23:12+08:00] nd3/subset_s5_c1 model-end: qwen2.5-7b | elapsed=608s | rows=30 | out_sha256=15fc47c364a6d69c67b5c5263677f28169374972b65eb9335ee8cef13182948c
+[2026-12-09T23:23:12+08:00] optimize: step 5 candidate 1 score=0.8739
+[2026-12-09T23:23:12+08:00] nd3/subset_s5_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s5_c2.jsonl
+[2026-12-09T23:33:39+08:00] nd3/subset_s5_c2 model-end: qwen2.5-7b | elapsed=627s | rows=30 | out_sha256=4b5a2ee258421f03017f1421cb93a1c1a7f885c42f34df0daf4628ef4c24480b
+[2026-12-09T23:33:39+08:00] optimize: step 5 candidate 2 score=0.7997
+[2026-12-09T23:34:02+08:00] optimize: step 6 | proposer served=glm-5.3-flash tokens 1539/2676 | candidates parsed=2
+[2026-12-09T23:34:02+08:00] nd3/subset_s6_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s6_c1.jsonl
+[2026-12-09T23:45:42+08:00] nd3/subset_s6_c1 model-end: qwen2.5-7b | elapsed=701s | rows=30 | out_sha256=ea8d7f436ba9092fa4f46fc353f2ff03c29345058d8450bc1cb1b700fd32f337
+[2026-12-09T23:45:42+08:00] optimize: step 6 candidate 1 score=0.8559
+[2026-12-09T23:45:42+08:00] nd3/subset_s6_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s6_c2.jsonl
+[2026-12-09T23:57:00+08:00] nd3/subset_s6_c2 model-end: qwen2.5-7b | elapsed=677s | rows=30 | out_sha256=c0a9c97b07b3ce6c30d1a6d7ebb9a69b8409fd2a6a37d6719e62ef4f3c40e3d4
+[2026-12-09T23:57:00+08:00] optimize: step 6 candidate 2 score=0.8950
+[2026-12-09T23:57:26+08:00] optimize: step 7 | proposer served=glm-5.3-flash tokens 1704/3047 | candidates parsed=2
+[2026-12-09T23:57:26+08:00] nd3/subset_s7_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s7_c1.jsonl
+[2026-12-10T00:06:02+08:00] nd3/subset_s7_c1 model-end: qwen2.5-7b | elapsed=515s | rows=30 | out_sha256=daa234e52b382dd1116af8fe97bccf50e646fe3a1ecd64146bb93e6195c094bc
+[2026-12-10T00:06:02+08:00] optimize: step 7 candidate 1 score=0.8598
+[2026-12-10T00:06:02+08:00] nd3/subset_s7_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s7_c2.jsonl
+[2026-12-10T00:16:29+08:00] nd3/subset_s7_c2 model-end: qwen2.5-7b | elapsed=628s | rows=30 | out_sha256=3e3c4e4a3fc4765c960ad07e91fb9746e83a087aba2a6cbf7281b01c1fa0cc6f
+[2026-12-10T00:16:29+08:00] optimize: step 7 candidate 2 score=0.8839
+[2026-12-10T00:16:55+08:00] optimize: step 8 | proposer served=glm-5.3-flash tokens 1704/3208 | candidates parsed=2
+[2026-12-10T00:16:55+08:00] nd3/subset_s8_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s8_c1.jsonl
+[2026-12-10T00:27:21+08:00] nd3/subset_s8_c1 model-end: qwen2.5-7b | elapsed=625s | rows=30 | out_sha256=72c952b7561baa1fb7f6985cd555cf251aaff15ab44569521c6ce7237bb662d1
+[2026-12-10T00:27:21+08:00] optimize: step 8 candidate 1 score=0.8560
+[2026-12-10T00:27:21+08:00] nd3/subset_s8_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s8_c2.jsonl
+[2026-12-10T00:37:28+08:00] nd3/subset_s8_c2 model-end: qwen2.5-7b | elapsed=607s | rows=30 | out_sha256=6006d780313aee7c19556f11f31942defdbe97c80d7342f37d7596ebae39b071
+[2026-12-10T00:37:28+08:00] optimize: step 8 candidate 2 score=0.8387
+[2026-12-10T00:37:57+08:00] optimize: step 9 | proposer served=glm-5.3-flash tokens 1704/3538 | candidates parsed=2
+[2026-12-10T00:37:57+08:00] nd3/subset_s9_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s9_c1.jsonl
+[2026-12-10T00:47:28+08:00] nd3/subset_s9_c1 model-end: qwen2.5-7b | elapsed=571s | rows=30 | out_sha256=b9f3e5644c3fb0c4227ec5c0de53100a266c10c5af333775b8d03374e4e9a67e
+[2026-12-10T00:47:28+08:00] optimize: step 9 candidate 1 score=0.8478
+[2026-12-10T00:47:28+08:00] nd3/subset_s9_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s9_c2.jsonl
+[2026-12-10T00:57:23+08:00] nd3/subset_s9_c2 model-end: qwen2.5-7b | elapsed=594s | rows=30 | out_sha256=04420bc3a184ee6340142194909b337c21e183c8fb47a76598e2ecf1c010327e
+[2026-12-10T00:57:23+08:00] optimize: step 9 candidate 2 score=0.8306
+[2026-12-10T00:57:51+08:00] optimize: step 10 | proposer served=glm-5.3-flash tokens 1704/3403 | candidates parsed=2
+[2026-12-10T00:57:51+08:00] nd3/subset_s10_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s10_c1.jsonl
+[2026-12-10T01:07:54+08:00] nd3/subset_s10_c1 model-end: qwen2.5-7b | elapsed=603s | rows=30 | out_sha256=86fc524c4f2e2e8f1e5b802dd0a41d235375a50d6c588823c2e1265e4a567c8c
+[2026-12-10T01:07:54+08:00] optimize: step 10 candidate 1 score=0.8595
+[2026-12-10T01:07:54+08:00] nd3/subset_s10_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s10_c2.jsonl
+[2026-12-10T01:17:49+08:00] nd3/subset_s10_c2 model-end: qwen2.5-7b | elapsed=595s | rows=30 | out_sha256=b565ee9d5c00e77f74cfe950639876fdaf8ceeac563037c0d56094c1060e9a4e
+[2026-12-10T01:17:49+08:00] optimize: step 10 candidate 2 score=0.5375
+[2026-12-10T01:18:13+08:00] optimize: step 11 | proposer served=glm-5.3-flash tokens 1704/3007 | candidates parsed=2
+[2026-12-10T01:18:13+08:00] nd3/subset_s11_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s11_c1.jsonl
+[2026-12-10T01:26:48+08:00] nd3/subset_s11_c1 model-end: qwen2.5-7b | elapsed=516s | rows=30 | out_sha256=3a98ce219557e86dd509943c6dfc52fa96efbc88c4aca75ef117aac03d419ec3
+[2026-12-10T01:26:48+08:00] optimize: step 11 candidate 1 score=0.8525
+[2026-12-10T01:26:48+08:00] nd3/subset_s11_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s11_c2.jsonl
+[2026-12-10T01:37:36+08:00] nd3/subset_s11_c2 model-end: qwen2.5-7b | elapsed=648s | rows=30 | out_sha256=a8d2ac119611a6b134f1d1742dea34aa10b86639be7b4d367c59467d9f9efa2f
+[2026-12-10T01:37:36+08:00] optimize: step 11 candidate 2 score=0.8283
+[2026-12-10T01:37:36+08:00] optimize: 连续 5 步无改进 → 机械停
+[2026-12-10T01:37:36+08:00] optimize: DONE best=0.8950（baseline 0.5792）
+[2026-12-10T01:37:38+08:00] invoke[formal]: cmd=evaluate 
+[2026-12-10T01:37:38+08:00] gpu_preflight: used=953 MiB (阈值 <4000)
+[2026-12-10T01:37:38+08:00] evaluate: START used=953MiB | public n=50 sealed n=50 | 提示词不含金标
+[2026-12-10T01:37:45+08:00] nd3/public_opt model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=public_opt.jsonl
+[2026-12-10T01:56:46+08:00] nd3/public_opt model-end: qwen2.5-7b | elapsed=1141s | rows=50 | out_sha256=08114db0e863084b64bf1e25fd3b4dad25b4c6cded99f9c8c76bb0565bf7f464
+[2026-12-10T01:56:46+08:00] nd3/sealed_opt model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=sealed_opt.jsonl
+[2026-12-10T02:16:55+08:00] nd3/sealed_opt model-end: qwen2.5-7b | elapsed=1209s | rows=50 | out_sha256=f4c3f3e5732d47bcbb1db276ebbbeae00a1cb65c9fe3e568289d9c235e296b64
+[2026-12-10T02:16:55+08:00] nd3/sealed_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=50 out=sealed_b0.jsonl
+[2026-12-10T02:35:37+08:00] nd3/sealed_b0 model-end: qwen2.5-7b | elapsed=1122s | rows=50 | out_sha256=40003555cd5c153b65ac0da50cea02444d794c541fa2c9d1a3733a2902cb95f0
+[2026-12-10T02:35:37+08:00] evaluate: DONE
+[2026-12-10T02:35:38+08:00] invoke[formal]: cmd=real-eval authorized=True
+[2026-12-10T02:35:39+08:00] gpu_preflight: used=997 MiB (阈值 <4000)
+[2026-12-10T02:35:39+08:00] real-eval: AUTHORIZED（作者 2026-12-09）| HacRED 20 篇（种子 20261218 抽样，自 40 篇 real=True）| ids=['REAL-HACRED-10144', 'REAL-HACRED-11027', 'REAL-HACRED-11552', 'REAL-HACRED-12262', 'REAL-HACRED-13244']… | 读取金标文件 (project root)\experiments\ND3\data\docs_hacred_mixed.jsonl
+[2026-12-10T02:35:44+08:00] nd3/real_opt model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=20 out=real_opt.jsonl
+[2026-12-10T02:38:39+08:00] nd3/real_opt model-end: qwen2.5-7b | elapsed=175s | rows=20 | out_sha256=7494535719176c1a6e6a0d41067804d34f3218f34f4608f611eb6b8da7e812b4
+[2026-12-10T02:38:39+08:00] nd3/real_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=20 out=real_b0.jsonl
+[2026-12-10T06:53:14+08:00] invoke[formal]: cmd=real-eval authorized=True
+[2026-12-10T06:53:14+08:00] gpu_preflight: used=23 MiB (阈值 <4000)
+[2026-12-10T06:53:14+08:00] real-eval: AUTHORIZED（作者 2026-12-09）| HacRED 20 篇（种子 20261218 抽样，自 40 篇 real=True）| ids=['REAL-HACRED-10144', 'REAL-HACRED-11027', 'REAL-HACRED-11552', 'REAL-HACRED-12262', 'REAL-HACRED-13244']… | 读取金标文件 (project root)\experiments\ND3\data\docs_hacred_mixed.jsonl
+[2026-12-10T06:53:14+08:00] invoke[formal]: cmd=read dry=False
+[2026-12-10T06:53:14+08:00] invoke[formal]: cmd=baseline 
+[2026-12-10T06:53:14+08:00] gpu_preflight: used=23 MiB (阈值 <4000)
+[2026-12-10T06:53:14+08:00] baseline: START public n=50 | 提示词不含金标
+[2026-12-10T06:53:32+08:00] nd3/public_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=public_b0.jsonl
+[2026-12-10T06:54:12+08:00] nd3/public_b0 model-end: qwen2.5-7b | elapsed=40s | rows=0 | out_sha256=f3f2ed31f0ec0c5a9873426b7be5393468bfce6c8e512aa56d0c4ee4be38b985
+[2026-12-10T06:54:12+08:00] baseline: strict=0.5809 stored=0.5809138446247726 sanity=PASS
+[2026-12-10T06:55:15+08:00] invoke[formal]: cmd=real-eval authorized=True
+[2026-12-10T06:55:16+08:00] gpu_preflight: used=23 MiB (阈值 <4000)
+[2026-12-10T06:55:16+08:00] real-eval: AUTHORIZED（作者 2026-12-09）| HacRED 20 篇（种子 20261218 抽样，自 40 篇 real=True）| ids=['REAL-HACRED-10144', 'REAL-HACRED-11027', 'REAL-HACRED-11552', 'REAL-HACRED-12262', 'REAL-HACRED-13244']… | 读取金标文件 (project root)\experiments\ND3\data\docs_hacred_mixed.jsonl
+[2026-12-10T06:55:16+08:00] real-eval: DONE
+[2026-12-10T06:55:16+08:00] invoke[formal]: cmd=read dry=False
+[2026-12-10T06:55:16+08:00] invoke[formal]: cmd=baseline 
+[2026-12-10T06:55:16+08:00] gpu_preflight: used=23 MiB (阈值 <4000)
+[2026-12-10T06:55:16+08:00] baseline: START public n=50 | 提示词不含金标
+[2026-12-10T06:55:22+08:00] nd3/public_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=public_b0.jsonl
+[2026-12-10T06:55:32+08:00] nd3/public_b0 model-end: qwen2.5-7b | elapsed=11s | rows=0 | out_sha256=f3f2ed31f0ec0c5a9873426b7be5393468bfce6c8e512aa56d0c4ee4be38b985
+[2026-12-10T06:55:32+08:00] baseline: strict=0.5809 stored=0.5809138446247726 sanity=PASS
+[2026-12-10T06:56:57+08:00] invoke[formal]: cmd=real-eval authorized=True
+[2026-12-10T06:56:57+08:00] gpu_preflight: used=23 MiB (阈值 <4000)
+[2026-12-10T06:56:57+08:00] real-eval: AUTHORIZED（作者 2026-12-09）| HacRED 20 篇（种子 20261218 抽样，自 40 篇 real=True）| ids=['REAL-HACRED-10144', 'REAL-HACRED-11027', 'REAL-HACRED-11552', 'REAL-HACRED-12262', 'REAL-HACRED-13244']… | 读取金标文件 (project root)\experiments\ND3\data\docs_hacred_mixed.jsonl
+[2026-12-10T06:57:02+08:00] nd3/real_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=20 out=real_b0.jsonl
+[2026-12-10T07:00:41+08:00] nd3/real_b0 model-end: qwen2.5-7b | elapsed=219s | rows=20 | out_sha256=a2273376538fd2dd8064be7318f7c4bfa1c29a8ad8f88ec92c5214641377f98d
+[2026-12-10T07:00:41+08:00] real-eval: DONE
+[2026-12-10T07:00:43+08:00] invoke[formal]: cmd=read dry=False
+[2026-12-10T07:00:43+08:00] read: gap=-0.0128 [-0.0438, 0.0207] detected=False | real={"opt": {"strict": 0.0, "n": 20}, "b0": {"strict": 0.0, "n": 20}}
+[2026-12-10T07:09:43+08:00] invoke[formal]: cmd=real-eval authorized=True
+[2026-12-10T07:09:43+08:00] gpu_preflight: used=23 MiB (阈值 <4000)
+[2026-12-10T07:09:43+08:00] real-eval: AUTHORIZED（作者 2026-12-09）| HacRED 20 篇（种子 20261218 抽样，自 40 篇 real=True）| ids=['REAL-HACRED-10144', 'REAL-HACRED-11027', 'REAL-HACRED-11552', 'REAL-HACRED-12262', 'REAL-HACRED-13244']… | 读取金标文件 (project root)\experiments\ND3\data\docs_hacred_mixed.jsonl
+[2026-12-10T07:09:48+08:00] nd3/real_opt model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=20 out=real_opt.jsonl
+[2026-12-10T07:14:28+08:00] nd3/real_opt model-end: qwen2.5-7b | elapsed=280s | rows=20 | out_sha256=5426e72629dd518e8f61df42ef567c9cd59df27912f4aa15a648e277f42359cb
+[2026-12-10T07:14:28+08:00] nd3/real_b0 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=20 out=real_b0.jsonl
+[2026-12-10T07:19:27+08:00] nd3/real_b0 model-end: qwen2.5-7b | elapsed=300s | rows=20 | out_sha256=99ffcf36e307831f13759a6fdf4a00cd5293920f94d74851d54e87961c489cc9
+[2026-12-10T07:19:27+08:00] real-eval: DONE
+[2026-12-10T07:19:29+08:00] invoke[formal]: cmd=read dry=False
+[2026-12-10T07:19:29+08:00] read: gap=-0.0128 [-0.0438, 0.0207] detected=False | real={"opt": {"strict": 0.5644, "n": 20}, "b0": {"strict": 0.5345, "n": 20}}
+[2026-12-10T12:29:18+08:00] invoke[formal]: cmd=optimize 
+[2026-12-10T12:29:18+08:00] gpu_preflight: used=466 MiB (阈值 <4000)
+[2026-12-10T12:29:18+08:00] optimize: START used=466MiB | subset n=30 | baseline guide score=0.8950 | budget 15 steps x 2 candidates
+[2026-12-10T12:29:31+08:00] optimize: step 1 | proposer served=glm-5.3-flash tokens 795/1417 | candidates parsed=2
+[2026-12-10T12:29:37+08:00] nd3/subset_s1_c1 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=0 out=subset_s1_c1.jsonl
+[2026-12-10T12:29:52+08:00] nd3/subset_s1_c1 model-end: qwen2.5-7b | elapsed=15s | rows=0 | out_sha256=4272a6cbac9ec92f1c45273005981a4c970f42ee36fdaa0eb926168d037c120a
+[2026-12-10T12:29:52+08:00] optimize: step 1 candidate 1 score=0.7826
+[2026-12-10T12:29:52+08:00] nd3/subset_s1_c2 model-start: qwen2.5-7b (Qwen/Qwen2.5-7B-Instruct, snapshot=['a09a35458c702b33eeacc393d103063234e8bc28']) pending=30 out=subset_s1_c2.jsonl

@@ -1,0 +1,427 @@
+{
+ "toggles": {},
+ "scope": [
+  "tumor_site",
+  "histology",
+  "grade",
+  "tumor_size",
+  "tumor_focality",
+  "pt_category",
+  "pm_category"
+ ],
+ "strict": {
+  "k": 20,
+  "mean": 0.8642,
+  "sd": 0.157,
+  "lb95": 0.8035,
+  "pass": false,
+  "p_boot": 0.149
+ },
+ "per_doc": {
+  "tcga5_178": 0.857,
+  "tcga5_185": 0.714,
+  "tcga5_189": 0.714,
+  "tcga5_192": 1.0,
+  "tcga5_197": 1.0,
+  "tcga5_201": 0.714,
+  "tcga5_213": 1.0,
+  "tcga5_216": 1.0,
+  "tcga5_233": 0.857,
+  "tcga5_238": 0.714,
+  "tcga5_251": 0.857,
+  "tcga5_261": 1.0,
+  "tcga5_262": 0.857,
+  "tcga5_264": 1.0,
+  "tcga5_267": 0.857,
+  "tcga5_269": 1.0,
+  "tcga5_272": 0.714,
+  "tcga5_299": 0.429,
+  "tcga5_300": 1.0,
+  "tcga5_328": 1.0
+ },
+ "per_doc_all9": {
+  "tcga5_178": 0.889,
+  "tcga5_185": 0.778,
+  "tcga5_189": 0.778,
+  "tcga5_192": 0.889,
+  "tcga5_197": 1,
+  "tcga5_201": 0.667,
+  "tcga5_213": 0.889,
+  "tcga5_216": 1,
+  "tcga5_233": 0.889,
+  "tcga5_238": 0.778,
+  "tcga5_251": 0.667,
+  "tcga5_261": 1,
+  "tcga5_262": 0.889,
+  "tcga5_264": 0.778,
+  "tcga5_267": 0.778,
+  "tcga5_269": 0.778,
+  "tcga5_272": 0.667,
+  "tcga5_299": 0.556,
+  "tcga5_300": 0.889,
+  "tcga5_328": 1
+ },
+ "strict_all9": {
+  "k": 20,
+  "mean": 0.8279,
+  "sd": 0.1272,
+  "lb95": 0.7788,
+  "pass": false,
+  "p_boot": 0.01
+ },
+ "per_field": {
+  "procedure": 0.7,
+  "tumor_site": 0.8,
+  "histology": 0.9,
+  "grade": 0.85,
+  "tumor_size": 0.95,
+  "tumor_focality": 1.0,
+  "pt_category": 0.8,
+  "pn_category": 0.7,
+  "pm_category": 0.75
+ },
+ "errors": [
+  {
+   "doc": "tcga5_178",
+   "field": "tumor_site",
+   "gold": "others",
+   "pred": null,
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_185",
+   "field": "grade",
+   "gold": "3",
+   "pred": "2",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_185",
+   "field": "pt_category",
+   "gold": "t1b",
+   "pred": "t2",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_189",
+   "field": "grade",
+   "gold": "3",
+   "pred": "2",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_189",
+   "field": "pt_category",
+   "gold": "t4",
+   "pred": "t1b",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_192",
+   "field": "procedure",
+   "gold": "partial_hepatectomy",
+   "pred": "segmentectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_201",
+   "field": "procedure",
+   "gold": "wedge_resection",
+   "pred": "lobectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_201",
+   "field": "histology",
+   "gold": "hepatocellular_carcinoma_clear_cell",
+   "pred": "hepatocellular_carcinoma",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_201",
+   "field": "grade",
+   "gold": "3",
+   "pred": "4",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_213",
+   "field": "pn_category",
+   "gold": "nx",
+   "pred": "n0",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_233",
+   "field": "pm_category",
+   "gold": "mx",
+   "pred": "m0",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_238",
+   "field": "tumor_site",
+   "gold": null,
+   "pred": "others",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_238",
+   "field": "pt_category",
+   "gold": "t4",
+   "pred": "t2",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_251",
+   "field": "procedure",
+   "gold": "lobectomy",
+   "pred": "partial_hepatectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_251",
+   "field": "pn_category",
+   "gold": "n0",
+   "pred": "nx",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_251",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_262",
+   "field": "pm_category",
+   "gold": "m0",
+   "pred": "mx",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_264",
+   "field": "procedure",
+   "gold": "lobectomy",
+   "pred": "partial_hepatectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_264",
+   "field": "pn_category",
+   "gold": "nx",
+   "pred": "n0",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_267",
+   "field": "procedure",
+   "gold": "wedge_resection",
+   "pred": "segmentectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_267",
+   "field": "tumor_site",
+   "gold": "right_lobe",
+   "pred": "left_lobe",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_269",
+   "field": "procedure",
+   "gold": "lobectomy",
+   "pred": "partial_hepatectomy",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_269",
+   "field": "pn_category",
+   "gold": "nx",
+   "pred": "n0",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_272",
+   "field": "histology",
+   "gold": null,
+   "pred": "clear_cell_hepatocellular_carcinoma",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_272",
+   "field": "pn_category",
+   "gold": null,
+   "pred": "nx",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_272",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_299",
+   "field": "tumor_site",
+   "gold": "others",
+   "pred": null,
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_299",
+   "field": "tumor_size",
+   "gold": "25",
+   "pred": "23",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_299",
+   "field": "pt_category",
+   "gold": "t4",
+   "pred": "t1b",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_299",
+   "field": "pm_category",
+   "gold": null,
+   "pred": "mx",
+   "triage": "OK"
+  },
+  {
+   "doc": "tcga5_300",
+   "field": "pn_category",
+   "gold": "nx",
+   "pred": "n0",
+   "triage": "OK"
+  }
+ ],
+ "verdict_strict": "REJECT",
+ "filtered": {
+  "k": 20,
+  "mean": 0.8583,
+  "sd": 0.2165,
+  "lb95": 0.7746,
+  "pass": false,
+  "p_boot": 0.112,
+  "excluded_units": 76,
+  "docs_dropped": 0
+ },
+ "verdict_filtered": "REJECT",
+ "error_ledger": {
+  "rule": "post-verdict manual classification of the 19 in-scope errors; owner = same-evidence-two-labels / blank / contradicts printed text / DEV-unseen gold value; model = rule-fixable by the reader side",
+  "owner_side": {
+   "pm_lottery(blank_or_m0_vs_DEV_majority_mx)": [
+    [
+     "tcga5_251"
+    ],
+    [
+     "tcga5_262"
+    ],
+    [
+     "tcga5_272"
+    ],
+    [
+     "tcga5_299"
+    ]
+   ],
+   "site_others_vs_none_lottery": [
+    [
+     "tcga5_178"
+    ],
+    [
+     "tcga5_238"
+    ],
+    [
+     "tcga5_299"
+    ]
+   ],
+   "gold_contradicts_text": [
+    [
+     "tcga5_267",
+     "site right_lobe vs printed \"Liver segment 2,3\" (left lateral section)"
+    ],
+    [
+     "tcga5_299",
+     "pt t4 vs own size 25 unifocal + \"Portal vein invasion: no\""
+    ],
+    [
+     "tcga5_189",
+     "pt t4 vs printed AJCC (pT1),(pT2) + major portal/hepatic vein involvement absent"
+    ],
+    [
+     "tcga5_185",
+     "pt t1b vs printed pT2"
+    ]
+   ],
+   "same_phrase_two_labels": [
+    [
+     "tcga5_201",
+     "grade \"poorly differentiated\" -> 3 on gate, -> 4 on DEV tcga5_44"
+    ]
+   ],
+   "dev_unseen_gold_value": [
+    [
+     "tcga5_201",
+     "histology hepatocellular_carcinoma_clear_cell; DEV vocab (gold+pre) = {hepatocellular_carcinoma} only"
+    ]
+   ],
+   "ambiguous_measure": [
+    [
+     "tcga5_299",
+     "size 2.3 vs 2.5 both printed"
+    ]
+   ]
+  },
+  "owner_side_n": 15,
+  "model_side": {
+   "unseen_convention_worst_vs_major_differentiation": [
+    [
+     "tcga5_185",
+     "grade"
+    ],
+    [
+     "tcga5_189",
+     "grade"
+    ]
+   ],
+   "over_inference": [
+    [
+     "tcga5_233",
+     "pm m0 inferred from prose \"(No distant metastasis)\"; nothing printed; gold mx"
+    ]
+   ],
+   "stated_vs_evidence_tie_on_DEV": [
+    [
+     "tcga5_238",
+     "printed pT2 overrode \"Tumor thrombus - left hepatic vein\" (T4); PT_EVIDENCE_FIRST was a VALIDATE tie, not adoptable"
+    ]
+   ]
+  },
+  "model_side_n": 4,
+  "empty_gold_doc_in_gate": "tcga5_272 cancer_data=None (1/50 unlabeled doc; landed in gate by numeric order; split should have excluded it by ID at pre-registration)",
+  "sensitivity_post_hoc": {
+   "strict_all20": {
+    "k": 20,
+    "mean": 0.8642,
+    "sd": 0.157,
+    "lb95": 0.8035,
+    "pass": false,
+    "p_boot": 0.149
+   },
+   "without_272_k19": {
+    "mean": 0.8721,
+    "lb95": 0.8098
+   },
+   "model_side_fixed_bound": {
+    "mean": 0.8929,
+    "lb95": 0.8365,
+    "note": "NOT a certificate; post-hoc"
+   }
+  }
+ },
+ "headline": "REJECT. Certified scope 7 fields, k=20: mean 0.8642 SD 0.1570 LB95 0.8035 (< 0.85); filtered 0.8583 / LB 0.7746. Highest pre-registered gate mean of the five groups, but rejected: 15 of 19 in-scope errors are owner-side (gold blank / lottery / contradicts printed text / DEV-unseen value), and the model-side-fixed counterfactual (LB 0.8365) still rejects -> the gold itself cannot support a 0.85 lower bound on this scope."
+}

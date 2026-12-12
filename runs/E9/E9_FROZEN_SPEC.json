@@ -1,0 +1,370 @@
+{
+ "run": "E9",
+ "dry_spec": false,
+ "frozen_at": "2026-12-06T18:36:38+08:00",
+ "prereg": {
+  "path": "<workdir>/E9_matrix_fresh/E9_PREREG.md",
+  "sha256": "786e15874463f4fabde77987c7874240fc01913bf9338e2a7e84dae23e286f0b"
+ },
+ "statement": {
+  "path": "<workdir>/E9_matrix_fresh/E9_CONVENTION_STATEMENT_SIGNED.md",
+  "sha256": "a9dfa3bd99b41c72714e42b211755b5d7b8980a6aca0e0d248ceb35215c845cf",
+  "signed": true
+ },
+ "generator": {
+  "source": {
+   "path": "<source-workdir>/src/gen_documents_civilian.py",
+   "sha256": "625d9d9eb77b9fe49946b75f1c9153457f6aa71f9e194b7bc3ca531a8b57dd33"
+  },
+  "copy_used": {
+   "path": "<workdir>/E9_matrix_fresh/gen_e9.py",
+   "sha256": "6b767a1bf27e553574d3ce8cfd4ecb53db92d31a69feb0b9a39efccfbbbd496b"
+  },
+  "seed": 20261208,
+  "note": "逐字副本，仅改 4 行（种子、输出目录、报告路径、词表根）——make_generator_copy 断言"
+ },
+ "reference": {
+  "docs_all": {
+   "path": "<workdir>/E9_matrix_fresh/e9_docs_all.jsonl",
+   "sha256": "25f15923bfbabdc27c0b270133819fee2a0338f5fca2e38c93d819bee9af6f50"
+  },
+  "dedupe_report": {
+   "path": "<workdir>/E9_matrix_fresh/e9_dedupe_report.json",
+   "sha256": "41fbe3d2e372d4a6e1ecf0715716e45a10b9b8dd12c4d9e7bb044897e8988397"
+  },
+  "batch": {
+   "path": "<workdir>/E9_matrix_fresh/e9_batch.jsonl",
+   "n": 50,
+   "sha256": "8fddae4fe1e0768f4b32c54ee8390e9e47f149566101a4857aaccb7c6dde94a9"
+  },
+  "manifest": {
+   "path": "<workdir>/E9_matrix_fresh/E9_BATCH_MANIFEST.json",
+   "sha256": "6169ef4653f74d079eb171ab8e23dd246c000c067b412b24f0dc890608639482"
+  },
+  "lexicon": {
+   "path": "<source-config>/doc_lexicon_civilian.json",
+   "sha256": "75c5af56132d91b456cc44620746618352be4a510fe29a8e4045b8233bde89b2"
+  },
+  "seen_sources": {
+   "CONCORD_civilian": {
+    "path": "<source-workdir>/data/synth_civilian/documents.jsonl",
+    "sha256": "b5812fd14637208d4cc4b2b9951397f4dc08f2fca88bf6259ea43d6ef2ee1bdc"
+   },
+   "V18_all": {
+    "path": "<workdir>/E3_v18_fresh/v18_docs_all.jsonl",
+    "sha256": "9637734a1f0d636532f38baf170e23f397e47a83ae6a9efb9593d31bfdd8bf79"
+   }
+  }
+ },
+ "pipeline_script": {
+  "path": "<workdir>/E9_matrix_fresh/e9_matrix_pipeline.py",
+  "sha256": "c142535baf8e00172bbe7c267a3d256ff7ac0ad38aa6dfb050db4c2c3d9f2bd0"
+ },
+ "scoring_release_provenance": {
+  "analyze_c1.py": {
+   "path": "/scoring/analyze_c1.py",
+   "sha256": "c3a18ba8c12dc011c71dd8e5257bd34b016ef5736ee137861ecdb0461a9c54f8"
+  },
+  "compute_acceptance_matrix.py": {
+   "path": "/scoring/compute_acceptance_matrix.py",
+   "sha256": "021ffa728417e811d7662dfd7b5df4e233ba10b6953cd2485f7f8723620d5960"
+  },
+  "eval_v2.py": {
+   "path": "/scoring/eval_v2.py",
+   "sha256": "bcfa830d679d625e4893e16a42e66e977bdbe93cc6693e792a4329ae098f0cbe"
+  },
+  "final_eval_civ.py": {
+   "path": "/scoring/final_eval_civ.py",
+   "sha256": "a5f34a2d7e1d8ba87db6d197843605febcf48e7f1a2eeff55dd063a9bc6db892"
+  },
+  "run_repair.py": {
+   "path": "/scoring/run_repair.py",
+   "sha256": "886ac51a6dc9ee64b9cf23e1e2b410679b3c20aafaf7663ee8341216043a386f"
+  },
+  "run_variants.py": {
+   "path": "/scoring/run_variants.py",
+   "sha256": "2402d2a1f3c9e5336b3e9b5d2eb66edc370dd7f50281b393e25ae1d340dac08c"
+  }
+ },
+ "retro_anchor": {
+  "meta": {
+   "path": "<source-data>/civ_heldout.jsonl",
+   "sha256": "70fd96f026e915c7f3f379d773013abc6bead1d4acaf0313e8692578368819a2"
+  },
+  "annotations": {
+   "d0": {
+    "path": "<source-results>/civ_heldout_d0.jsonl",
+    "sha256": "55bdc133a446c143344fba321b39046194f348ef78ba9b01c685e0a3c4bf25b8"
+   },
+   "gold_demo": {
+    "path": "<source-results>/civ_heldout_rand.jsonl",
+    "sha256": "524cf4ee62bb67994d5dfb32a74c9ef3ae33b953a6bac5004249d9c0537ef29f"
+   },
+   "handwritten": {
+    "path": "<source-results>/civ_heldout_b6.jsonl",
+    "sha256": "e2a573c19aed709fcd95b9299c9e1a303eaff1c11c4286e44d074ef8f5307f88"
+   },
+   "bootstrap": {
+    "path": "<source-results>/civ_heldout_boot.jsonl",
+    "sha256": "06685ff04295016e29f746739ee3a9e779861034ddc006e05a70f6483be339e2"
+   },
+   "mindemo": {
+    "path": "<source-results>/civ_heldout_zo.jsonl",
+    "sha256": "1f0d304e1d53567fcaa815596099453bf1e29e8437ca030e395ece00b6d69465"
+   },
+   "opro": {
+    "path": "<source-results>/civ_heldout_opro.jsonl",
+    "sha256": "c4e5d7599e23d5de1aaf8d3044853afbbc772c0030edc494860db99f8e46c374"
+   },
+   "opro_rand": {
+    "path": "<source-results>/civ_heldout_opro_rand.jsonl",
+    "sha256": "b57b4288b49aefe00e8f32f527b9f8a6de43c368ea562cb4b5c65feebb4e320f"
+   }
+  },
+  "expected": {
+   "d0": {
+    "strict": 0.616,
+    "verdict": "reject"
+   },
+   "gold_demo": {
+    "strict": 0.964,
+    "verdict": "CERTIFY"
+   },
+   "handwritten": {
+    "strict": 0.84,
+    "verdict": "reject"
+   },
+   "bootstrap": {
+    "strict": 0.911,
+    "verdict": "CERTIFY"
+   },
+   "mindemo": {
+    "strict": 0.936,
+    "verdict": "CERTIFY"
+   },
+   "opro": {
+    "strict": 0.375,
+    "verdict": "reject"
+   },
+   "opro_rand": {
+    "strict": 0.022,
+    "verdict": "reject"
+   },
+   "gold_demo_rule": {
+    "strict": 0.965,
+    "verdict": "CERTIFY"
+   },
+   "handwritten_rule": {
+    "strict": 0.845,
+    "verdict": "reject"
+   },
+   "bootstrap_rule": {
+    "strict": 0.921,
+    "verdict": "CERTIFY"
+   },
+   "mindemo_rule": {
+    "strict": 0.94,
+    "verdict": "CERTIFY"
+   },
+   "opro_rule": {
+    "strict": 0.392,
+    "verdict": "reject"
+   },
+   "opro_rand_rule": {
+    "strict": 0.024,
+    "verdict": "reject"
+   },
+   "deployable": {
+    "strict": 0.983,
+    "verdict": "CERTIFY"
+   }
+  },
+  "tolerance": 0.0005
+ },
+ "configs": {
+  "annotated": {
+   "d0": {
+    "file": "g_b0.md",
+    "path": "/guidelines/g_b0.md",
+    "sha256": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654",
+    "src_copy": "<source-src>/g_b0.md",
+    "src_copy_sha256": "f34a79522e87f24b4b714f6fa4aa3fc4bfd8a121202ae93dc86c84b308e96654"
+   },
+   "gold_demo": {
+    "file": "g_civ_rand.md",
+    "path": "/guidelines/g_civ_rand.md",
+    "sha256": "b42956c18da3809acb3231b07bb9f5543004c1bbfcc0318e4ea07bb474e1e295",
+    "src_copy": "<source-src>/g_civ_rand.md",
+    "src_copy_sha256": "b42956c18da3809acb3231b07bb9f5543004c1bbfcc0318e4ea07bb474e1e295"
+   },
+   "handwritten": {
+    "file": "g_b6.md",
+    "path": "/guidelines/g_b6.md",
+    "sha256": "85a4989b1b0dfa7c5fadc60fd3d4136e78343bbdc1abddee1d5d25f8d2ab6bd0",
+    "src_copy": "<source-src>/g_b6.md",
+    "src_copy_sha256": "85a4989b1b0dfa7c5fadc60fd3d4136e78343bbdc1abddee1d5d25f8d2ab6bd0"
+   },
+   "bootstrap": {
+    "file": "g_civ_boot.md",
+    "path": "/guidelines/g_civ_boot.md",
+    "sha256": "26cea417e571831eb1cd6e84a4b0bde6ffa3a9b7d133783a0c92eeeefd898b6f",
+    "src_copy": "<source-src>/g_civ_boot.md",
+    "src_copy_sha256": "26cea417e571831eb1cd6e84a4b0bde6ffa3a9b7d133783a0c92eeeefd898b6f"
+   },
+   "mindemo": {
+    "file": "g_civ_zo.md",
+    "path": "/guidelines/g_civ_zo.md",
+    "sha256": "fac1b69bd662a2562b176df0b8d7e0c22f3d2062344d057b7e6c53044ee835fc",
+    "src_copy": "<source-src>/g_civ_zo.md",
+    "src_copy_sha256": "fac1b69bd662a2562b176df0b8d7e0c22f3d2062344d057b7e6c53044ee835fc"
+   },
+   "opro": {
+    "file": "g_civ_opro_auto.md",
+    "path": "/guidelines/g_civ_opro_auto.md",
+    "sha256": "ec0e85712a963acb4865d39a78186d33a3c3380da6c023f1d08ecc591b6270a5",
+    "src_copy": "<source-src>/g_civ_opro_auto.md",
+    "src_copy_sha256": "ec0e85712a963acb4865d39a78186d33a3c3380da6c023f1d08ecc591b6270a5"
+   },
+   "opro_rand": {
+    "file": "g_civ_opro_rand.md",
+    "path": "/guidelines/g_civ_opro_rand.md",
+    "sha256": "63bbccb5bed1c68f04bd80a2ed8190a0b21a45e28bf5ebb5a9fc285f1c05c4b8",
+    "src_copy": "<source-src>/g_civ_opro_rand.md",
+    "src_copy_sha256": "63bbccb5bed1c68f04bd80a2ed8190a0b21a45e28bf5ebb5a9fc285f1c05c4b8"
+   }
+  },
+  "derived": {
+   "gold_demo_rule": {
+    "base": "gold_demo",
+    "method": "vcap"
+   },
+   "handwritten_rule": {
+    "base": "handwritten",
+    "method": "vcap"
+   },
+   "bootstrap_rule": {
+    "base": "bootstrap",
+    "method": "vcap"
+   },
+   "mindemo_rule": {
+    "base": "mindemo",
+    "method": "vcap"
+   },
+   "opro_rule": {
+    "base": "opro",
+    "method": "vcap"
+   },
+   "opro_rand_rule": {
+    "base": "opro_rand",
+    "method": "vcap"
+   }
+  },
+  "deployable": {
+   "base": "gold_demo",
+   "before_base": "d0",
+   "method": "mv_fused",
+   "tau": 0.3,
+   "tau_fixed": true,
+   "note": "τ=0.3 为原运行扫描选中值；本次不扫描（V18 门 G2 已复核复现论文 deployable 读数）。另记 deployable_vcap_first（先 vcap 后融合）作披露项。"
+  }
+ },
+ "vcap": {
+  "rule_source": {
+   "path": "<source-src>/s2_rule_matrix.py",
+   "sha256": "a835a413295bda3e3b40d75d19c4171632bbeaeee48795d683517675c1f029a3"
+  },
+  "WL_CIV_as_loaded": [
+   "提供",
+   "支持",
+   "具备",
+   "实现"
+  ],
+  "applied_at": "scoring（对 6 个 +rule 行在其基底臂输出上过滤 Capability；其余行不加规则）"
+ },
+ "models": [
+  {
+   "repo": "Qwen/Qwen2.5-7B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--Qwen--Qwen2.5-7B-Instruct",
+   "snapshots": [
+    "a09a35458c702b33eeacc393d103063234e8bc28"
+   ],
+   "present": true
+  },
+  {
+   "repo": "Qwen/Qwen3-8B",
+   "cache_dir": "<cache>/hf_cache/hub/models--Qwen--Qwen3-8B",
+   "snapshots": [
+    "b968826d9c46dd6066d109eabc6255188de91218"
+   ],
+   "present": true
+  },
+  {
+   "repo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct",
+   "snapshots": [
+    "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+   ],
+   "present": true
+  },
+  {
+   "repo": "tiiuae/Falcon3-7B-Instruct",
+   "cache_dir": "<cache>/hf_cache/hub/models--tiiuae--Falcon3-7B-Instruct",
+   "snapshots": [
+    "1e57a0ecd176c7c139f289c60a74e57f887c3dfb"
+   ],
+   "present": true
+  }
+ ],
+ "decoding": {
+  "greedy": true,
+  "do_sample": false,
+  "per_doc_seed": 0,
+  "precision": "bf16",
+  "attn": "sdpa",
+  "device_map": "cuda",
+  "max_length_input": 4096,
+  "max_new_tokens": 900,
+  "chat_template": "apply_chat_template(add_generation_prompt=True)；Qwen3-8B enable_thinking=False",
+  "padding": "left；pad_token=eos（若缺）",
+  "row_schema": [
+   "qid",
+   "model",
+   "k",
+   "n_out",
+   "latency",
+   "raw_tail",
+   "entities",
+   "relations",
+   "parse_ok"
+  ]
+ },
+ "conditions": {
+  "file": {
+   "path": "/conditions/frozen_conditions_v2_2026-12-03.txt",
+   "sha256_whole_file": "540444e8cfc8a4066abc3a88323670072243710419891d0a21da2453b9de58c7",
+   "sha256_canonical_text": "7ae21c80f0b8e1e05f5f6bcec9d543a79692002191703a3c6a16f717a4279560"
+  },
+  "set": "2026-12-03 corrected reissue v2；(i)–(iv) 在合成参照上行使；(v) 不适用并如实记录",
+  "thresholds": {
+   "eta_max": 0.5,
+   "strict_min": 0.85,
+   "guard_min": 0.7,
+   "rho_max_frozen_transparency_only": 0.3
+  },
+  "ii_reading": "点估计（冻结验收代码实现；下界并报）"
+ },
+ "hypotheses": {
+  "H1": "非 borderline 行的前瞻判定（(i)(ii)(iii′)(iv)）与表 S20 回溯判定逐行一致；borderline 行允许翻转并并报；任何非 borderline 翻转 ⇒ 矩阵复制主张对这些行不成立（报告，不重跑）",
+  "H2": "14 行回溯 vs 前瞻 strict 的 Spearman ρ ≥ 0.85 ⇒ 排序复制成立（次读数，不设发证门）",
+  "H3": "final（gold_demo_rule）− d0 与 deployable − MV(d0) 的文档级配对增益 > 0 且 95% 配对自助区间不含零（10,000 次，种子 20261206）",
+  "borderline": "每行对带阈统计量 (i) η→0.5、(ii) strict→0.85、(iv) guard→0.7 各算回溯边际 |值−阈值|；文档级配对自助 10,000 次（种子 20261206）的标准差为 SE；任一边际 < SE ⇒ borderline；(iii′) 无阈值不参与；分类在见前瞻读数前由回溯数据完全决定"
+ },
+ "seeds": {
+  "boot_arm_ci": [
+   1000,
+   2026
+  ],
+  "boot_h2_h3_and_se": 20261206,
+  "generator": 20261208
+ }
+}

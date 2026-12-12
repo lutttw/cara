@@ -1,0 +1,138 @@
+{
+ "generated": "2026-12-03T12:41:48.473675",
+ "purpose": "E4: map v12 predictions to official Kleister GEval-style slot F1 (exact on normalized values); fuzzy containment as transparency. Gate gold re-access logged.",
+ "official_note": "Kleister GEval scores exact matches on its normalized value form; our canon_norm reproduces that normalization as in v12 scoring.",
+ "splits": {
+  "mine": {
+   "per_key": {
+    "jurisdiction": {
+     "slot_P": 1.0,
+     "slot_R": 1.0,
+     "slot_F1_micro": 1.0,
+     "doc_F1_macro": 1.0,
+     "exact_setmatch_rate": 1.0,
+     "n_docs": 9
+    },
+    "party": {
+     "slot_P": 0.8889,
+     "slot_R": 0.9412,
+     "slot_F1_micro": 0.9143,
+     "doc_F1_macro": 0.9074,
+     "exact_setmatch_rate": 0.7778,
+     "n_docs": 9
+    },
+    "term": {
+     "slot_P": 0.8,
+     "slot_R": 1.0,
+     "slot_F1_micro": 0.8889,
+     "doc_F1_macro": 0.8,
+     "exact_setmatch_rate": 0.8889,
+     "n_docs": 5
+    }
+   },
+   "per_doc_slotF1_mean": 0.9259,
+   "per_doc": {
+    "0": 1.0,
+    "2": 0.6667,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "7": 0.8333,
+    "8": 0.8333,
+    "9": 1.0,
+    "10": 1.0
+   }
+  },
+  "validate": {
+   "per_key": {
+    "jurisdiction": {
+     "slot_P": 1.0,
+     "slot_R": 1.0,
+     "slot_F1_micro": 1.0,
+     "doc_F1_macro": 1.0,
+     "exact_setmatch_rate": 1.0,
+     "n_docs": 9
+    },
+    "party": {
+     "slot_P": 1.0,
+     "slot_R": 1.0,
+     "slot_F1_micro": 1.0,
+     "doc_F1_macro": 1.0,
+     "exact_setmatch_rate": 1.0,
+     "n_docs": 9
+    },
+    "term": {
+     "slot_P": 0.0,
+     "slot_R": 0.0,
+     "slot_F1_micro": 0.0,
+     "doc_F1_macro": 0.0,
+     "exact_setmatch_rate": 0.6,
+     "n_docs": 2
+    }
+   },
+   "per_doc_slotF1_mean": 0.9259,
+   "per_doc": {
+    "11": 1.0,
+    "13": 1.0,
+    "14": 0.6667,
+    "15": 0.6667,
+    "16": 1.0,
+    "17": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0
+   }
+  },
+  "gate": {
+   "per_key": {
+    "jurisdiction": {
+     "slot_P": 0.9474,
+     "slot_R": 0.9,
+     "slot_F1_micro": 0.9231,
+     "doc_F1_macro": 0.9,
+     "exact_setmatch_rate": 0.9,
+     "n_docs": 20
+    },
+    "party": {
+     "slot_P": 0.875,
+     "slot_R": 0.8974,
+     "slot_F1_micro": 0.8861,
+     "doc_F1_macro": 0.895,
+     "exact_setmatch_rate": 0.8,
+     "n_docs": 20
+    },
+    "term": {
+     "slot_P": 1.0,
+     "slot_R": 0.75,
+     "slot_F1_micro": 0.8571,
+     "doc_F1_macro": 0.75,
+     "exact_setmatch_rate": 0.9,
+     "n_docs": 8
+    }
+   },
+   "per_doc_slotF1_mean": 0.8725,
+   "per_doc": {
+    "234": 1.0,
+    "235": 0.6667,
+    "236": 0.8333,
+    "237": 0.5,
+    "238": 1.0,
+    "239": 1.0,
+    "240": 1.0,
+    "241": 0.75,
+    "242": 1.0,
+    "243": 1.0,
+    "244": 1.0,
+    "245": 1.0,
+    "246": 0.5,
+    "247": 1.0,
+    "248": 0.5,
+    "249": 0.7,
+    "250": 1.0,
+    "251": 1.0,
+    "252": 1.0,
+    "253": 1.0
+   }
+  }
+ }
+}

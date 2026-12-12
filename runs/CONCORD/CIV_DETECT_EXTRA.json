@@ -1,0 +1,73 @@
+{
+ "superseded_by": {
+  "consolidated_record": "runs/CONCORD/DETECTOR_STRICT_RECOMPUTE.json",
+  "figure_snapshots": [
+   "figures/ef_heat_matrix_strict.json",
+   "figures/ef_heat_strata_strict.json",
+   "figures/ef_heat_matrix_strict_extra.json"
+  ]
+ },
+ "basis": "Pre-2026-12-05 basis: per-annotation totals 1147 incorrect / 195 shared occurrences, wrong_unique 876 and the 3/4-vote stratum denominators 44/23 counted gold items the scorer’s one-to-one alignment had labelled incorrect. The values printed by the article are the recomputed strict-match readings in the record named by superseded_by (which also holds the printed spurious/boundary stratum cells); this file is kept for provenance.",
+ "n_ext_per_ann": 3141,
+ "wrong_per_ann": 1147,
+ "unique_pairs": 1584,
+ "wrong_unique": 876,
+ "truth_shared": 67,
+ "truth_idio": 809,
+ "votes": {
+  "1": {
+   "items": 738,
+   "wrong": 666,
+   "wrong_rate": 0.9024,
+   "spurious": 291,
+   "boundary": 375
+  },
+  "2": {
+   "items": 352,
+   "wrong": 143,
+   "wrong_rate": 0.4062,
+   "spurious": 41,
+   "boundary": 102
+  },
+  "3": {
+   "items": 277,
+   "wrong": 44,
+   "wrong_rate": 0.1588,
+   "spurious": 8,
+   "boundary": 36
+  },
+  "4": {
+   "items": 217,
+   "wrong": 23,
+   "wrong_rate": 0.106,
+   "spurious": 3,
+   "boundary": 12
+  }
+ },
+ "stratum_recall": {
+  "MV": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "DS": {
+   "1": 1.0,
+   "2": 0.6293706293706294,
+   "3": 0.13636363636363635,
+   "4": 0.0
+  },
+  "GLAD": {
+   "1": 1.0,
+   "2": 0.4125874125874126,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "CL": {
+   "1": 0.8498498498498499,
+   "2": 0.6853146853146853,
+   "3": 0.36363636363636365,
+   "4": 0.0
+  }
+ }
+}

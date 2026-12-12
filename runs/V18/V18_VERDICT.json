@@ -1,0 +1,112 @@
+{
+ "run": "V18",
+ "dry_run": false,
+ "generated_at": "2026-12-06T14:45:00+08:00",
+ "verdict": "CERTIFY",
+ "certificate_issued": true,
+ "rule": "H1：证书批 A 上 R 与 F_r 各自四条件 (i)(ii)(iii′)(iv) 全过 → 证书；任一不过 → 拒绝（附操作数）。",
+ "step_zero": "confirmed（业主签署 V18_CONVENTION_STATEMENT.md；会签情况见记录）",
+ "batch_A": {
+  "cmp_R_vs_U": {
+   "i": 0.06293706293706294,
+   "ii": 0.9787,
+   "iii_p": null,
+   "iv": 0.9989,
+   "rho": 0.3333,
+   "lo": 0.9728,
+   "hi": 0.9841,
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii_p": true,
+    "iv": true
+   },
+   "all_pass": true,
+   "paired_boot": {
+    "mean": 0.3454,
+    "lo": 0.328,
+    "hi": 0.3631,
+    "excludes_zero": true
+   }
+  },
+  "cmp_F_r_vs_F_u": {
+   "i": 0.039755351681957186,
+   "ii": 0.9909,
+   "iii_p": null,
+   "iv": 1.0,
+   "rho": null,
+   "lo": 0.9855,
+   "hi": 0.9957,
+   "ok": {
+    "i": true,
+    "ii": true,
+    "iii_p": true,
+    "iv": true
+   },
+   "all_pass": true,
+   "paired_boot": {
+    "mean": 0.1954,
+    "lo": 0.1705,
+    "hi": 0.2226,
+    "excludes_zero": true
+   }
+  },
+  "h3": {
+   "selection_set": {
+    "target": 0.9654,
+    "reading": 0.9787,
+    "diff_mean": 0.0133,
+    "ci90_reading": {
+     "lo": 0.9738,
+     "hi": 0.9834
+    },
+    "ci90_diff": {
+     "lo": 0.0084,
+     "hi": 0.018
+    },
+    "equivalent": true
+   },
+   "replication_pool": {
+    "target": 0.9703,
+    "reading": 0.9787,
+    "diff_mean": 0.0084,
+    "ci90_reading": {
+     "lo": 0.9738,
+     "hi": 0.9834
+    },
+    "ci90_diff": {
+     "lo": 0.0035,
+     "hi": 0.0131
+    },
+    "equivalent": true
+   }
+  },
+  "truncation": {
+   "U": {
+    "qwen2.5-7b": 4,
+    "qwen3-8b": 1,
+    "llama3.1-8b": 14,
+    "falcon3-7b": 16
+   },
+   "R": {
+    "qwen2.5-7b": 1,
+    "qwen3-8b": 5,
+    "llama3.1-8b": 15,
+    "falcon3-7b": 20
+   }
+  },
+  "parse_failures": {
+   "U": [],
+   "R": []
+  }
+ },
+ "batch_B_agreement": {
+  "same_verdict_if_B_primary": true,
+  "note": "预注册：B 与 A 结论不一致时，证书只对 A 批成立，两批读数都报。"
+ },
+ "fr_definition_note": "F_r = MV(R 臂原始输出, tau=0.3)，与论文 deployable（G2 复现 0.9832/0.9836）同构；F_r_vcap_first = MV(R+vcap) 一并披露。",
+ "condition_v": "合成参照上不适用（预注册 §3），证书如实注明。",
+ "pipeline_hash_changed_since_freeze": false,
+ "prereg_sha256": "67a79d651dc914b7592a7d15c0e78fced27954e50e1fbad0966b28f5fa61ef26",
+ "spec_sha256": "c509239b849feeefc24549feb12e6432719f58a1d8c5f9f287e804abf759d5d8"
+}

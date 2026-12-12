@@ -1,0 +1,54 @@
+{
+ "created": "2026-12-05T14:27:16",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prereg": "V17_PREREG.md",
+ "prereg_sha256": "6d74cb91fd3d7f8fb056c78bcbb05dc11b179d9fdc5b4d200cbdb6bdbc97a831",
+ "decoding": {
+  "max_new_tokens": 2560,
+  "greedy_for_single": true,
+  "self5_temperatures": [
+   0.0,
+   0.5,
+   0.5,
+   0.7,
+   0.7
+  ],
+  "top_p_sampled": 0.9
+ },
+ "final_config": {
+  "adapter": "v16_ckpt/r32e6/ep5",
+  "fusion": "none",
+  "item_support_need": 0,
+  "raud_pred_name": "v16_ckpt_r32e6_ep5_Raud.jsonl",
+  "r_pred_files": [
+   "v17_pred\\v16_ckpt_r32e6_ep5_R.jsonl"
+  ]
+ },
+ "d0_star_protocol": "JSON",
+ "statistic": "document-level strict set-F1; item = (TYPE, norm_span); gate k=100; LB95 = mean - t(0.95,99)*SD/10; floor 0.85",
+ "prompt_sha256": "0c1f2210defa4a1bc763ca5634f1aeed51e8ae46b1adf18a66294b039c969817",
+ "codebook_sha256": "3cc8b127133d69ef96e7e4461360b33ee907a55d967a32551d471b6f45e1c4bc",
+ "hashes": {
+  "v16_common.py": "86a810b94ba22476734b5fce32c280c9b4bd99e92689e9243538e5418710c3b5",
+  "v16_infer.py": "a1e49802c8a9b0d68d7769e1b5b7cb8c77378ce8e8a9b75daef0a6df03c236b4",
+  "v16_score_R.py": "7a2fc08aa52119651b9209bb05d844db96ccd153e71fe783049d2c5af6db0e0c",
+  "v16_select.py": "213f447b3f14cf55a0fc966a3fdfd12c187a5270eaebe7e44ffa20d7f8d5d016",
+  "v16_operands_R.py": "c555f0673c052467bfd4f1dc4a0ef7ac3c3e576cb68d2c37fa1bba9a156c1c50",
+  "v16_operands_raud.py": "a8e04380d448b864e541c5b74f80dcc8807559f5309c5cf3402dd470808da8fe",
+  "v16_gate_score.py": "dc12d0a3ee0e3803574a7498f67534a433f1ac78ec543007ac2ad6584317cbc4",
+  "v16_gate_manifest.py": "f497ea7c2f4325661fb409ecc258cad2088a3127a2e3be7cad33b5257af54be8",
+  "v16_gate_seal.py": "4e4d8ea8a75507d9274501ce88b4fab6b2fb560f96a8d2928e77f063e27d06ef",
+  "v16_stepzero.py": "ba92a7aa61306311c372fab368d1ef4063f0451af1f9827f52f464498c349d06",
+  "V17_PREREG.md": "6d74cb91fd3d7f8fb056c78bcbb05dc11b179d9fdc5b4d200cbdb6bdbc97a831",
+  "V17_PREREG.sha256": "7fcb4ff1d5f2e9f3bab1b4b5561c3b376e6e72e2f9fa3685201054d4a15dafa0",
+  "V17_SELECTION.json": "7179639eedcb92a3274734a63f5470011bf5085bb0478e825262d2d27279cc43",
+  "V17_REFERENCE_LOOP.json": "b9fd0dc9bfe0070082ff0dcde7120b4c3785293273b184375fb5dcb9b6a1ba24",
+  "v16_split.json": "136dd42739effc54fefc711d38cbcceea88bdd605236b4440220d5d4221a9df3",
+  "r3\\conll_train_articles.jsonl": "8e45276bbf325d1bd13a5cdda7022da4e765eaee7df64a56ffcc8724f0e5d9f7",
+  "r3\\conll_testa_articles.jsonl": "7fa115c8deb1dd981fb91f728fd86a01c94c55ea66987f6c0d735c0eb31769c5",
+  "r3\\conll_codebook.md": "3cc8b127133d69ef96e7e4461360b33ee907a55d967a32551d471b6f45e1c4bc",
+  "v16_ckpt/r32e6/ep5\\adapter_model.safetensors": "831f2981babce6a2cce88bf8935849cbfd94aa554027fff2c66517c804b6db4b",
+  "v16_ckpt/r32e6/ep5\\adapter_config.json": "abb7fd838fd17c598bc01c4aaa6514c9cf064697e8b7a28f93b49f2dd1fc83c4",
+  "v17_pred\\v16_ckpt_r32e6_ep5_R.jsonl": "06891390a747545101ab16f0ece015a0036d7632604ac87020e3d54f2d9e7204"
+ }
+}

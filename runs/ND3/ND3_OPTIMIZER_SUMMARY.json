@@ -1,0 +1,113 @@
+{
+ "steps_run": 11,
+ "best_subset_score": 0.895,
+ "baseline_subset_score": 0.5792,
+ "stop_rule": "budget or patience",
+ "history": [
+  {
+   "step": 0,
+   "kind": "baseline(g_b0)",
+   "score": 0.5792
+  },
+  {
+   "step": 1,
+   "scores": [
+    0.7826,
+    0.851
+   ],
+   "best": 0.851,
+   "improved": true
+  },
+  {
+   "step": 2,
+   "scores": [
+    0.8406,
+    0.723
+   ],
+   "best": 0.851,
+   "improved": false
+  },
+  {
+   "step": 3,
+   "scores": [
+    0.8598,
+    0.8875
+   ],
+   "best": 0.8875,
+   "improved": true
+  },
+  {
+   "step": 4,
+   "scores": [
+    0.8826,
+    0.8798
+   ],
+   "best": 0.8875,
+   "improved": false
+  },
+  {
+   "step": 5,
+   "scores": [
+    0.8739,
+    0.7997
+   ],
+   "best": 0.8875,
+   "improved": false
+  },
+  {
+   "step": 6,
+   "scores": [
+    0.8559,
+    0.895
+   ],
+   "best": 0.895,
+   "improved": true
+  },
+  {
+   "step": 7,
+   "scores": [
+    0.8598,
+    0.8839
+   ],
+   "best": 0.895,
+   "improved": false
+  },
+  {
+   "step": 8,
+   "scores": [
+    0.856,
+    0.8387
+   ],
+   "best": 0.895,
+   "improved": false
+  },
+  {
+   "step": 9,
+   "scores": [
+    0.8478,
+    0.8306
+   ],
+   "best": 0.895,
+   "improved": false
+  },
+  {
+   "step": 10,
+   "scores": [
+    0.8595,
+    0.5375
+   ],
+   "best": 0.895,
+   "improved": false
+  },
+  {
+   "step": 11,
+   "scores": [
+    0.8525,
+    0.8283
+   ],
+   "best": 0.895,
+   "improved": false
+  }
+ ],
+ "made_at": "2026-12-10T01:37:36+08:00"
+}

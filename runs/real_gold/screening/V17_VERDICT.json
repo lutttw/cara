@@ -1,0 +1,164 @@
+{
+ "created": "2026-12-05T16:00:41",
+ "run": "V17 (CoNLL-2003 English NER; complete five-condition certificate run; k=100)",
+ "prereg": "V17_PREREG.md",
+ "prereg_sha256": "6d74cb91fd3d7f8fb056c78bcbb05dc11b179d9fdc5b4d200cbdb6bdbc97a831",
+ "statistic": "document-level strict set-F1; item = (TYPE, norm_span); gate k=100; LB95 = mean - t(0.95,99)*SD/10; floor 0.85",
+ "final_config": {
+  "adapter": "v16_ckpt/r32e6/ep5",
+  "fusion": "none",
+  "item_support_need": 0,
+  "raud_pred_name": "v16_ckpt_r32e6_ep5_Raud.jsonl",
+  "r_pred_files": [
+   "v17_pred\\v16_ckpt_r32e6_ep5_R.jsonl"
+  ]
+ },
+ "d0_star_protocol": "JSON",
+ "gate": {
+  "k": 100,
+  "mean": 0.9264,
+  "sd": 0.1056,
+  "t_crit_0.95_99df": 1.6604,
+  "lb95": 0.9089,
+  "floor": 0.85,
+  "cond_v_pass": true,
+  "p_boot_empirical_k100": 1.0
+ },
+ "d0_star_control_same_documents": {
+  "mean": 0.5343,
+  "sd": 0.2879,
+  "lb95_k100": 0.4865,
+  "total": {
+   "n_pred": 1141,
+   "n_gold": 1726,
+   "tp": 797,
+   "spurious": 263,
+   "boundary": 81,
+   "omitted": 849,
+   "wrong_type": 97
+  },
+  "degeneracy": 0.6611
+ },
+ "transparent_arms_same_documents": {
+  "R1": {
+   "mean": 0.4489,
+   "sd": 0.3152,
+   "lb95_k100": 0.3966,
+   "total": {
+    "n_pred": 805,
+    "n_gold": 1726,
+    "tp": 586,
+    "spurious": 199,
+    "boundary": 20,
+    "omitted": 1121,
+    "wrong_type": 78
+   },
+   "degeneracy": 0.4664
+  },
+  "D0_protocol_E": {
+   "mean": 0.0967,
+   "sd": 0.2271,
+   "lb95_k100": 0.059,
+   "total": {
+    "n_pred": 145,
+    "n_gold": 1726,
+    "tp": 99,
+    "spurious": 37,
+    "boundary": 9,
+    "omitted": 1618,
+    "wrong_type": 12
+   },
+   "degeneracy": 0.084
+  }
+ },
+ "final_readings": {
+  "total": {
+   "n_pred": 1729,
+   "n_gold": 1726,
+   "tp": 1611,
+   "spurious": 99,
+   "boundary": 19,
+   "omitted": 98,
+   "wrong_type": 48
+  },
+  "degeneracy": 1.0017
+ },
+ "operands_Raud": {
+  "i_eta_R_le_0.5": true,
+  "ii_strict_setF1_mean_ge_0.85": true,
+  "iii_spurious_not_above_D0star": true,
+  "iii_omitted_not_above_D0star": true,
+  "iv_degeneracy_ge_0.7": true,
+  "margin_projected_lb95_ge_0.85": true,
+  "margin_p_boot_k100_ge_0.99": true,
+  "structure_no_length_cap": true,
+  "structure_bad_line_rate_lt_1pct": true,
+  "structure_no_empty_output": true
+ },
+ "transparent": {
+  "filtered_flagged_gold_removed": {
+   "mean": 0.9129,
+   "lb95_k100": 0.8941,
+   "n_flagged_items": 56
+  },
+  "case_sensitive_strict_setF1_mean": 0.8938,
+  "conlleval_equivalent": {
+   "precision": 0.9169,
+   "recall": 0.9274,
+   "f1": 0.9221,
+   "n_pred": 2563,
+   "n_gold": 2534,
+   "tp": 2350,
+   "pred_spans_not_locatable_in_text": 3,
+   "conversion_ceiling": "a perfect distinct-set prediction converts to F1 0.9894 on the train gold (same text tagged with different types at different positions)"
+  },
+  "sentence_level_strict_setF1": {
+   "mean": 0.9213,
+   "n_sentences": 1454
+  },
+  "item_micro_by_type": {
+   "PER": {
+    "P": 0.984,
+    "R": 0.9778,
+    "n_pred": 626,
+    "n_gold": 630,
+    "tp": 616
+   },
+   "ORG": {
+    "P": 0.8955,
+    "R": 0.9375,
+    "n_pred": 469,
+    "n_gold": 448,
+    "tp": 420
+   },
+   "LOC": {
+    "P": 0.9698,
+    "R": 0.8915,
+    "n_pred": 398,
+    "n_gold": 433,
+    "tp": 386
+   },
+   "MISC": {
+    "P": 0.8008,
+    "R": 0.8791,
+    "n_pred": 236,
+    "n_gold": 215,
+    "tp": 189
+   }
+  }
+ },
+ "hashes": {
+  "frozen_spec": "2ea9f4ed3d41b5a9e4bb934b0abbe35f99737a366a4e3d8971f7c2643f34db07",
+  "sealed_gold": "e0cc83b556c98a97c34344aa3bf7017aa0f5f37befcff9b2670ade9ad05375a6",
+  "final_predictions": [
+   "616150ae6eaa8a8655189e6ec7d233c9998b31b5d7e182f02c4ef656786dcdf6"
+  ],
+  "d0_star_prediction": "9ac0175bfb171ddfe4ff44abdd6bdc31f0e01fad2d71174ddc8efb8f875ba372",
+  "transparent_predictions": {
+   "R1": "4fb5db3e8f0a86ae652162befb48a9b7cdd8d6f42bc32d6ede56f1a97307dc73",
+   "D0_protocol_E": "03a357698e921dd7f83f4f770d5f3a39fc1ebcfcc29fc81b7dedac9b59b38085"
+  }
+ },
+ "certificate_issued": true,
+ "verdict": "CERTIFY"
+}

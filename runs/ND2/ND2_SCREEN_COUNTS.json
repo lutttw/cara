@@ -1,0 +1,672 @@
+{
+ "metro": {
+  "spreadsheet_rows": 516,
+  "spreadsheet_label_code_counts": {
+   "0": 198,
+   "1": 50,
+   "2": 57,
+   "3": 109,
+   "4": 102
+  },
+  "bio_files": [
+   "des_test_bio.txt",
+   "des_train_bio.txt",
+   "fun_test_bio.txt",
+   "fun_train_bio.txt",
+   "inter_test_bio.txt",
+   "inter_train_bio.txt",
+   "per_test_bio.txt",
+   "per_train_bio.txt",
+   "phy_test_bio.txt",
+   "phy_train_bio.txt"
+  ],
+  "split": {
+   "train": {
+    "tokens": 13624,
+    "entities": 1705,
+    "types": {
+     "(other)": 2954,
+     "SUB": 485,
+     "ACT": 335,
+     "OBJ": 310,
+     "FUN": 246,
+     "ATT": 129,
+     "PRI": 85,
+     "VAL": 63,
+     "CON": 51,
+     "OV": 1
+    },
+    "bio_I_violations": 3,
+    "per_document": {
+     "documents": 411,
+     "units": 1705,
+     "mean": 4.148,
+     "median": 4,
+     "min": 2,
+     "max": 17,
+     "ge8": 17,
+     "zero": 0
+    }
+   },
+   "test": {
+    "tokens": 3262,
+    "entities": 445,
+    "types": {
+     "(other)": 762,
+     "SUB": 134,
+     "ACT": 80,
+     "FUN": 71,
+     "OBJ": 70,
+     "ATT": 35,
+     "PRI": 23,
+     "VAL": 17,
+     "CON": 15
+    },
+    "bio_I_violations": 0,
+    "per_document": {
+     "documents": 105,
+     "units": 445,
+     "mean": 4.238,
+     "median": 4,
+     "min": 2,
+     "max": 13,
+     "ge8": 5,
+     "zero": 0
+    }
+   }
+  },
+  "types_by_file": {
+   "des_test_bio.txt": {
+    "(other)": 84,
+    "PRI": 23,
+    "SUB": 21,
+    "ATT": 20,
+    "ACT": 14,
+    "CON": 2
+   },
+   "des_train_bio.txt": {
+    "(other)": 332,
+    "SUB": 92,
+    "PRI": 85,
+    "ATT": 79,
+    "ACT": 70,
+    "CON": 4
+   },
+   "fun_test_bio.txt": {
+    "(other)": 365,
+    "FUN": 71,
+    "SUB": 44,
+    "ACT": 35,
+    "OBJ": 18,
+    "CON": 8,
+    "ATT": 1
+   },
+   "fun_train_bio.txt": {
+    "(other)": 1330,
+    "FUN": 246,
+    "SUB": 177,
+    "ACT": 140,
+    "OBJ": 77,
+    "CON": 17,
+    "ATT": 5
+   },
+   "inter_test_bio.txt": {
+    "(other)": 69,
+    "OBJ": 16,
+    "SUB": 12,
+    "ACT": 10,
+    "CON": 2
+   },
+   "inter_train_bio.txt": {
+    "(other)": 376,
+    "OBJ": 76,
+    "SUB": 53,
+    "ACT": 43,
+    "CON": 6,
+    "OV": 1
+   },
+   "per_test_bio.txt": {
+    "(other)": 98,
+    "SUB": 12,
+    "VAL": 12,
+    "ATT": 12,
+    "CON": 2
+   },
+   "per_train_bio.txt": {
+    "(other)": 321,
+    "VAL": 51,
+    "SUB": 47,
+    "ATT": 37,
+    "CON": 5
+   },
+   "phy_test_bio.txt": {
+    "(other)": 146,
+    "SUB": 45,
+    "OBJ": 36,
+    "ACT": 21,
+    "VAL": 5,
+    "ATT": 2,
+    "CON": 1
+   },
+   "phy_train_bio.txt": {
+    "(other)": 595,
+    "OBJ": 157,
+    "SUB": 116,
+    "ACT": 82,
+    "CON": 19,
+    "VAL": 12,
+    "ATT": 8
+   }
+  },
+  "whole": {
+   "tokens": 16886,
+   "entities": 2150,
+   "types": {
+    "(other)": 3716,
+    "SUB": 619,
+    "ACT": 415,
+    "OBJ": 380,
+    "FUN": 317,
+    "ATT": 164,
+    "PRI": 108,
+    "VAL": 80,
+    "CON": 66,
+    "OV": 1
+   },
+   "bio_I_violations": 3,
+   "per_document": {
+    "documents": 516,
+    "units": 2150,
+    "mean": 4.167,
+    "median": 4.0,
+    "min": 2,
+    "max": 17,
+    "ge8": 22,
+    "zero": 0
+   }
+  },
+  "verbatim": {
+   "bio_sentences_found_in_spreadsheet": 398,
+   "bio_sentences": 516,
+   "spreadsheet_distinct_after_whitespace_removal": 515
+  },
+  "integrity": {
+   "duplicate_bio_sentences": 0,
+   "test_sentences_also_in_train": 0
+  },
+  "label_agreement": {
+   "bio_sentences_matched_to_a_spreadsheet_label": 398,
+   "disagreeing": 0
+  }
+ },
+ "autofactory": {
+  "splits": {
+   "train": {
+    "tokens": 223003,
+    "entities": 31866,
+    "types": {
+     "(other)": 160895,
+     "EFFECTOR": 11788,
+     "ACTUATOR": 9143,
+     "SENSOR": 8703,
+     "PREACTUATOR": 2232
+    },
+    "bio_I_violations": 0,
+    "per_document": {
+     "documents": 13686,
+     "units": 31866,
+     "mean": 2.328,
+     "median": 2.0,
+     "min": 0,
+     "max": 5,
+     "ge8": 0,
+     "zero": 9
+    },
+    "max_consecutive_blank_rows": 1,
+    "rows_without_a_label": 0,
+    "distinct_sentences": 7407,
+    "repeated_sentences": 6279
+   },
+   "valid": {
+    "tokens": 28759,
+    "entities": 4144,
+    "types": {
+     "(other)": 20626,
+     "EFFECTOR": 1539,
+     "ACTUATOR": 1169,
+     "SENSOR": 1108,
+     "PREACTUATOR": 328
+    },
+    "bio_I_violations": 0,
+    "per_document": {
+     "documents": 1728,
+     "units": 4144,
+     "mean": 2.398,
+     "median": 2.0,
+     "min": 1,
+     "max": 4,
+     "ge8": 0,
+     "zero": 0
+    },
+    "max_consecutive_blank_rows": 1,
+    "rows_without_a_label": 0,
+    "distinct_sentences": 1333,
+    "repeated_sentences": 395
+   },
+   "test": {
+    "tokens": 28068,
+    "entities": 4016,
+    "types": {
+     "(other)": 20210,
+     "EFFECTOR": 1500,
+     "ACTUATOR": 1139,
+     "SENSOR": 1093,
+     "PREACTUATOR": 284
+    },
+    "bio_I_violations": 0,
+    "per_document": {
+     "documents": 1720,
+     "units": 4016,
+     "mean": 2.335,
+     "median": 2.0,
+     "min": 1,
+     "max": 4,
+     "ge8": 0,
+     "zero": 0
+    },
+    "max_consecutive_blank_rows": 1,
+    "rows_without_a_label": 0,
+    "distinct_sentences": 1362,
+    "repeated_sentences": 358
+   }
+  },
+  "whole": {
+   "sentences": 17134,
+   "tokens": 279830,
+   "entities": 40026,
+   "mean_entities_per_sentence": 2.336,
+   "max_entities_in_a_sentence": 5,
+   "sentences_with_ge8": 0,
+   "zero_gold_sentences": 9,
+   "bio_I_violations": 0,
+   "max_consecutive_blank_rows": 1
+  },
+  "system_01_labelled_workbook": {
+   "tokens": 81880,
+   "entities": 10892,
+   "types": {
+    "(other)": 61770,
+    "ACTUATOR": 4444,
+    "SENSOR": 3470,
+    "EFFECTOR": 2978
+   },
+   "bio_I_violations": 0,
+   "per_document": {
+    "documents": 5341,
+    "units": 10892,
+    "mean": 2.039,
+    "median": 2,
+    "min": 0,
+    "max": 4,
+    "ge8": 0,
+    "zero": 7
+   },
+   "max_consecutive_blank_rows": 1,
+   "rows_without_a_label": 0,
+   "distinct_sentences": 3395,
+   "repeated_sentences": 1946
+  },
+  "system_01_augmented_specifications": {
+   "nonblank_lines": 899,
+   "min_characters": 401,
+   "median_characters": 476,
+   "max_characters": 551
+  }
+ },
+ "codeaccord": {
+  "all": {
+   "entities": {
+    "documents": 862,
+    "entity_mentions": 4297,
+    "categories": {
+     "object": 1737,
+     "quality": 1717,
+     "property": 545,
+     "value": 298
+    },
+    "per_document": {
+     "documents": 862,
+     "units": 4297,
+     "mean": 4.985,
+     "median": 4.0,
+     "min": 2,
+     "max": 23,
+     "ge8": 125,
+     "zero": 0
+    },
+    "bio_I_violations": 0,
+    "token_stream_equals_content_after_whitespace_removal": 862
+   },
+   "relations": {
+    "rows": 4329,
+    "relation_types": {
+     "selection": 1162,
+     "necessity": 1028,
+     "none": 1000,
+     "part-of": 812,
+     "greater-equal": 107,
+     "equal": 74,
+     "less-equal": 70,
+     "greater": 55,
+     "not-part-of": 12,
+     "less": 9
+    },
+    "non_none": 3329,
+    "documents_with_relations": 858,
+    "non_none_per_document_over_documents_with_relations": {
+     "documents": 858,
+     "units": 3329,
+     "mean": 3.88,
+     "median": 3.0,
+     "min": 0,
+     "max": 17,
+     "ge8": 73,
+     "zero": 1
+    },
+    "documents_in_both_files": 857,
+    "units_per_document": {
+     "documents": 857,
+     "units": 7613,
+     "mean": 8.883,
+     "median": 8,
+     "min": 3,
+     "max": 40,
+     "ge8": 431,
+     "zero": 0
+    },
+    "relation_endpoint_spans_equal_to_an_entity_span": {
+     "match": 8373,
+     "total": 8656,
+     "unparsable": 0
+    },
+    "rows_absent_from_the_full_file": 0
+   }
+  },
+  "train": {
+   "entities": {
+    "documents": 689,
+    "entity_mentions": 3517,
+    "categories": {
+     "object": 1420,
+     "quality": 1400,
+     "property": 447,
+     "value": 250
+    },
+    "per_document": {
+     "documents": 689,
+     "units": 3517,
+     "mean": 5.104,
+     "median": 5,
+     "min": 2,
+     "max": 23,
+     "ge8": 107,
+     "zero": 0
+    },
+    "bio_I_violations": 6,
+    "token_stream_equals_content_after_whitespace_removal": 689
+   },
+   "relations": {
+    "rows": 3463,
+    "relation_types": {
+     "selection": 929,
+     "necessity": 822,
+     "none": 800,
+     "part-of": 650,
+     "greater-equal": 86,
+     "equal": 59,
+     "less-equal": 56,
+     "greater": 44,
+     "not-part-of": 10,
+     "less": 7
+    },
+    "non_none": 2663,
+    "documents_with_relations": 824,
+    "non_none_per_document_over_documents_with_relations": {
+     "documents": 824,
+     "units": 2663,
+     "mean": 3.232,
+     "median": 3.0,
+     "min": 0,
+     "max": 15,
+     "ge8": 38,
+     "zero": 1
+    },
+    "documents_in_both_files": 661,
+    "units_per_document": {
+     "documents": 661,
+     "units": 5645,
+     "mean": 8.54,
+     "median": 8,
+     "min": 3,
+     "max": 38,
+     "ge8": 332,
+     "zero": 0
+    },
+    "relation_endpoint_spans_equal_to_an_entity_span": {
+     "match": 5522,
+     "total": 5706,
+     "unparsable": 0
+    },
+    "rows_absent_from_the_full_file": 0
+   }
+  },
+  "test": {
+   "entities": {
+    "documents": 173,
+    "entity_mentions": 780,
+    "categories": {
+     "quality": 317,
+     "object": 317,
+     "property": 98,
+     "value": 48
+    },
+    "per_document": {
+     "documents": 173,
+     "units": 780,
+     "mean": 4.509,
+     "median": 4,
+     "min": 2,
+     "max": 16,
+     "ge8": 18,
+     "zero": 0
+    },
+    "bio_I_violations": 0,
+    "token_stream_equals_content_after_whitespace_removal": 173
+   },
+   "relations": {
+    "rows": 866,
+    "relation_types": {
+     "selection": 233,
+     "necessity": 206,
+     "none": 200,
+     "part-of": 162,
+     "greater-equal": 21,
+     "equal": 15,
+     "less-equal": 14,
+     "greater": 11,
+     "not-part-of": 2,
+     "less": 2
+    },
+    "non_none": 666,
+    "documents_with_relations": 507,
+    "non_none_per_document_over_documents_with_relations": {
+     "documents": 507,
+     "units": 666,
+     "mean": 1.314,
+     "median": 1,
+     "min": 0,
+     "max": 5,
+     "ge8": 0,
+     "zero": 42
+    },
+    "documents_in_both_files": 96,
+    "units_per_document": {
+     "documents": 96,
+     "units": 620,
+     "mean": 6.458,
+     "median": 6.0,
+     "min": 3,
+     "max": 16,
+     "ge8": 31,
+     "zero": 0
+    },
+    "relation_endpoint_spans_equal_to_an_entity_span": {
+     "match": 285,
+     "total": 298,
+     "unparsable": 0
+    },
+    "rows_absent_from_the_full_file": 0
+   }
+  },
+  "integrity": {
+   "distinct_documents": 862,
+   "documents": 862,
+   "entity_example_ids_in_both_train_and_test": 0,
+   "entity_test_documents_whose_text_is_in_entity_train": 0,
+   "entity_relation_test_documents_inside_entity_train": 411,
+   "entity_relation_test_documents": 507,
+   "entity_train_documents": 689,
+   "entity_train_plus_test_equals_all": true,
+   "split_documents_whose_labels_differ_from_the_full_file": 1,
+   "entity_mentions_by_split_files": 4297,
+   "entity_mentions_in_the_full_file": 4297
+  }
+ },
+ "aerobert": {
+  "tokens": 44034,
+  "entities": 3413,
+  "types": {
+   "(other)": 37687,
+   "SYS": 1915,
+   "VAL": 659,
+   "RES": 390,
+   "ORG": 302,
+   "DATETIME": 147
+  },
+  "bio_I_violations": 2,
+  "per_document": {
+   "documents": 1432,
+   "units": 3413,
+   "mean": 2.383,
+   "median": 2.0,
+   "min": 0,
+   "max": 19,
+   "ge8": 40,
+   "zero": 237
+  },
+  "odd_lines": 0,
+  "header_lines": 1,
+  "distinct_documents": 1428,
+  "repeated_rows": 4
+ },
+ "inputs": {
+  "aerobert/all_text_annotation_NER.txt": {
+   "bytes": 566287,
+   "sha256": "d7c46103dea4585b32635d14a4ad449888572b6257dcc8f0b229c1c303e3c0a7"
+  },
+  "autofactory/data/Test_data_with_numeric_tags.xlsx": {
+   "bytes": 795498,
+   "sha256": "e6886147539d2d3ba0209dc5e2a5bd9ef65a01bab1ace5aec3ea322b452708d0"
+  },
+  "autofactory/data/Train_data_with_numeric_tags.xlsx": {
+   "bytes": 6263130,
+   "sha256": "c6c7d301d7e3af7b62b4ae4417a0814b916c1ee5936079e14338cefb322c2d57"
+  },
+  "autofactory/data/Valid_data_with_numeric_tags.xlsx": {
+   "bytes": 813593,
+   "sha256": "00842ce92f4c76e0028ccbba1cb3ab06ed5f87652c0fa73c1ac30a270900a4d7"
+  },
+  "autofactory/sys01/02_augmented_specs_head.txt": {
+   "bytes": 430104,
+   "sha256": "bb8db26be449ee4440d46eee8822b7dd1f886766efbd12e8dc6bf5c9ca1aecb9"
+  },
+  "autofactory/sys01/labeled_Single_Conveyor_Transport.xlsx": {
+   "bytes": 2280807,
+   "sha256": "54ea0197f71e6f3464163d0652f423d1d96119092f80125e0cddd12a75490f88"
+  },
+  "codeaccord/data/entities_all.csv": {
+   "bytes": 479772,
+   "sha256": "0c041af90ca22b35af46fc22065935ffa94fc6893f7bf31366d12d65c89d796a"
+  },
+  "codeaccord/data/entities_test.csv": {
+   "bytes": 90767,
+   "sha256": "e84246648e27fb24fbf3409130d8a9cb79793f0c14ec4390129605436ceeeac3"
+  },
+  "codeaccord/data/entities_train.csv": {
+   "bytes": 389041,
+   "sha256": "c13ad02ab72f0f3a3ddca588c02bcd5d7db1622ae81351d967431623963e4fcd"
+  },
+  "codeaccord/data/relations_all.csv": {
+   "bytes": 2049753,
+   "sha256": "a321659f3fc8028a48d408f73d885e7a5f4bc765a0e3d42e7878aaf7f8803bef"
+  },
+  "codeaccord/data/relations_test.csv": {
+   "bytes": 398156,
+   "sha256": "13cee7f40202ac08b0d5a8720a87d6d80108992d887050f99569c493563b29fa"
+  },
+  "codeaccord/data/relations_train.csv": {
+   "bytes": 1651655,
+   "sha256": "31621624b129a412f2cf7bb0dff72938a8c97ace043629aaafd42864a5d1ee1c"
+  },
+  "metro/Metro_Code_Chapters_18_to_22_Data.xlsx": {
+   "bytes": 34861,
+   "sha256": "33a38c31510babba990d36995e54ee383c8b4ec3c591248f01f2b5781f05258e"
+  },
+  "metro/des_test_bio.txt": {
+   "bytes": 5375,
+   "sha256": "fe5cc9353aeafe6f51ddc30defce6309b36ae1eb4516be076980b79b31e7e544"
+  },
+  "metro/des_train_bio.txt": {
+   "bytes": 26052,
+   "sha256": "28d428be7b208dace2d0010d90a7e72d3b90fd2875098910cb08bfe0b0437b0d"
+  },
+  "metro/fun_test_bio.txt": {
+   "bytes": 14474,
+   "sha256": "f4cf5fa18e37d3f5f63a1f11e7ed3a933511adf4bf84b89fef16205636238873"
+  },
+  "metro/fun_train_bio.txt": {
+   "bytes": 55641,
+   "sha256": "4f5d2466aa69dc8a7412496a043ce92c791815ef0069c678a86117efc98a954e"
+  },
+  "metro/inter_test_bio.txt": {
+   "bytes": 2736,
+   "sha256": "2d10ca2162361b5d9cd81ae8bea92596d295bc54d5d8d8805d66b442d432d796"
+  },
+  "metro/inter_train_bio.txt": {
+   "bytes": 15414,
+   "sha256": "24c1ca21ef0031b3708dba769f69c0920240cd737c0727002247dd5d2f2e8da3"
+  },
+  "metro/per_test_bio.txt": {
+   "bytes": 3306,
+   "sha256": "9212dc1b2ea50df826a507e2ff5f1d91e7f0e56fdea3b7f33c19f26d39d4b033"
+  },
+  "metro/per_train_bio.txt": {
+   "bytes": 12249,
+   "sha256": "3ef90dddb2705492848ee12942bd2fb3bd47982c04241f1eaf185736784888f6"
+  },
+  "metro/phy_test_bio.txt": {
+   "bytes": 6905,
+   "sha256": "40539c03dd8165c631f5c14d9fe57d370f701536ab78c2424e848b7cce2fcb90"
+  },
+  "metro/phy_train_bio.txt": {
+   "bytes": 28683,
+   "sha256": "7526bc33a4d6d30945d5ef5aa576f6daa160dca9c26a6ba062b9dd72b12950e9"
+  }
+ },
+ "run": {
+  "script_sha256": "3590de62b6b1e3d1414cace552fcec43caeed39b7a7350b087d4d2ae36c53ff4",
+  "python": "3.14.5",
+  "xlsx_reader": "standard library (zipfile + XML)",
+  "interpreter_in_isolated_mode": true
+ }
+}
