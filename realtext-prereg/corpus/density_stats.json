@@ -1,0 +1,263 @@
+[
+ {
+  "num": "01",
+  "files": 1,
+  "cjk": 29593,
+  "modal": 289,
+  "items": 329,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "02",
+  "files": 1,
+  "cjk": 313829,
+  "modal": 4257,
+  "items": 3363,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "03",
+  "files": 1,
+  "cjk": 40132,
+  "modal": 395,
+  "items": 330,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "04",
+  "files": 1,
+  "cjk": 83060,
+  "modal": 852,
+  "items": 456,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "05",
+  "files": 1,
+  "cjk": 2446,
+  "modal": 25,
+  "items": 32,
+  "chapters": 0,
+  "verdict": "THIN"
+ },
+ {
+  "num": "06",
+  "files": 2,
+  "cjk": 88230,
+  "modal": 930,
+  "items": 735,
+  "chapters": 2,
+  "verdict": "PASS"
+ },
+ {
+  "num": "07",
+  "files": 1,
+  "cjk": 7439,
+  "modal": 77,
+  "items": 56,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "08",
+  "files": 2,
+  "cjk": 110036,
+  "modal": 1329,
+  "items": 622,
+  "chapters": 2,
+  "verdict": "PASS"
+ },
+ {
+  "num": "09",
+  "files": 1,
+  "cjk": 29096,
+  "modal": 462,
+  "items": 329,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "10",
+  "files": 1,
+  "cjk": 7765,
+  "modal": 92,
+  "items": 81,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "11",
+  "files": 1,
+  "cjk": 30327,
+  "modal": 472,
+  "items": 272,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "13",
+  "files": 1,
+  "cjk": 26312,
+  "modal": 175,
+  "items": 262,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "14",
+  "files": 1,
+  "cjk": 8715,
+  "modal": 93,
+  "items": 15,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "15",
+  "files": 1,
+  "cjk": 25309,
+  "modal": 348,
+  "items": 259,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "16",
+  "files": 1,
+  "cjk": 51075,
+  "modal": 462,
+  "items": 346,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "17",
+  "files": 1,
+  "cjk": 69539,
+  "modal": 698,
+  "items": 812,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "18",
+  "files": 1,
+  "cjk": 83584,
+  "modal": 645,
+  "items": 566,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "19",
+  "files": 2,
+  "cjk": 134352,
+  "modal": 1203,
+  "items": 923,
+  "chapters": 2,
+  "verdict": "PASS"
+ },
+ {
+  "num": "20",
+  "files": 1,
+  "cjk": 12596,
+  "modal": 174,
+  "items": 74,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "21",
+  "files": 1,
+  "cjk": 91754,
+  "modal": 1094,
+  "items": 344,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "22",
+  "files": 3,
+  "cjk": 119689,
+  "modal": 1664,
+  "items": 832,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "23",
+  "files": 1,
+  "cjk": 39929,
+  "modal": 456,
+  "items": 443,
+  "chapters": 1,
+  "verdict": "PASS"
+ },
+ {
+  "num": "24",
+  "files": 2,
+  "cjk": 126268,
+  "modal": 1593,
+  "items": 876,
+  "chapters": 2,
+  "verdict": "PASS"
+ },
+ {
+  "num": "25",
+  "files": 1,
+  "cjk": 1106,
+  "modal": 8,
+  "items": 9,
+  "chapters": 0,
+  "verdict": "LOW"
+ },
+ {
+  "num": "26",
+  "files": 1,
+  "cjk": 31156,
+  "modal": 387,
+  "items": 302,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "27",
+  "files": 8,
+  "cjk": 77958,
+  "modal": 711,
+  "items": 754,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "28",
+  "files": 25,
+  "cjk": 113417,
+  "modal": 564,
+  "items": 1251,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "29",
+  "files": 1,
+  "cjk": 44409,
+  "modal": 271,
+  "items": 470,
+  "chapters": 0,
+  "verdict": "PASS"
+ },
+ {
+  "num": "07b",
+  "files": 2,
+  "cjk": 110149,
+  "modal": 958,
+  "items": 745,
+  "chapters": 2,
+  "verdict": "PASS"
+ }
+]
